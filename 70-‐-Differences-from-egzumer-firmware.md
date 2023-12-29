@@ -20,7 +20,7 @@ Removed DTMF menu 45 - 54
 
 ********************************************
 
-57 VOX is split up in 2 menu-items
+57. `VOX` is split up in 2 menu-items: 
 
 57. is renamed VOX menu setting to `VOXSen` (VOX sensitivity) to better indicate intent
 10 value is max sensitivity, 1 is min sensitivity, OFF for off
