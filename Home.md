@@ -6,7 +6,7 @@ Dedicated CHIRP driver can be downloaded from [uvk5-chirp-driver](https://github
 
 For more technical information go to [README](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md).
 
-This _Manual _is located at [https://github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki).
+This _Manual_ is located at [https://github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki).
 
 ## Chapters
 
