@@ -9,4 +9,4 @@ add. url and picture with the 2 action-buttons marked.
 **Second** Make backup of your channellist
 
 
-** Flash can be done easy with the UVtools (from EGZUMER) [🗲FLASH version V0.11 WITH A BROWSER🗲](https://egzumer.github.io/uvtools/?firmwareURL=https://egzumer.github.io/uvtools/?firmwareURL=https://github.com/kamilsss655/uv-k5-firmware-custom/releases/download/v.11/firmware.packed.bin)
+** Flash can be done easy with the UVtools (from EGZUMER) [🗲FLASH version V0.11 WITH A BROWSER🗲](https://egzumer.github.io/uvtools/?firmwareURL=https://github.com/kamilsss655/uv-k5-firmware-custom/releases/download/v.11/firmware.packed.bin)
