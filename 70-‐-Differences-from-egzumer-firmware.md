@@ -1,1 +1,29 @@
-text
+** RAW text **
+
+Removed DTMF menu 45 - 54
+
+45. `ANI ID` - DTMF communication radio ID
+1. `UPCode` - DTMF code that is sent at the beginning of transmission
+1. `DWCode` - DTMF code that is sent at the end of a transmission
+1. `PTT ID` - sets if `UPCode` and/or `DWCode` should be transmitted
+1. `D ST` - DTMF side tone switch, lets you hear transmitted tones in the radio speaker
+1. `D Resp` - DTMF decoding response 
+   * DO NOTHING: do nothing
+   * RING - Local ringing
+   * REPLY - reply response
+   * BOTH - local ringing + reply response
+1. `D Hold` - DTMF auto reset time
+1. `D Prel` - DTMF pre-load time
+1. `D Decd` - enables DTMF decoder
+1. `D List` - list of DTMF constacts
+
+
+********************************************
+
+57 VOX is split up in 2 menu-items
+
+57. is renamed VOX menu setting to VOXSen (VOX sensitivity) to better indicate intent
+10 value is max sensitivity, 1 is min sensitivity, OFF for off
+1. new VOXDel (VOX delay) menu setting allows to set VOX delay in the range of 0-10 (in increments of 128ms)
+0 value is no VOX delay which might be useful for packet radio enthusiasts (APRS etc.)
+
