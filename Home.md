@@ -1,4 +1,4 @@
-## Welcome to the Kamil's manual for UV-K5-firmware-custom! 
+## Welcome to the Kamil's manual for NUNU version of UV-K5-firmware-custom! 
 
 This _manual_ is located at [https://github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki).
 
