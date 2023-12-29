@@ -27,3 +27,10 @@ Removed DTMF menu 45 - 54
 1. new `VOXDel` (VOX delay) menu setting allows to set VOX delay in the range of 0-10 (in increments of 128ms)
 0 value is no VOX delay which might be useful for packet radio enthusiasts (APRS etc.)
 
+??? What was the original/standard VOX-delay ??? 1280
+
+*******************************
+
+Spectrum-analyzer 
+Screen differs in **channel mode** and also in **frequency mode** 
+
