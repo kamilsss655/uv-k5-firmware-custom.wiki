@@ -1,12 +1,12 @@
-## Welcome to the Kamil's Wiki for UV-K5-firmware-custom! 
+## Welcome to the Kamil's manual for UV-K5-firmware-custom! 
 
-The firmware can be downloaded from [uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom/releases).
+This _manual_ is located at [https://github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki).
 
-Dedicated CHIRP driver can be downloaded from [uvk5-chirp-driver](https://github.com/egzumer/uvk5-chirp-driver/releases).
+The _firmware_ can be downloaded from [uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom/releases).
+
+_Dedicated CHIRP driver_ can be downloaded from [uvk5-chirp-driver](https://github.com/egzumer/uvk5-chirp-driver/releases).
 
 For more technical information go to [README](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md).
-
-This _Manual_ is located at [https://github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki).
 
 ## Chapters
 
@@ -24,4 +24,3 @@ The Wiki can be translated into other languages using Google translate. Two lang
 
 * [POLSKIE TŁUMACZENIE / Polish translation](https://github-com.translate.goog/kamilsss655/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl&_x_tr_pto=wapp)
 * [Nederlandse vertaling / Dutch translation](https://github-com.translate.goog/kamilsss655/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
-
