@@ -15,5 +15,5 @@ For more technical information go to [README](https://github.com/kamilsss655/uv-
 * [Button functions](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions)
 * [Spectrum analyzer](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer)
 * [FM broadcast radio receiver](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/50-%E2%80%90-FM-broadcast-radio-receiver)
-* [Flashing the firmware](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%60-Flashing-the-firmware)
+* [Flashing the firmware](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/60-%E2%80%60-Flashing-the-firmware)
 * [Differences from egzumer firmware](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/70-%E2%80%90-Differences-from-egzumer-firmware)
