@@ -66,7 +66,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `D Live` - displays DTMF codes received by radio in the middle of the screen
 1. `AM Fix` - activates autogain AM fix function
 1. `VOXSen` - sets the VOX sensitivity - voice TX-activation sensitivity level (OFF/1 .. 10, 1-min sensitivity, 10-max sensitivity)
-1. `VOXDel` - sets the VOX delay, 0 setting can be useful for for packet radio, APRS, etc. (range of 0-10, each step increments delay by 128ms, 4 is the default setting)
+1. `VOXDel` - sets the VOX delay, 0 setting can be useful for the packet radio, APRS, etc. (range of 0-10, each step increments delay by 128ms, 4 is the default setting)
 1. `BatVol` - battery voltage and percentage
 1. `RxMode` - sets how how the upper and lower frequency is used
    * MAIN ONLY - always transmits and listens on the main frequency (NO extra characters on screen)
