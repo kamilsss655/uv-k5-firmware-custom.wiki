@@ -22,7 +22,7 @@ Just goto the page with official released [firmware releases](https://github.com
 
 * Switch off UV-K5
 
-* Put the UV-K5 into programming mode (press and hold the `PTT` button and turn on the UV-K5, check that the white flashlight lights up).
+* Put the UV-K5 into programming mode (press and hold the `PTT` button and _turn on_ the UV-K5, check that the _white flashlight_ lights up).
 
 * Then press the programming cable _firmly_ into the radio
 
