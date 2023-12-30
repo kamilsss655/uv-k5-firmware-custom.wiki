@@ -67,7 +67,7 @@ And NOT (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmw
 ## `PTT` 
 * Push To Talk button.
 * when this button is used to stop channel/frequency scanning, last found channel is preserved on the screen
-* held together with `Function button II` transmits tone 1750Hz
+* held together with `Function button II` transmits _tone 1750Hz_
 * held together with any of the front keypad buttons transmits DTMF codes
 
 ## `Function button I` 
@@ -77,14 +77,14 @@ And NOT (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmw
 ## `Function button II` 
 * short press - user programmable in the menu: `F2Shrt`
 * long press - user programmable in the menu: `F2Long`
-* this button can also be used to send tone 1750Hz by holding it together with `PTT` button
+* this button can also be used to send _tone 1750Hz_ by holding it together with `PTT` button
 
 # External key/microphone
 ## `PTT` 
 * Push To Talk button.
 * The 'PTT on the external microphone' works differently than the 'internal PTT' (side) button.
 > * - When pressing the PTT, the TX waits until no RX signal is received (observed with Internal PCB revision V1.4 and OK with V1.6). Works well when pressing the 'internal PTT'.
-> * - A DTMF-tone (key-press) or 1750Hz-tone (function button) is cut off within a second. Works well when pressing the 'internal PTT'.
+> * - A DTMF-tone (key-press) or _1750Hz-tone_ (function button) is cut off within a second. Works well when pressing the 'internal PTT'.
 
 # Custom button functions
 3 buttons can have its function changed. To change the function go to menu:
