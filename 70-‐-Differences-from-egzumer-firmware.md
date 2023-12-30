@@ -9,7 +9,7 @@
 
 ***
 
-Removed DTMF menu 45 - 54
+Removed DTMF menu 45 - 54. DTMF will _not be supported_ due to limited space
 
 45. `ANI ID` - DTMF communication radio ID
 1. `UPCode` - DTMF code that is sent at the beginning of transmission
