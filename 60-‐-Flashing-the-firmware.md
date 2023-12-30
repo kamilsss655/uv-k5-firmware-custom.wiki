@@ -1,4 +1,4 @@
-
+# Make an eeprom-backup (once)
 
 **First** ... DID you make two backups, from the EEPROM ?
 
@@ -8,11 +8,7 @@ add. url and picture with the 2 action-buttons marked.
 
 **Second** Make backup of your channellist
 
-
-** Flash can be done easy with the UVtools (from EGZUMER) [🗲FLASH version V0.11 WITH A BROWSER🗲](https://egzumer.github.io/uvtools/?firmwareURL=https://github.com/kamilsss655/uv-k5-firmware-custom/releases/download/v.12/firmware.packed.bin)
-
-
-***
+# Flash the latest firmware release
 
 Flashing firmware is possible with a separate program, but can now be done much more easily from your web browser (Only Chromium based browsers such as Chrome, Edge, Opera).
 
