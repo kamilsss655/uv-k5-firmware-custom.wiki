@@ -5,7 +5,7 @@
 7. `TxOffs` - transmitter frequency offset value
 1. `RxOffs` - receiver frequency offset value. Used for Upconverter [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.) ???
 ***
-
+  * Perhabs add some text to explain how2use
 
 Removed DTMF menu 45 - 54
 
