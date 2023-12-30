@@ -1,13 +1,4 @@
-** RAW text **
-
-`RxOffs` added use with **Upconverter** 
-
-7. `TxOffs` - transmitter frequency offset value
-1. `RxOffs` - receiver frequency offset value. Used for Upconverter [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.) ???
-
-  * Perhabs add some text to explain how2use
-
-***
+* Removed 
 
 **Removed DTMF** menu 45 - 54. 
 
@@ -29,10 +20,16 @@
 1. `D Decd` - enables DTMF decoder
 1. `D List` - list of DTMF constacts
 
+* Added
 
-********************************************
+## `RxOffs` added use with **Upconverter** 
 
-57. `VOX` is split up in 2 menu-items: 
+7. `TxOffs` - transmitter frequency offset value
+1. `RxOffs` - receiver frequency offset value. Used for Upconverter [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.) ???
+
+  * Perhabs add some text to explain how2use
+
+## 57. `VOX` is split up in 2 menu-items: 
 
 57. is renamed VOX menu setting to `VOXSen` (VOX sensitivity) to better indicate intent
 10 value is max sensitivity, 1 is min sensitivity, OFF for off
@@ -42,9 +39,7 @@
 * The original VOX-delay was 1280
 * The new (default) value is 4(x128 = 4*128 = 512 ms))
 
-*******************************
-
-Spectrum-analyzer 
+## Spectrum-analyzer 
 Screen differs in **channel mode** and also in **frequency mode** 
 
 and displays recognizes memory channels op top of screen.
