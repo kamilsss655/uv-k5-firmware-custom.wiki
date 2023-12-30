@@ -9,4 +9,35 @@ add. url and picture with the 2 action-buttons marked.
 **Second** Make backup of your channellist
 
 
-** Flash can be done easy with the UVtools (from EGZUMER) [🗲FLASH version V0.11 WITH A BROWSER🗲](https://egzumer.github.io/uvtools/?firmwareURL=https://github.com/kamilsss655/uv-k5-firmware-custom/releases/download/v.11/firmware.packed.bin)
+** Flash can be done easy with the UVtools (from EGZUMER) [🗲FLASH version V0.11 WITH A BROWSER🗲](https://egzumer.github.io/uvtools/?firmwareURL=https://github.com/kamilsss655/uv-k5-firmware-custom/releases/download/v.12/firmware.packed.bin)
+
+
+***
+
+Flashing firmware is possible with a separate program, but can now be done much more easily from your web browser (Only Chromium based browsers such as Chrome, Edge, Opera).
+
+Just goto the page with official released [firmware releases](https://github.com/kamilsss655/uv-k5-firmware-custom/releases).
+
+* Use a Baofeng/Kenwood-like USB-2-Serial-cable and connect it to your computer.
+
+* Switch off UV-K5
+
+* Put the UV-K5 into programming mode (press and hold the `PTT` button and turn on the UV-K5, check that the flashlight lights up).
+
+* Then press the programming cable _firmly_ into the radio
+
+* Select the latest/desired firmware and look for `🗲FLASH WITH A BROWSER🗲` and the build-in UV-mod-programming-page start. Just wait a moment and the firmware is loaded, or select a different file from your PC.
+
+> ![Flash firmware with browser -V0 12](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/15e9051e-6638-4474-af8c-d4d9cc445b40)
+
+* Press flash firmware and a screen pops-up.
+* Select the Com-port where the programming-interface is connected.
+
+> ![USB2Seria](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/f75a316b-431c-4883-9fcd-ffcc6a58f0c1)
+
+* Press Connect and the firmware programming starts (White LED starts flashing) and view the progress in the browser-screen
+* Just wait ... until
+
+> ![Flashing 100 procent](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/b737c7a3-1a2c-4a50-a4e1-36e717eae5ba)
+
+When finished, disconnect the programming interface and enjoy a new release version ;-)
