@@ -17,7 +17,7 @@ Home - ready. Pse check
 
 40 - Make pictures for the different (extra) modes
 
-50 - 
+50 - ready. Pse check
 
 60 -
 
