@@ -6,7 +6,7 @@ The _firmware_ can be downloaded from [uv-k5-firmware-custom](https://github.com
 
 _Dedicated CHIRP driver_ can be downloaded from [uvk5-chirp-driver](https://github.com/egzumer/uvk5-chirp-driver/releases).
 
-For more technical information go to [README](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md).
+For _more technical information_ go to [README](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md).
 
 ## Chapters
 
