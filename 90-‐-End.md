@@ -21,7 +21,7 @@ Home - ready. Pse check
 
 60 - add text in section [make-an-eeprom-backup-once](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/60-%E2%80%90-Flashing-the-firmware#make-an-eeprom-backup-once)
 
-70 -
+70 - raw text. check the content and edit in sections
 
 80 - Not used
 
