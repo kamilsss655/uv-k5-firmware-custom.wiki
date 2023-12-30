@@ -1,6 +1,12 @@
 # Basic operation & configuration
 Radio display is split into upper VFO and lower VFO. You can change upper/lower selection by pressing `F` + `2 A/B` (or by long press `2 A/B`).
 
+Explanation on switching VFO Upper and Lower bij pressing `A/B'or selected RxMode
+  * The main channel is marked `►` and with PTT active `►TX`
+  * A receiving channel is marked `RX` as soon as a signal is received. Other VFO/channel is blocked from RX.
+  * With DUAL RX RESPOND, the secondary VFO/channel is marked `>` as temporarily the main channel when something is received there. 
+  * If nothing is received after a timer of 4 seconds (`><` on screen), that status will expire.
+
 Each VFO can operate independently of each other function in either frequency or channel mode. To switch modes select the desired VFO and press `F` + `3 VFO/MR` (or long press `3 VFO/MR`).
 
 In the `frequency mode` you manually type in the frequency with the keypad. You can also switch different options for that VFO in the menu (first 13 menu entries). If you setup the VFO, the settings can be saved to a memory channel by going into the menu `ChSave` and choosing the memory channel the VFO should be saved into.
