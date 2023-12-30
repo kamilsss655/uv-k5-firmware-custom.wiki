@@ -1,12 +1,16 @@
-## Welcome to Kamil's manual of NUNU-firmware for UV-K5 series.
+## Welcome 
 
-This _manual_ is located at [https://github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki).
+<img align="right" width="500" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/51e27f6b-57d5-4d22-b7b5-cc3aaa64d047">
 
-The _firmware_ can be downloaded from [uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom/releases).
+**to `Kamil's manual of NUNU-firmware` for UV-K5 series.**
 
-_Dedicated CHIRP driver_ can be downloaded from [uvk5-chirp-driver](https://github.com/egzumer/uvk5-chirp-driver/releases).
+* This _manual_ is located at [https://github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki).
 
-For _more technical information_ go to [README](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md).
+* The _firmware_ can be downloaded from [uv-k5-firmware-custom](https://github.com/kamilsss655/uv-k5-firmware-custom/releases).
+
+* _Dedicated CHIRP driver_ can be downloaded from [uvk5-chirp-driver](https://github.com/egzumer/uvk5-chirp-driver/releases).
+
+* For _more technical information_ go to [README](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md).
 
 ## Chapters
 
