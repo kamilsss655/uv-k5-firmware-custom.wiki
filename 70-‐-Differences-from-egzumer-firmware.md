@@ -10,9 +10,9 @@
 ***
 
 **Removed DTMF** menu 45 - 54. 
-DTMF will _not be supported_ due to limited space.
 
-DTMF-tones from keyboard are supported.
+* DTMF will _not be supported_ due to limited space.
+* DTMF-tones from keyboard are supported.
 
 45. `ANI ID` - DTMF communication radio ID
 1. `UPCode` - DTMF code that is sent at the beginning of transmission
