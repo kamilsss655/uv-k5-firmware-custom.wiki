@@ -36,13 +36,13 @@ Note:
 1. new `VOXDel` (VOX delay) menu setting allows to set VOX delay in the range of 0-10 (in increments of 128ms)
 0 value is no VOX delay which might be useful for packet radio enthusiasts (APRS etc.)
 
-* The original VOX-delay was 1280
-* The new (default) value is 4 (x128= 4*128= 512ms)
+> * The original VOX-delay was 1280
+> * The new (default) value is 4 (x128= 4*128= 512ms)
 
 ## Spectrum-analyzer 
 * Screen differs in **channel mode** and also in **frequency mode** 
 * Displays _recognizes received memory channels_ op _top of screen_.
 * Switch active Scanlist with `4` and is presented with letters _`SL I`, `SL II`, or `ALL`_ (left on screen, row 3)
 
-Note: When spectrum analyzer is active, you cannot communicate with Chirp.
+> Note: When spectrum analyzer is active, you cannot communicate with Chirp.
 
