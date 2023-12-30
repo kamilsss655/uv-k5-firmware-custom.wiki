@@ -1,12 +1,16 @@
 # Make an eeprom-backup (once)
 
-**First** ... DID you make two backups, from the EEPROM ?
+## First: DID you make two backups from the EEPROM ?
 
-Make this once of your radio., with K5prog.
+Make this backup (once) of your radio, with [k5prog-win](https://github.com/OneOfEleven/k5prog-win) in two steps.
 
-add. url and picture with the 2 action-buttons marked.
+1. Read Configuration. And save the file.
+1. Read Calibration. And save the file.
 
-**Second** Make backup of your channellist
+![Use K5prog-win to make backup](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/aa0f4ca6-7fb8-4ab7-ab6a-869582e2c283)
+
+## Second: Use Chirp and make backup of the(original) channellist
+Just to be sure.
 
 # Flash the latest firmware release
 
@@ -36,4 +40,4 @@ Just goto the page with official released [firmware releases](https://github.com
 
 > ![Flashing 100 procent](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/b737c7a3-1a2c-4a50-a4e1-36e717eae5ba)
 
-When finished, disconnect the programming interface and enjoy a new release version ;-)
+* When finished, disconnect the programming interface and enjoy a new release version ;-)
