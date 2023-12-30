@@ -25,8 +25,9 @@ Note:
 
 ## `RxOffs` added to use with **Upconverter** 
 
-8. `RxOffs` - receiver frequency offset value. Used for external Upconverter [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.) ???
+8. `RxOffs` - receiver frequency offset value. Used for external [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.)
 
+  * Is this correct URL ???
   * Perhabs add some text to explain how2use ???
 
 ## `VOX` is split up in 2 menu-items 
