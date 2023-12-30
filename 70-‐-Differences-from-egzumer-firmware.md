@@ -49,5 +49,5 @@ Screen differs in **channel mode** and also in **frequency mode**
 
 and displays recognizes memory channels op top of screen.
 
-Note: When the spectrum analyzer is active, you cannot communicate with Chirp
+Note: When the spectrum analyzer is active, you cannot communicate with Chirp.
 
