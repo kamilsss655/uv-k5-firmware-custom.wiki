@@ -19,7 +19,7 @@ Home - ready. Pse check
 
 50 - ready. Pse check
 
-60 -
+60 - add text in section [make-an-eeprom-backup-once](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/60-%E2%80%90-Flashing-the-firmware#make-an-eeprom-backup-once)
 
 70 -
 
