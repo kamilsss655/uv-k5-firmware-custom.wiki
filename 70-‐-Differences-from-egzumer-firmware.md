@@ -46,3 +46,5 @@
 Spectrum-analyzer 
 Screen differs in **channel mode** and also in **frequency mode** 
 
+And recognizes memory channels
+
