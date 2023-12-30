@@ -49,7 +49,7 @@ Screen differs in **channel mode** and also in **frequency mode**
 
 and displays recognizes memory channels op top of screen.
 
-Switch active Scanlist with `4 `and is presented with letters `SL I`, `SL II`, or `ALL` (left on screen, row 3)
+Switch active Scanlist with `4` and is presented with letters _`SL I`, `SL II`, or `ALL`_ (left on screen, row 3)
 
 Note: When the spectrum analyzer is active, you cannot communicate with Chirp.
 
