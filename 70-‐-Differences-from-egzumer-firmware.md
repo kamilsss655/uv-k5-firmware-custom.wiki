@@ -1,9 +1,6 @@
-* Removed 
+# Removed 
 
-**Removed DTMF** menu 45 - 54. 
-
-* DTMF will _not be supported_ due to limited space.
-* DTMF-tones from keyboard are supported.
+**Removed DTMF** menu 45 - 54
 
 45. `ANI ID` - DTMF communication radio ID
 1. `UPCode` - DTMF code that is sent at the beginning of transmission
@@ -20,14 +17,18 @@
 1. `D Decd` - enables DTMF decoder
 1. `D List` - list of DTMF constacts
 
-* Added
+Note:
+   * DTMF will _not be supported_ due to limited space.
+   * Send DTMF-tones from keyboard are supported.
+
+# Added
 
 ## `RxOffs` added use with **Upconverter** 
 
 7. `TxOffs` - transmitter frequency offset value
 1. `RxOffs` - receiver frequency offset value. Used for Upconverter [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.) ???
 
-  * Perhabs add some text to explain how2use
+  * Perhabs add some text to explain how2use ???
 
 ## 57. `VOX` is split up in 2 menu-items: 
 
