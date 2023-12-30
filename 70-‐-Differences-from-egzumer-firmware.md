@@ -9,7 +9,9 @@
 
 ***
 
-**Removed DTMF** menu 45 - 54. DTMF will _not be supported_ due to limited space.
+**Removed DTMF** menu 45 - 54. 
+DTMF will _not be supported_ due to limited space.
+
 DTMF-tones from keyboard are supported.
 
 45. `ANI ID` - DTMF communication radio ID
