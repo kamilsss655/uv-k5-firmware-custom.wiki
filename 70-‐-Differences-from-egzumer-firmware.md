@@ -38,7 +38,7 @@ Note:
 0 value is no VOX delay which might be useful for packet radio enthusiasts (APRS etc.)
 
 * The original VOX-delay was 1280
-* The new (default) value is 4(x128 = 4*128 = 512 ms))
+* The new (default) value is 4 (x128 = 4*128 = 512 ms)
 
 ## Spectrum-analyzer 
 Screen differs in **channel mode** and also in **frequency mode** 
