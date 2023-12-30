@@ -15,11 +15,11 @@ Press the programming cable firmly into the radio and check if a `plug icon` is 
 
 Initially, Chirp comes with popup. Configure that something like this.
 
-> ![Chirp-setup-USB-interface-for-UV-K5](https://github.com/egzumer/uv-k5-firmware-custom/assets/148579604/ade103ca-a367-4531-b699-523f68fe8aee)
+> ![Chirp-setup-USB-interface-for-UV-K5](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/a69198d8-9b32-4225-bc6b-4da48873bcd0)
 
 In addition to memory channels, you can also adjust various Settings, such as the power-on screen and more...
 
-> ![Logo strings can be Set with Chirp](https://github.com/egzumer/uv-k5-firmware-custom/assets/148579604/c95325d2-50af-47dd-882c-8f49d9f878f5)
+> ![Logo strings can be Set with Chirp](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/c5f1121f-1cf2-43f7-9dd3-8bf5d7d00563)
 
 Just keep in mind that this firmware's options are expanded in many cases. Some functions or settings may not be available in the computer software, e.g. backlight timeout will have different settings, backlight brightness or MENU button long press function won't be available at all, etc. Those can be changed only in the radio menu.
 
@@ -27,7 +27,7 @@ Just keep in mind that this firmware's options are expanded in many cases. Some 
 
 ## Frequency scanning
 
-To start a frequency scan switch the VFO to frequency mode. Set the start frequency. Set the frequency step (menu `Step`). Start scanning with [custom button scan function](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Button-functions#custom-button-functions) or by long pressing `* Scan` button.
+To start a frequency scan switch the VFO to frequency mode. Set the start frequency. Set the frequency step (menu `Step`). Start scanning with [custom button scan function](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#custom-button-functions) or by long pressing `* Scan` button.
 
 ## Memory-channels scanning
 
@@ -35,7 +35,8 @@ To scan channels saved in the radio memory switch the VFO to Memory mode.
 
 The radio has 2 scanning lists. Each memory-channel can belong to 0, 1 or 2 lists. To add/delete a channel to/from a list switch current VFO to desired channel and go to a menu `ScAdd1` or `ScAdd2`, alternatively you can long press `5 NOAA` button, you will see icons `I` and `II` toggling on and off on the right side of the channel label.
 
-If you set up the scanning lists you can start scanning by using [custom button scan function](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Button-functions#custom-button-functions) or by long pressing `* Scan` button. If you press the function button or long press `* Scan` while scanning, the scanning list will be switched, you will see corresponding icon on the top left of the screen: 1, 2 or * (star means: All memory channels). Active scanning list can also be changed with menu `SList`. You can view scan lists and its channels by going to menu: `SList1` or `SList2`.
+If you set up the scanning lists you can start scanning by using [custom button scan function](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#custom-button-functions) 
+or by long pressing `* Scan` button. If you press the function button or long press `* Scan` while scanning, the scanning list will be switched, you will see corresponding icon on the top left of the screen: 1, 2 or * (star means: All memory channels). Active scanning list can also be changed with menu `SList`. You can view scan lists and its channels by going to menu: `SList1` or `SList2`.
 
 Editing of memory- and scan-list is much easier on an PC with [`Chirp`](https://chirp.danplanet.com/projects/chirp/wiki/Download).
 
@@ -55,7 +56,7 @@ There is another option of DCS/CTCSS code scanning. Choose desired frequency or 
 
 # 1750 Hz toneburst for repeater access
 
-When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Function-button-II`](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Button-functions#function-button-ii) (_side key 2, bottom_)
+When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Function-button-II`](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#function-button-ii) (_side key 2, bottom_)
 
 
 # DTMF calling (decoding) is removed.
@@ -74,7 +75,9 @@ This option won't give you ability to transmit in any other modulation than FM, 
 
 As an example against using this for actual communications, consider the following chart for transmission power for a transmission at 27.254MHz:
 
-![txspectrum](https://github.com/egzumer/uv-k5-firmware-custom/assets/14902414/65cdcb90-01b3-4344-a06b-ac7b8c408899)
+![Harmonics-in Spectrum](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/9db7936d-61d1-4c40-a81c-6b5d421fe6a1)
+
+
 
 - 27.254MHz -> **228 microwatts**
 - 54 Mhz -> 2.4 milliwatts
