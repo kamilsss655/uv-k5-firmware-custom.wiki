@@ -24,6 +24,6 @@
 
 80 - Not used.
 
-90 - This page _can be removed when finished editing_
+90 - This page _can be removed when finished editing_ (Edit this page and look top right for _Delete page_)
 
 
