@@ -11,7 +11,7 @@ Home - ready. Pse check
 
    *  [memory-channels-scanning](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#memory-channels-scanning)
 
-20 - ready. Pse check
+20 - ready. Pse check. OK.
 
 30 - ready. Pse check
 
