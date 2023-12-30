@@ -3,24 +3,28 @@
 
 Home - ready. Pse check
 
-  10 - almost ready. Have to add text at [Frequencymemory-scanning](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation/_edit#frequencymemory-scanning)
+10 - almost ready. 
 
-  20 - ready. Pse check
+*  Have to add text about Spectrum analyzer scan for 
+ 
+   *  [Frequencymemory-scanning](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation/_edit#frequencymemory-scanning)
 
-  30 - ready. Pse check
+   *  [memory-channels-scanning](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#memory-channels-scanning)
 
-  40 - 
+20 - ready. Pse check
 
-  50 - 
+30 - ready. Pse check
 
-  60
+40 - 
 
-  70
+50 - 
 
-  80 - Not used
+60 -
 
-  90
+70 -
 
-Remove page 90
+80 - Not used
+
+90 - This page, can be removed when finished editing
 
 
