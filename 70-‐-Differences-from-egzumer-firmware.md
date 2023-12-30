@@ -41,11 +41,9 @@ Note:
 * The new (default) value is 4 (x128= 4*128= 512ms)
 
 ## Spectrum-analyzer 
-Screen differs in **channel mode** and also in **frequency mode** 
+* Screen differs in **channel mode** and also in **frequency mode** 
+* Displays _recognizes received memory channels_ op _top of screen_.
+* Switch active Scanlist with `4` and is presented with letters _`SL I`, `SL II`, or `ALL`_ (left on screen, row 3)
 
-and displays recognizes memory channels op top of screen.
-
-Switch active Scanlist with `4` and is presented with letters _`SL I`, `SL II`, or `ALL`_ (left on screen, row 3)
-
-Note: When the spectrum analyzer is active, you cannot communicate with Chirp.
+Note: When spectrum analyzer is active, you cannot communicate with Chirp.
 
