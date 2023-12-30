@@ -1,6 +1,6 @@
 ## Welcome 
 
-<img align="right" width="500" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/51e27f6b-57d5-4d22-b7b5-cc3aaa64d047">
+<img align="right" width="400" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/51e27f6b-57d5-4d22-b7b5-cc3aaa64d047">
 
 **to `Kamil's manual of NUNU-firmware` for UV-K5 series.**
 
