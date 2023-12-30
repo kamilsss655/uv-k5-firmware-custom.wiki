@@ -3,7 +3,7 @@
 
 Home - ready. Pse check
 
-  10 - 
+  10 - almost ready. Have to add text at [Frequencymemory-scanning](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation/_edit#frequencymemory-scanning)
 
   20 - ready. Pse check
 
