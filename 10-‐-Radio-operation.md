@@ -5,29 +5,18 @@ Each VFO can operate independently of each other function in either frequency or
 
 In the `frequency mode` you manually type in the frequency with the keypad. You can also switch different options for that VFO in the menu (first 13 menu entries). If you setup the VFO, the settings can be saved to a memory channel by going into the menu `ChSave` and choosing the memory channel the VFO should be saved into.
 
-In the `channel mode` you can switch between saved memory channels. Memory channels can be added manually as mentioned before or with a computer software. You can use either Quansheng `Portable Radio CPS` or the recommended open source software called [`Chirp`](https://chirp.danplanet.com/projects/chirp/wiki/Download).
+In the `channel mode` you can switch between saved memory channels. Memory channels can be added manually as mentioned before or with a computer software. You can use either Quansheng `Portable Radio CPS` or the recommended open source software called [`Chirp`](https://github.com/egzumer/uvk5-chirp-driver) (<<== _This link is to special version of EGZUMER-driver_). 
 
-## How2 use Chirp with this radio.
-
-Use a Baofeng/Kenwood-like USB-2-Serial-cable with CH340-chip inside.
-
-Press the programming cable firmly into the radio and check if a `plug icon` is displayed, to the left of the `battery icon`.
-
-Initially, Chirp comes with popup. Configure that something like this.
-
-> ![Chirp-setup-USB-interface-for-UV-K5](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/a69198d8-9b32-4225-bc6b-4da48873bcd0)
-
-In addition to memory channels, you can also adjust various Settings, such as the power-on screen and more...
-
-> ![Logo strings can be Set with Chirp](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/c5f1121f-1cf2-43f7-9dd3-8bf5d7d00563)
-
-Just keep in mind that this firmware's options are expanded in many cases. Some functions or settings may not be available in the computer software, e.g. backlight timeout will have different settings, backlight brightness or MENU button long press function won't be available at all, etc. Those can be changed only in the radio menu.
+>**Warning** >Do _**not use Quansheng CPS**_ it overwrites custom settings.
 
 # Frequency/Memory scanning
 
 ## Frequency scanning
 
 To start a frequency scan switch the VFO to frequency mode. Set the start frequency. Set the frequency step (menu `Step`). Start scanning with [custom button scan function](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#custom-button-functions) or by long pressing `* Scan` button.
+
+
+??? Some more text ???
 
 ## Memory-channels scanning
 
@@ -37,8 +26,6 @@ The radio has 2 scanning lists. Each memory-channel can belong to 0, 1 or 2 list
 
 If you set up the scanning lists you can start scanning by using [custom button scan function](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#custom-button-functions) 
 or by long pressing `* Scan` button. If you press the function button or long press `* Scan` while scanning, the scanning list will be switched, you will see corresponding icon on the top left of the screen: 1, 2 or * (star means: All memory channels). Active scanning list can also be changed with menu `SList`. You can view scan lists and its channels by going to menu: `SList1` or `SList2`.
-
-Editing of memory- and scan-list is much easier on an PC with [`Chirp`](https://chirp.danplanet.com/projects/chirp/wiki/Download).
 
 ## Common frequency/channel scanning features
 
