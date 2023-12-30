@@ -21,7 +21,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `TxCTCS` - transmitter Continuous Tone-Coded Squelch System, radio will send given code while transmitting
 1. `TxODir` - transmitter frequency offset direction
 1. `TxOffs` - transmitter frequency offset value
-1. `RxOffs` - offsets the receive frequency by any specified amount for use with upconverters, allows to fine tune the frequency (1kHz resolution) as opposed to other implementations that use hardcoded offsets, this once set will also allow to tune below `18Mhz` limit
+1. `RxOffs` - offsets the receive frequency by any specified amount for use with upconverters, allows to fine tune the frequency (1kHz resolution) as opposed to other implementations that use hardcoded offsets, this once set will also allow to tune below 18Mhz limit
 1. `W/N` - bandwidth used by transceiver
    * WIDE - 25kHz
    * NARROW - 12.5kHz
