@@ -24,7 +24,7 @@ NOTE: in this mode blacklist is limited to 15 frequencies
 * `1` / `7` - increases/decreases frequency step between consecutive bars
 * `4` - toggles the number of bars (channels) in the graph **/ or **Change scanlist I, II or ALL** ??? mode  ???**
 * `2` / `8` - increases/decreases frequency step size by which the graph is scrolled with `UP/DOWN` buttons
-* `5` - shows a frequency input box for lower sweep frequency (value in **MHz**, `*` - decimal point)`
+* `5` - shows a frequency input box for lower sweep frequency (value in **MHz**, `*` - decimal point)
 * `3` / `9` - increase/decrease maximum dB value (vertical scale)
 * `6` - toggles receiver bandwidth
 * `*` / `F` - increase/decreases squelch level
