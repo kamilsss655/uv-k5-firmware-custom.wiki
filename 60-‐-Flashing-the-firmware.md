@@ -29,7 +29,7 @@ Just goto the page with official released [firmware releases](https://github.com
 
 * Then press the programming cable _firmly_ into the radio
 
-* Select the latest/desired firmware and look for `🗲FLASH WITH A BROWSER🗲` and the build-in UV-mod-programming-page start. Just wait a moment and the firmware is loaded, or select a different file from your PC.
+* Select the latest/desired firmware and look for `🗲FLASH WITH A BROWSER🗲` and the build-in _UV-mod-programming-page_ start. Just wait a moment and the firmware is loaded, or select a different file from your PC.
 
 > ![Flash firmware with browser -V0 12](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/15e9051e-6638-4474-af8c-d4d9cc445b40)
 
