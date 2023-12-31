@@ -14,7 +14,7 @@
 
 **30** - ready. Pse check. 
 
-**40** - I will make pictures for the different (extra) modes
+**40** - ready 75%. I will make pictures for the different (extra) modes
 
 **50** - ready. Pse check. 
 
