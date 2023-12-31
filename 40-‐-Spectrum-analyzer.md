@@ -2,7 +2,7 @@
 
 <br> 
 
-First note: **The spectrum functionality has changed** and can now _also be started from Memory channel mode_.
+**The spectrum functionality has changed** and can now _also be started from Memory channel mode_.
 
 <br> 
 
@@ -15,7 +15,7 @@ The current VFO/Memory frequency will be the _**center frequency**_ of the spect
 
 Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function) _**??? change hyperlink**_
 
-NOTE: in this mode blacklist is limited to 15 frequencies ??? check value 15/200 ???
+> NOTE: in this mode blacklist is limited to 15 frequencies ??? check value 15/200 ???
 
 ##  Button functions
 * `1` / `7` - increases/decreases frequency step between consecutive bars
@@ -51,5 +51,9 @@ NOTE: in this mode blacklist is limited to 15 frequencies ??? check value 15/200
 
 # Documentation
 * Instruction for the Spectrum Analyzer (_initial version_) [QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf](https://github.com/kamilsss655/uv-k5-firmware-custom/files/13802044/QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf)
+
+
+# Note 
+* When spectrum analyzer is active, you cannot communicate with Chirp.
 
 
