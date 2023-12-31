@@ -3,6 +3,8 @@ Buttons have functions assigned to them, these functions can be activated by eit
 # Front keypad
 
 ## `M` 
+<img align="right" width="455" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/83b8d279-b400-4a59-a0f6-1fbbd482926b">
+
 * short press - enter menu
 * short press while channel/frequency scanning - last found channel is preserved on the screen
 * long press - user programmable in the menu: `M Long`
@@ -63,6 +65,7 @@ And NOT (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmw
 * long press - turns on/off key lock all the keys of the Front keypad
 
 # Side buttons
+<img align="right" width="255" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/64dabc4f-6015-411c-b8d1-f752b91b39ee">
 
 ## `PTT` 
 * Push To Talk button.
