@@ -36,7 +36,8 @@ Just goto the page with official released [firmware releases](https://github.com
 * Press flash firmware and a screen pops-up.
 * Select the Com-port where the programming-interface is connected.
 
-> ![USB2Seria](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/f75a316b-431c-4883-9fcd-ffcc6a58f0c1)
+<img width="350" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/f75a316b-431c-4883-9fcd-ffcc6a58f0c1">
+<br> 
 
 * Press Connect and the firmware programming starts (White LED starts flashing) and view the progress in the browser-screen
 * Just wait ... until
