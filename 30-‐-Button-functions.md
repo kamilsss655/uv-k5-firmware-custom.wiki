@@ -80,7 +80,7 @@ And NOT (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmw
 ## `Function button II` 
 * short press - user programmable in the menu: `F2Shrt`
 * long press - user programmable in the menu: `F2Long`
-* this button can also be used to send _tone 1750Hz_ by holding it together with `PTT` button
+* this button can also be used to send _tone 1750Hz_ when `PTT` is pressed.
 
 # External key/microphone
 ## `PTT` 
