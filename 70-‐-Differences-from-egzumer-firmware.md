@@ -25,14 +25,16 @@
 > * The new (default) value is 4 (x128= 4*128= 512ms)
 
 # Modified 
-## Power levels
+## Power level LOW
+
+Decrease of the LOW value
 
  Freq | L | M | H
  -- | -- | -- | --
  145 | 0,45 | 3 | 4,6
  430 | 0,3 | 3 | 3,4
 
-Measured on a UVK5(8) with an SX-600
+Measured on a UVK5(8) with an SX-600 
 
 
 # Removed 
