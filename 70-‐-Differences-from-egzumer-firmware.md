@@ -24,6 +24,17 @@
 > * The original VOX-delay was 1280
 > * The new (default) value is 4 (x128= 4*128= 512ms)
 
+# Modified 
+## Power levels
+
+ Freq | L | M | H
+ -- | -- | -- | --
+ 145 | 0,45 | 3 | 4,6
+ 430 | 0,3 | 3 | 3,4
+
+Measured on a UVK5(8) with an SX-600
+
+
 # Removed 
 
 ## DTMF (menu 45- 54)
