@@ -1,3 +1,29 @@
+# Added
+
+## Spectrum-analyzer 
+* Screen differs in **channel mode** and also in **frequency mode** 
+* Displays _recognizes received memory channels_ op _top of screen_.
+* Switch active Scanlist with `4` and is presented with letters _`SL I`, `SL II`, or `ALL`_ (left on screen, row 3)
+
+> Note: When spectrum analyzer is active, you cannot communicate with Chirp.
+
+## `RxOffs` added to use with **Upconverter** 
+
+8. `RxOffs` - receiver frequency offset value. Used for external [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.)
+
+  * Is this correct URL ???
+  * Perhabs add some text to explain how2use ???
+
+## `VOX` is split up in 2 menu-items 
+
+57. is renamed VOX menu setting to `VOXSen` (VOX sensitivity) to better indicate intent
+10 value is max sensitivity, 1 is min sensitivity, OFF for off
+1. new `VOXDel` (VOX delay) menu setting allows to set VOX delay in the range of 0-10 (in increments of 128ms)
+0 value is no VOX delay which might be useful for packet radio enthusiasts (APRS etc.)
+
+> * The original VOX-delay was 1280
+> * The new (default) value is 4 (x128= 4*128= 512ms)
+
 # Removed 
 
 **Removed DTMF** menu 45 - 54
@@ -20,30 +46,4 @@
 Note:
    * DTMF will _not be supported_ due to limited space.
    * Send DTMF-tones from keyboard are supported.
-
-# Added
-
-## `RxOffs` added to use with **Upconverter** 
-
-8. `RxOffs` - receiver frequency offset value. Used for external [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.)
-
-  * Is this correct URL ???
-  * Perhabs add some text to explain how2use ???
-
-## `VOX` is split up in 2 menu-items 
-
-57. is renamed VOX menu setting to `VOXSen` (VOX sensitivity) to better indicate intent
-10 value is max sensitivity, 1 is min sensitivity, OFF for off
-1. new `VOXDel` (VOX delay) menu setting allows to set VOX delay in the range of 0-10 (in increments of 128ms)
-0 value is no VOX delay which might be useful for packet radio enthusiasts (APRS etc.)
-
-> * The original VOX-delay was 1280
-> * The new (default) value is 4 (x128= 4*128= 512ms)
-
-## Spectrum-analyzer 
-* Screen differs in **channel mode** and also in **frequency mode** 
-* Displays _recognizes received memory channels_ op _top of screen_.
-* Switch active Scanlist with `4` and is presented with letters _`SL I`, `SL II`, or `ALL`_ (left on screen, row 3)
-
-> Note: When spectrum analyzer is active, you cannot communicate with Chirp.
 
