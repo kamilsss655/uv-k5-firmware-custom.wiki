@@ -24,7 +24,7 @@ NOTE: in this mode blacklist is limited to 15 frequencies
 * `1` / `7` - increases/decreases frequency step between consecutive bars
 * `4` - 
   * From VFO-mode: toggles the number of bars (channels) in the graph 
-  * From Memory-channel-mode: selects **scanlist 1, 2, all** selectable by user. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan 
+  * From Memory-channel-mode: selects **scanlist **SL I**, **SL 2**, **All**** selectable by user. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan 
 * `UP` and `DOWN` keys in spectrum channel mode now resets the exclude frequencylist (blacklist)
 * `2` / `8` - increases/decreases frequency step size by which the graph is scrolled with `UP/DOWN` buttons
 * `5` - shows a frequency input box for lower sweep frequency (value in **MHz**, `*` - decimal point)
