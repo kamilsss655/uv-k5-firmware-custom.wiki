@@ -7,7 +7,7 @@
 
 > Note: When spectrum analyzer is active, you cannot communicate with Chirp.
 
-## Adjustable "VOX-delay" to use for Digital communication
+## Adjustable VOX-delay to use for Digital communication
 `VOX` is split up in 2 menu-items 
 
 57. is renamed VOX menu setting to `VOXSen` (VOX sensitivity) to better indicate intent
