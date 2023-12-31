@@ -1,10 +1,10 @@
+<img align="right" width="355" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/c6ad673c-c051-4876-a961-fec5c5c47333">
+
 Buttons have functions assigned to them, these functions can be activated by either pressing `F/#` button first, then the function button (I will call it `F+` call). Other method is by long pressing the function button alone without `F/#`. Most buttons replicate the `F+` with long press, but some buttons might have assigned different functions for `F+` and long press (for example button 5, * and Exit).
 
 # Front keypad
 
 ## `M` 
-<img align="right" width="455" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/83b8d279-b400-4a59-a0f6-1fbbd482926b">
-
 * short press - enter menu
 * short press while channel/frequency scanning - last found channel is preserved on the screen
 * long press - user programmable in the menu: `M Long`
