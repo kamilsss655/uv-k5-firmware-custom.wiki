@@ -22,17 +22,20 @@ NOTE: in this mode blacklist is limited to 15 frequencies
 
 ##  Button functions
 * `1` / `7` - increases/decreases frequency step between consecutive bars
-* `4` - toggles the number of bars (channels) in the graph **/ or **Change scanlist I, II or ALL** ??? mode  ???**
+* `4` - 
+  * From VFO-mode: toggles the number of bars (channels) in the graph 
+  * From Memory-channel-mode: selects **scanlist 1, 2, all** selectable by user. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan 
+* `UP` and `DOWN` keys in spectrum channel mode now resets the exclude frequencylist (blacklist)
 * `2` / `8` - increases/decreases frequency step size by which the graph is scrolled with `UP/DOWN` buttons
 * `5` - shows a frequency input box for lower sweep frequency (value in **MHz**, `*` - decimal point)
 * `3` / `9` - increase/decrease maximum dB value (vertical scale)
 * `6` - toggles receiver bandwidth
 * `*` / `F` - increase/decreases squelch level
 * `0` - toggles modulation type (FM/AM/USB)
-* `Side Button I` - excludes current frequency in the spectrum scan
+* `Side Button I` - excludes current frequency in the spectrum scan (add to blacklist)
 * `Side Button II` - toggles backlight
 * `EXIT` - exits to the previous screen/function
-* `PTT` - switch screen to _**detail monitoring**_ of last received frequency (_see below_)
+* `PTT` - will put radio into **channel memory mode** with the corresponding peak channel
 <br> 
 
 # Detail Monitor screen
@@ -50,7 +53,6 @@ NOTE: in this mode blacklist is limited to 15 frequencies
 <br> 
 
 # Documentation
-* Instruction for the Spectrum Analyzer
-[QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf](https://github.com/kamilsss655/uv-k5-firmware-custom/files/13802044/QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf)
+* Instruction for the Spectrum Analyzer (_initial version_) [QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf](https://github.com/kamilsss655/uv-k5-firmware-custom/files/13802044/QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf)
 
 
