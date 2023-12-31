@@ -14,7 +14,8 @@
   * Is this correct URL ???
   * Perhabs add some text to explain how2use ???
 
-## `VOX` is split up in 2 menu-items 
+## Adjustable "VOX-delay" to use for Digital communication
+`VOX` is split up in 2 menu-items 
 
 57. is renamed VOX menu setting to `VOXSen` (VOX sensitivity) to better indicate intent
 10 value is max sensitivity, 1 is min sensitivity, OFF for off
