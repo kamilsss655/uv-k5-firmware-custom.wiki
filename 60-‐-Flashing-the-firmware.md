@@ -31,7 +31,7 @@ Just goto the page with official released [firmware releases](https://github.com
 
 * Select the latest/desired firmware and look for `🗲FLASH WITH A BROWSER🗲` and the build-in _UV-mod-programming-page_ start. Just wait a moment and the firmware is loaded, or select a different file from your PC.
 
-> ![Flash firmware with browser -V0 12](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/15e9051e-6638-4474-af8c-d4d9cc445b40)
+![Flash firmware with browser -V0 12](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/15e9051e-6638-4474-af8c-d4d9cc445b40)
 
 * Press flash firmware and a screen pops-up.
 * Select the Com-port where the programming-interface is connected.
