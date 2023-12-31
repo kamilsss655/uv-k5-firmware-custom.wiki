@@ -14,6 +14,8 @@
 
 ## Chapters
 
+<img align="right" width="255"  src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/7c929c51-c386-4e33-8332-94ed92e87742">
+
 * [Radio operation](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation)
 * [Menu](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu)
 * [Button functions](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions)
