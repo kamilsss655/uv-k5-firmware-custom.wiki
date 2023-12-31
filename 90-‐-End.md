@@ -12,7 +12,7 @@
 
 **20** - ready. Pse check. **OK.**
 
-**30** - ready. Pse check. 
+**30** - ready. Pse check. Has some ???
 
 **40** - ready 75%. I will make pictures for the different (extra) modes
 
