@@ -2,7 +2,7 @@
 
 **Home** - ready. Pse check. 
 
-**10** - almost ready. Has 1 ???
+**10** - almost ready. **Has 1 ???**
 
 *  Have to add text about Spectrum analyzer scan for 
  
@@ -10,17 +10,19 @@
 
    *  [memory-channels-scanning](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#memory-channels-scanning)
 
+   -  and placed that under 10 or better at page 40 ???
+
 **20** - ready. Pse check. **OK.** 
 
-**30** - ready. Pse check. Has 1 ???
+**30** - ready. Pse check. **Has 1 ???**
 
-**40** - ready 75%. Has 3 x ???. I will make pictures for the different (extra) modes
+**40** - ready 75%. **Has 3 x ???**. I will make _pictures for the different (extra) modes_
 
 **50** - ready. Pse check. 
 
 **60** - ready. Pse check. 
 
-**70** - 80% ready. Pse check. Has 2 x ??? Compare to the content of release descriptions
+**70** - 80% ready. Pse check. _**Has 2 x ???**_. Compare content with _release descriptions_
 
 80 - Not used.
 
