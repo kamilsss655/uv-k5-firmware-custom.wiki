@@ -1,8 +1,29 @@
 # Spectrum Sweep screen
 
 <br> 
+## Additions
 
 **The spectrum functionality has changed** and can now _also be started from Memory channel mode_.
+
+some mods introduced by me:
+
+ENABLE_SPECTRUM_COPY_VFO allowing to exit the spectrum and fine tuning screen with PTT button and copy current peak frequency, modulation, step, bandwidth to VFO. Also entering spectrum will carry these settings from VFO (full integration). Now to enter fine tuning screen in spectrum press MENU button. This allows you to save and respond to the frequencies found much faster.
+
+ENABLE_SPECTRUM_SHOW_CHANNEL_NAME shows channel number and channel name of the peak frequency in spectrum
+
+ENABLE_SPECTRUM_CHANNEL_SCAN this enables spectrum channel scan mode (enter by going into memory mode and press F+5, this allows SUPER fast channel scanning (4.5x faster than regular scanning), regular scan of 200 memory channels takes roughly 18 seconds, spectrum memory scan takes roughly 4 seconds, if you have less channels stored i.e 50 - the spectrum memory scan will take only 1 second
+VOXSen fixed and improved VOX sensitivity setting from menu. Added VoxDel - VOX delay setting allowing to set value to 0 for no VOX delay which might be useful for packet radio enthusiasts (APRS etc.).
+
+### Keyboard shortcuts
+In VFO mode long press 5 to enter scan range mode
+In VFO mode long press 5 then press F+5 to enter spectrum scan range mode
+In Memory Channel mode press F+5 to enter SUPER FAST spectrum channel mode
+Press F+5 to enter spectrum mode
+While in spectrum mode press MENU to enter fine tuning mode
+While in spectrum mode or fine tuning mode short press PTT to copy current modulation, step, frequency, bw and enter VFO mode
+While in spectrum channel mode press 4 to toggle scan lists.
+
+## Regular instructions
 
 <br> 
 
