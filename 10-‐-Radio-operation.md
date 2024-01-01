@@ -22,8 +22,8 @@ In the `channel mode` you can switch between saved memory channels. Memory chann
 To start a frequency scan switch the VFO to frequency mode. Set the start frequency. Set the frequency step (menu `Step`). Start scanning with [custom button scan function](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#custom-button-functions) or by long pressing `* Scan` button.
 
 ### Scan frequency range function
-* switch to frequency mode
-* set upper and lower VFO frequencies to scan range boundaries
+* switch to frequency mode (at least 1 VFO) 
+* set upper and lower VFO frequencies to scan range boundaries (_One must be VFO other can be memory channel_)
 * long-press `5`, `ScnRng` label should show up
 * start scan with long-press `* Scan`
 * it will scan between given boundaries
