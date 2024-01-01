@@ -10,7 +10,9 @@ Editorial checklist, in initialization phase of the wiki.
 **20** - ready. Pse check. **OK.** 
 * Added some text from README.md at 9.`RxOffs`. Pse check.
 
-**30** - ready. Pse check. **Has 1 ??? at `5` functionality**
+**30** - ready. Pse check. **Has 2 ???  at `5` functionality** 
+* From frequncy mode, spectrum starts from that VFO and not centre frequncy ?
+* Long press behaviour
 
 **40** - ready 80%. **Has 5 x ???**. 
 
