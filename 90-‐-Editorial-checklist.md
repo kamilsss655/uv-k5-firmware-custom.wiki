@@ -20,7 +20,7 @@ Editorial checklist, in initialization phase of the wiki.
 
 **30** - ready. Pse check. **Has 1 ???**
 
-**40** - ready 80%. **Has 6 x ???**. I will make _pictures for the different (extra) modes_
+**40** - ready 80%. **Has 5 x ???**. 
 
 **50** - ready. Pse check. 
 
