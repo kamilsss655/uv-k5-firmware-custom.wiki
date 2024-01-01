@@ -14,6 +14,7 @@
    -  and placed that under 10 or better at page 40 ???
 
 **20** - ready. Pse check. **OK.** 
+* Added some text from README.md at 9.`RxOffs`
 
 **30** - ready. Pse check. **Has 1 ???**
 
