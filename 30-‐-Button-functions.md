@@ -34,7 +34,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
   * in **frequency mode** - activates Spectrum-analyzer with centre frequency of the channel
 
 ??? And NOT 
-   * in **frequency mode** - activates [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function)) 
+  * in **frequency mode** - activates [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function)) 
 
 ???
 
