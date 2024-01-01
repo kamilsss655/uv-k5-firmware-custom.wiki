@@ -22,6 +22,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `TxODir` - transmitter frequency offset direction
 1. `TxOffs` - transmitter frequency offset value
 1. `RxOffs` - offsets the receive frequency by any specified amount for use with upconverters (in the range of 0-150Mhz). Allows to fine tune the frequency (1kHz resolution) as opposed to other implementations that use hardcoded offsets, this once set will also allow to tune below 18Mhz limit. 
+   * You can fine tune this setting in even smaller steps by changing `Step` setting to `0.01kHz` and then use `UP/DOWN` buttons to alter `RxOffs` in increments of `0.01kHz`.
    * **IMPORTANT**: Make sure you set this value to 0 if not using an upconverter, when used for the first time. Otherwise it might load some random offset from EEPROM.
 1. `W/N` - bandwidth used by transceiver
    * WIDE - 25kHz
