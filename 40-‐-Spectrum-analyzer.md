@@ -1,16 +1,13 @@
 ## Additions 
 <br>
 
-Some mods introduced by me on the spectrum functionality.
-
 <img align="right" width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/1bded9fc-6aa1-4941-a86d-d324b82409e8">
 
+Some mods introduced by me on the spectrum functionality.
 
 * ENABLE_SPECTRUM_CHANNEL_SCAN this enables _**spectrum channel scan mode**_ (enter by going into memory mode and press F+5, this allows **SUPER fast channel scanning** (4.5x faster than regular scanning). 
 
    Regular scan of 200 memory channels takes roughly 18 seconds, spectrum memory scan takes roughly 4 seconds, if you have less channels stored i.e 50 - the spectrum memory scan will take only 1 second.
-
-   Press `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan 
 
 * ENABLE_SPECTRUM_SHOW_CHANNEL_NAME shows _channel number_ and _channel name_ of the peak frequency in spectrum
 
@@ -20,6 +17,7 @@ Some mods introduced by me on the spectrum functionality.
 * In _Memory Channel mode_ press F+5 to enter **SUPER FAST** _spectrum channel mode_
 * In _VFO-mode_ long press `5` to enter _scan range mode_ (ScnRng on display)
 * In _VFO-mode_ long press `5` then press `F+5` to enter _spectrum scan range mode_
+* Button `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan. 
 
 <br>
 
