@@ -18,7 +18,7 @@
 
 **30** - ready. Pse check. **Has 1 ???**
 
-**40** - ready 75%. **Has 3 x ???**. I will make _pictures for the different (extra) modes_
+**40** - ready 75%. **Has 6 x ???**. I will make _pictures for the different (extra) modes_
 
 **50** - ready. Pse check. 
 
