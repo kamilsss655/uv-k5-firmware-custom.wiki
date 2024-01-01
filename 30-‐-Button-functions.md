@@ -30,7 +30,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 ## `5 NOAA`
 * `F+` - turns on spectrum analyzer
   * in **channel mode** - activates Spectrum-analyzer of the channels
-  * in **frequency mode** - activates Spectrum-analyzer, starting with frequency of the VFO ???
+  * in **frequency mode** - activates Spectrum-analyzer, _starting_ with frequency of the VFO ???
 * long press, activates [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function) ???
 ## `6 H/M/L`
 * `F+` - toggles power levels for current channel
