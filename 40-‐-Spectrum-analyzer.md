@@ -1,15 +1,18 @@
 ## Additions 
 <br>
-** The spectrum functionality has changed ** and can now _also be started from Memory channel mode_.
 
-**???** Text here or below **???**
+Some mods introduced by me on the spectrum functionality.
 
-Some mods introduced by me:
+<img align="right" width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/1bded9fc-6aa1-4941-a86d-d324b82409e8">
 
-* ENABLE_SPECTRUM_CHANNEL_SCAN this enables spectrum channel scan mode (enter by going into memory mode and press F+5, this allows SUPER fast channel scanning (4.5x faster than regular scanning), regular scan of 200 memory channels takes roughly 18 seconds, spectrum memory scan takes roughly 4 seconds, if you have less channels stored i.e 50 - the spectrum memory scan will take only 1 second
-VOXSen fixed and improved VOX sensitivity setting from menu. Added VoxDel - VOX delay setting allowing to set value to 0 for no VOX delay which might be useful for packet radio enthusiasts (APRS etc.).
 
-* ENABLE_SPECTRUM_SHOW_CHANNEL_NAME shows channel number and channel name of the peak frequency in spectrum
+* ENABLE_SPECTRUM_CHANNEL_SCAN this enables _**spectrum channel scan mode**_ (enter by going into memory mode and press F+5, this allows **SUPER fast channel scanning** (4.5x faster than regular scanning). 
+
+   Regular scan of 200 memory channels takes roughly 18 seconds, spectrum memory scan takes roughly 4 seconds, if you have less channels stored i.e 50 - the spectrum memory scan will take only 1 second.
+
+   Press `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan 
+
+* ENABLE_SPECTRUM_SHOW_CHANNEL_NAME shows _channel number_ and _channel name_ of the peak frequency in spectrum
 
 * ENABLE_SPECTRUM_COPY_VFO allowing to exit the spectrum and fine tuning screen with PTT button and copy current peak frequency, modulation, step, bandwidth to VFO. Also entering spectrum will carry these settings from VFO (full integration). Now to enter fine tuning screen in spectrum press MENU button. This allows you to save and respond to the frequencies found much faster.
 
@@ -37,8 +40,8 @@ Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilss
 ##  Button functions
 * `1` / `7` - increases/decreases frequency step between consecutive bars
 * `4` - **???**
-  * From _VFO-mode_: toggles the number of bars (channels) in the graph 
-  * From _Memory-channel-mode_: toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan 
+  * From _VFO-mode_: toggles the number of bars (channels) in the graph. 
+  * From _Memory-channel-mode_: toggles scanlist **SL I**, **SL 2**, **All**. 
 * `2` / `8` - increases/decreases frequency step size by which the graph is scrolled with `UP/DOWN` buttons
 * `5` - shows a frequency input box for lower sweep frequency (value in **MHz**, `*` - decimal point)
 * `3` / `9` - increase/decrease maximum dB value (vertical scale)
