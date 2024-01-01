@@ -5,15 +5,7 @@ Editorial checklist, in initialization phase of the wiki.
 
 **Home** - ready. Pse check. 
 
-**10** - almost ready. **Has 1 ???**
-
-*  Have to add text about Spectrum analyzer scan for 
- 
-   *  [Frequencymemory-scanning](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation/_edit#frequencymemory-scanning)
-
-   *  [memory-channels-scanning](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#memory-channels-scanning)
-
-   -  and placed that under 10 or better at page 40 ???
+**10** - ready. Pse check. 
 
 **20** - ready. Pse check. **OK.** 
 * Added some text from README.md at 9.`RxOffs`. Pse check.
