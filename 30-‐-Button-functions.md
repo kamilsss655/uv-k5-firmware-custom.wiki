@@ -33,8 +33,10 @@ Buttons have functions assigned to them, these functions can be activated by eit
   * in **channel mode** - activates Spectrum-analyzer of the channels
   * in **frequency mode** - activates Spectrum-analyzer with centre frequency of the channel
 
+??? And NOT 
+   * in **frequency mode** - activates [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function)) 
+
 ???
-And NOT (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function)) ???
 
 ## `6 H/M/L`
 * `F+` - toggles power levels for current channel
