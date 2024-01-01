@@ -23,5 +23,5 @@ That content is then copied below, to be processed in the Wiki.
   * unified so now main app as well as spectrum show the same values
 
 **Changes**
-  * `W/N` menu moved to position 2 and renamed to `Bandw`
+  * `W/N` menu moved to position 2 and renamed to `Bandw`  **(Is 10 in v.15)**
   * Bandwidth is displayed in a new format ie. `12.5k` instead of `N`
