@@ -1,7 +1,7 @@
 # Basic operation & configuration
 Radio display is split into upper VFO and lower VFO. You can change upper/lower selection by pressing `F` + `2 A/B` (or by long press `2 A/B`).
 
-Explanation on switching VFO Upper and Lower bij pressing `A/B'or selected RxMode
+Explanation on switching VFO Upper and Lower bij pressing `2 A/B' or selected RxMode
   * The main channel is marked `►` and with PTT active `►TX`
   * A receiving channel is marked `RX` as soon as a signal is received. Other VFO/channel is blocked from RX.
   * With DUAL RX RESPOND, the secondary VFO/channel is marked `>` as temporarily the main channel when something is received there. 
