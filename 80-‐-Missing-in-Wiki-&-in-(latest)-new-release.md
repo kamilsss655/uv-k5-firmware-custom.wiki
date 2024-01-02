@@ -4,7 +4,7 @@ On this page is a checklist of new/changed items that have to be edited in the W
 
 <br>
 
-Check the description per release to see if there is an update that has not yet been processed.
+Check the [description per release](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) to see if there is an update that has not yet been processed.
 That content is then copied below, to be processed in the Wiki.
 
 <br>
