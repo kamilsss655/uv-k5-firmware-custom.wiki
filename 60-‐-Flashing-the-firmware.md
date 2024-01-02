@@ -1,8 +1,8 @@
-# Make an eeprom-backup (once)
+## Make an eeprom-backup (once)
 
 Just to be sure.
 
-## First: Did you make two backups from the EEPROM ?
+### First: Did you make two backups from the EEPROM ?
 
 Make this backup (once) of your radio, with [k5prog-win](https://github.com/OneOfEleven/k5prog-win) in two steps.
 
@@ -11,11 +11,11 @@ Make this backup (once) of your radio, with [k5prog-win](https://github.com/OneO
 
 ![Use K5prog-win to make backup](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/aa0f4ca6-7fb8-4ab7-ab6a-869582e2c283)
 
-## Second: Use Chirp and make backup of the(original) channellist
+### Second: Use Chirp and make backup of the(original) channellist
 
 <br> 
 
-# Flash the latest firmware release
+## Flash the latest firmware release
 
 Flashing firmware is possible with a separate program, but can now be done much more easily from your web browser (Only Chromium based browsers such as Chrome, Edge, Opera).
 
