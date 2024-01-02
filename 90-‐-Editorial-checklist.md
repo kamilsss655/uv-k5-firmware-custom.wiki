@@ -23,7 +23,7 @@ Editorial checklist, in initialization phase of the wiki.
 
 **60** - ready. Pse check. 
 
-**70** - 80% ready. Pse check. _**Has 2 x ???**_. Compare content with _release descriptions_
+**70** - ready. Pse check.
 
 80 - Not used.
 
