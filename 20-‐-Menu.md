@@ -25,6 +25,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `RxOffs` - offsets the receive frequency by any specified amount for use with upconverters (in the range of 0-150Mhz). Allows to fine tune the frequency (1kHz resolution) as opposed to other implementations that use hardcoded offsets, this once set will also allow to tune below 18Mhz limit. 
    * You can fine tune this setting in even smaller steps by changing `Step` setting to `0.01kHz` and then use `UP/DOWN` buttons to alter `RxOffs` in increments of `0.01kHz`.
    * **IMPORTANT**: Make sure you set this value to 0 if not using an upconverter, when used for the first time. Otherwise it might load some random offset from EEPROM.
+   * **Note**: No automatically TX disable to protect the upconverter. [See Issue #27](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/27)
 1. `Scramb` - scrambler, distorts the audio so it would be harder to understand for other listeners, if two radios use the same setting they can communicate
 1. `BusyCL` - busy channel lockout, blocks radio from transmitting because signal is being received (with **BUSY** on screen while PTT is pressed)
 1. `Compnd` - compander (compressor/expander), allows signals with a large dynamic range to be transmitted over facilities that have a smaller dynamic range capability, improves audio quality, both radios should use this option
