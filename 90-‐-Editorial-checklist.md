@@ -12,6 +12,7 @@ Editorial checklist, in initialization phase of the wiki.
 
 **20** - ready. Pse check. **OK.** 
 * Added some text from README.md at 9.`RxOffs`. Pse check.
+* Question: Has the selection for Upconverter **TX transmission blocking**?
 
 **30** - ready. Pse check. **Has 2 ???  at `5` functionality** 
 * From frequency mode, spectrum starts from that VFO and not centre frequncy ?
