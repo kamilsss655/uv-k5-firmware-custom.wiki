@@ -1,4 +1,4 @@
-# Welcome 
+## Welcome 
 
 <img align="right" width="255" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/51e27f6b-57d5-4d22-b7b5-cc3aaa64d047">
 
@@ -12,7 +12,7 @@
 
 * For _more technical information_ go to [README.md](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md).
 
-# Chapters
+## Chapters
 
 <img align="right" width="255"  src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/7c929c51-c386-4e33-8332-94ed92e87742">
 
@@ -24,7 +24,7 @@
 * [Flashing the firmware](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/60-%E2%80%90-Flashing-the-firmware)
 * [Differences from egzumer firmware](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/70-%E2%80%90-Differences-from-egzumer-firmware)
 
-# Translations
+## Translations
 
 The Wiki can be translated into other languages using Google translate. Two languages are predefined below, but if you open one of them, you will be able to select other languages at the top of the translated page.
 
