@@ -1,6 +1,6 @@
 Editorial checklist, in initialization phase of the wiki.
 
-# Checklist for the pages
+##  Checklist for the pages
 <img align="right" width="255" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/acebb5db-6f3a-4696-825c-f45865bdb998">
 
 **Home** - ready. Pse check. 
