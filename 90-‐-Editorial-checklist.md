@@ -11,8 +11,7 @@ Editorial checklist, in initialization phase of the wiki.
 * set upper and lower VFO frequencies to scan range boundaries (_**One must be VFO other can be memory channel**_) ???
 
 **20** - ready. Pse check. **OK.** 
-* Added some text from README.md at 9.`RxOffs`. Pse check.
-* Question: Has the selection for Upconverter **TX transmission blocking**?
+* Added some text from README.md at 10.`RxOffs`. Pse check.
 
 **30** - ready. Pse check. **Has 2 ???  at `5` functionality** 
 * From frequency mode, spectrum starts from that VFO and not centre frequncy ?
