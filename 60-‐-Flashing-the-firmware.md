@@ -2,7 +2,7 @@
 
 Just to be sure.
 
-## First: DID you make two backups from the EEPROM ?
+## First: Did you make two backups from the EEPROM ?
 
 Make this backup (once) of your radio, with [k5prog-win](https://github.com/OneOfEleven/k5prog-win) in two steps.
 
