@@ -1,4 +1,4 @@
-# Menu operation
+## Menu operation
 
 The menu can be accessed with the `M` button (_short press_).
 
@@ -10,7 +10,7 @@ Once the desired menu item is highlighted, pressing the `M`enu key will enter in
 
 Once the menu item is selected, pressing the up and down arrow keys will adjust the setting for that menu item. To confirm the selection, press the `M`enu key. To cancel the selection, press the `EXIT` key.
 
-# Main menu
+## Main menu
 
 The number in front of the menu-item-description is an **_menu item number_** that can be used for quick selection.
 1. `Step` - step of the frequency (in kHz), up/down buttons change frequency by this value, also you can only set a frequency that is multiple of this value. 2.50/5/6.25/10.00/12.50/25.00/8.33 are the steps that can be set by programming software, all other steps are extension from standard software, and can only be selected from this menu entry.
@@ -77,7 +77,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * MAIN TX DUAL RX - always transmits on the primary, listens to both (**`DW`** on screen)
 60. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
 
-# Hidden menu
+## Hidden menu
 
 Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the radio and than Release All Keys.
 
