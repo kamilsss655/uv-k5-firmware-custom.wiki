@@ -1,4 +1,4 @@
-# Basic operation & configuration
+## Basic operation & configuration
 Radio display is split into upper VFO and lower VFO. You can change upper/lower selection by pressing `F` + `2 A/B` (or by long press `2 A/B`).
 
 Explanation on switching VFO _Upper and Lower_ bij pressing `2 A/B` or selected RxMode (Menu 51).
@@ -15,13 +15,13 @@ In the `channel mode` you can switch between saved memory channels. Memory chann
 
 >**Warning** >Do _**not use Quansheng CPS**_ it overwrites custom settings.
 
-# Frequency/Memory scanning
+## Frequency/Memory scanning
 
-## Frequency scanning
+### Frequency scanning
 
 To start a frequency scan switch the VFO to frequency mode. Set the start frequency. Set the frequency step (menu `Step`). Start scanning with [custom button scan function](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#custom-button-functions) or by long pressing `* Scan` button.
 
-### Scan frequency range function
+#### Scan frequency range function
 * switch to frequency mode (at least 1 VFO) ???
 * set upper and lower VFO frequencies to scan range boundaries (_One must be VFO other can be memory channel_) ???
 * long-press `5`, `ScnRng` label should show up
@@ -31,7 +31,7 @@ To start a frequency scan switch the VFO to frequency mode. Set the start freque
 
 `ScnRng` function is also supported by spectrum analyzer. If you activated the function just start [spectrum analyzer](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer#spectrum-sweep-screen).
 
-## Memory-channels scanning
+### Memory-channels scanning
 
 To scan channels saved in the radio memory switch the VFO to Memory mode.
 
@@ -40,13 +40,13 @@ The radio has 2 scanning lists. Each memory-channel can belong to 0, 1 or 2 list
 If you set up the scanning lists you can start scanning by using [custom button scan function](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#custom-button-functions) 
 or by long pressing `* Scan` button. If you press the function button or long press `* Scan` while scanning, the scanning list will be switched, you will see corresponding icon on the top left of the screen: 1, 2 or * (star means: All memory channels). Active scanning list can also be changed with menu `SList`. You can view scan lists and its channels by going to menu: `SList1` or `SList2`.
 
-## Common frequency/channel scanning features
+### Common frequency/channel scanning features
 
 You can change the scan direction while scanning with `UP/DOWN` buttons.
 
 The scan can be stopped with the `EXIT` button, the search result will be ignored and frequency/channel will return to the one that was set before scan begun. Alternatively you can stop the scan with `PTT` or `MENU` button in which case the frequency/channel will be set to the last channel where transmission was found.
 
-# Single frequency scanning (frequency copy), DCS/CTCSS scanning
+## Single frequency scanning (frequency copy), DCS/CTCSS scanning
 
 This function will allow you to find out and copy frequency and coding settings. The frequency search will only work for strong signals. The transmitting radio has to be close. To start a frequency copy (FC) function use `4 FC` function button. Scanner screen will open. Push and hold a PTT button on the other radio. Wait couple of seconds until frequency and code (if used) appears on the screen. The settings can be saved with the `MENU` button. The settings will be save either to a channel or the main VFO, depending in which mode you started the scan.
 
@@ -54,20 +54,20 @@ You can also search only the DCS/CTCSS code for a frequency set on the main VFO.
 
 There is another option of DCS/CTCSS code scanning. Choose desired frequency or a channel. Go to the menu `RxDCS` or `RxCTCS`. Enter the menu option and press `* SCAN` button. A SCAN label will appear. Wait for a radio signal or press the PTT button on the other radio. When code is found the SCAN label will disappear, to save confirm the option with the `MENU` button. It doesn't matter on which of the two menu items you start the scan. Both DCS and CTCSS will always be found, and the menu entry will be changed to the correct one.
 
-# 1750 Hz toneburst for repeater access
+## 1750 Hz toneburst for repeater access
 
 When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Function-button-II`](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/30-%E2%80%90-Button-functions#function-button-ii) (_side key 2, bottom_)
 
 
-# DTMF calling (decoding) is removed.
+## DTMF calling (decoding) is removed.
 
 Removed DTMF (egzumer menu 45 - 54). 
 
 DTMF **will not be supported** due to limited space
 
-# TX on all bands
+## TX on all bands
 
-## Warning
+### Warning
 
 **This modification is UNTESTED and is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and its chipset. DO NOT transmit on illegal frequencies. DO use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, litigation, or other consequences of the misuse of this research firmware and do not accept any culpability. By installing any firmware from this repository, you accept full responsibility for any consequences that may arise and waive the right to pursue legal action against the author(s).**
 
@@ -76,8 +76,6 @@ This option won't give you ability to transmit in any other modulation than FM, 
 As an example against using this for actual communications, consider the following chart for transmission power for a transmission at 27.254MHz:
 
 ![Harmonics-in Spectrum](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/9db7936d-61d1-4c40-a81c-6b5d421fe6a1)
-
-
 
 - 27.254MHz -> **228 microwatts**
 - 54 Mhz -> 2.4 milliwatts
@@ -91,7 +89,7 @@ As an example against using this for actual communications, consider the followi
 
 CREDITS: https://github.com/Tunas1337/UV-K5-Modded-Firmwares#even-bigger-warning
 
-## How to unlock TX on all bands
+### How to unlock TX on all bands
 
 1. Go to [hidden menu](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu#hidden-menu)
 1. Enter menu `F-Lock`
