@@ -9,5 +9,5 @@ That content is then copied below, to be processed in the Wiki.
 
 <br>
 
-## Changes: 01-01-2024: [release v.16 & 16.1](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.16)
+## Changes: [release v.16 & 16.1](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.16)
 incuded in the Wiki on 02-01-2023
