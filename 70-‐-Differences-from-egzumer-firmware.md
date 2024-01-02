@@ -1,6 +1,6 @@
-# Added
+## Added
 
-## Spectrum-analyzer 
+### Spectrum-analyzer 
 * Can also be started from Memory Channel mode.
 * Screen differs in **channel mode** and in **frequency mode** 
 * Displays _recognizes received memory channels_ op _top of screen_.
@@ -8,7 +8,7 @@
 
 > Note: When spectrum analyzer is active, you cannot communicate with Chirp.
 
-## Adjustable VOX-delay to use for Digital communication
+### Adjustable VOX-delay to use for Digital communication
 `VOX` is split up in 2 menu-items 
 
 57. is renamed VOX menu setting to `VOXSen` (VOX sensitivity) to better indicate intent
@@ -19,15 +19,15 @@
 > * The original VOX-delay was 1280
 > * The new (default) value is 4 (x128= 4*128= 512ms)
 
-## `RxOffs` added to use with **Upconverter** 
+### `RxOffs` added to use with **Upconverter** 
 
 8. `RxOffs` - receiver frequency offset value. Used for external [Upconverter](https://en.wikipedia.org/wiki/Block_upconverter#:~:text=A%20block%20upconverter%20(BUC)%20is,u%20band%20or%20C%20band.)
 
   * Is this correct URL ???
   * Perhabs add some text to explain how2use ???
 
-# Modified 
-## Power level LOW
+## Modified 
+### Power level LOW
 
 Decrease of the LOW value
 
@@ -39,9 +39,9 @@ Decrease of the LOW value
 Measured on a UVK5(8) with an SX-600 
 
 
-# Removed 
+## Removed 
 
-## DTMF (menu 45- 54)
+### DTMF (menu 45- 54)
 
 45. `ANI ID` - DTMF communication radio ID
 1. `UPCode` - DTMF code that is sent at the beginning of transmission
