@@ -1,4 +1,4 @@
-# Additions: Extra functionality
+## Additions: Extra functionality
 <br>
 
 <img align="right" width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/1bded9fc-6aa1-4941-a86d-d324b82409e8">
@@ -21,7 +21,7 @@ Some mods introduced by me on the spectrum functionality.
 
 <br>
 
-# Spectrum Sweep screen
+## Spectrum Sweep screen
 <br> 
 
 Press `F`+ `5` to enter the _spectrum mode_ of the **Spectrum analyzer**. 
@@ -35,7 +35,7 @@ Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilss
 
 > NOTE: in this mode blacklist is limited to 15 frequencies **??? check value 15/200 ???**
 
-##  Button functions
+###  Button functions
 * `1` / `7` - increases/decreases frequency step between consecutive bars
 * `4` - **???**
   * From _VFO-mode_: toggles the number of bars (channels) in the graph. 
@@ -55,11 +55,11 @@ Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilss
 
 <br> 
 
-# Detail Monitor screen
+## Detail Monitor screen
 
 <img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/99c85a3d-bfee-4998-a3ea-f2e4dc59a391">
 
-##  Button functions
+###  Button functions
 * `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP/DOWN`
   * LNA$ - Short Low Noise Amplifier $
   * LNA - Low Noise Amplifier
@@ -69,11 +69,11 @@ Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilss
 * `EXIT` - exits to the previous screen of the spectrum analyzer
 <br> 
 
-# Documentation
+## Documentation
 * Instruction for the Spectrum Analyzer (_initial version_) [QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf](https://github.com/kamilsss655/uv-k5-firmware-custom/files/13802044/QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf)
 <br> 
 
-# Note 
+## Note 
 * When spectrum analyzer is active, you cannot communicate with Chirp. 
 
 
