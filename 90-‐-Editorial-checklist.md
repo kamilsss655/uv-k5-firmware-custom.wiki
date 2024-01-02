@@ -17,7 +17,7 @@ Editorial checklist, in initialization phase of the wiki.
 * From frequency mode, spectrum starts from that VFO and not centre frequncy ?
 * Long press behaviour
 
-**40** - ready 90%. **Has 3 x ???**. 
+**40** - ready 90%. Pse check. **Has 3 x ???**. 
 
 **50** - ready. Pse check. 
 
