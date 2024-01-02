@@ -1,4 +1,4 @@
-# Additions 
+# Additions: Extra functionality
 <br>
 
 <img align="right" width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/1bded9fc-6aa1-4941-a86d-d324b82409e8">
@@ -13,7 +13,7 @@ Some mods introduced by me on the spectrum functionality.
 
 * ENABLE_SPECTRUM_COPY_VFO allowing to exit the spectrum and fine tuning screen with PTT button and copy current peak frequency, modulation, step, bandwidth to VFO. Also entering spectrum will carry these settings from VFO (full integration). Now to enter fine tuning screen in spectrum press MENU button. This allows you to save and respond to the frequencies found much faster.
 
-### Button functions, for the extra functionality
+### Button functions
 * In _Memory Channel mode_ press F+5 to enter **SUPER FAST** _spectrum channel mode_
 * In _VFO-mode_ long press `5` to enter _scan range mode_ (ScnRng on display)
 * In _VFO-mode_ long press `5` then press `F+5` to enter _spectrum scan range mode_
