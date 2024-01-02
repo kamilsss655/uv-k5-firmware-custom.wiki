@@ -21,7 +21,9 @@ Editorial checklist, in initialization phase of the wiki.
     * From frequency mode, spectrum starts from that VFO and not centre frequncy ?
     * Long press behaviour
 
-**40** - ready. Pse check. **Has 3 x ???**. 
+**40** - ready. Pse check. 
+
+    * Has 3 x ???**. 
 
 **50** - ready. Pse check. 
 
@@ -29,7 +31,9 @@ Editorial checklist, in initialization phase of the wiki.
 
 **70** - ready. Pse check.
 
-**80** - ready. _Items from release 16 are included_ in Wiki dd 2-1-2024
+**80** - ready. Pse check.
+
+    * _Items from release 16 are included_ in Wiki dd 2-1-2024
 
 **90** - **This page** _can be removed when finished editing_ (Edit this page and look top right for _Delete page_)
 
