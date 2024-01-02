@@ -14,6 +14,7 @@ Once the menu item is selected, pressing the up and down arrow keys will adjust 
 
 The number in front of the menu-item-description is an **_menu item number_** that can be used for quick selection.
 1. `Step` - step of the frequency (in kHz), up/down buttons change frequency by this value, also you can only set a frequency that is multiple of this value. 2.50/5/6.25/10.00/12.50/25.00/8.33 are the steps that can be set by programming software, all other steps are extension from standard software, and can only be selected from this menu entry.
+1. `Bandw` - bandwidth used by transceiver and displayed in format ie. 12.5k (instead of N / W)
 1. `TxPwr` - radio output power (LOW/MID/HIGH)
 1. `RxDCS` - receiver Digital-Coded Squelch, if you enable this, squelch will only unlock if this code is being received. You can start a DCS/CTCSS scan while you are in this menu option by pressing `* SCAN` button
 1. `RxCTCS` - receiver Continuous Tone-Coded Squelch System, squelch will only unlock if this code is being received. You can start a DCS/CTCSS scan while you are in this menu option by pressing `* SCAN` button
@@ -24,9 +25,6 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `RxOffs` - offsets the receive frequency by any specified amount for use with upconverters (in the range of 0-150Mhz). Allows to fine tune the frequency (1kHz resolution) as opposed to other implementations that use hardcoded offsets, this once set will also allow to tune below 18Mhz limit. 
    * You can fine tune this setting in even smaller steps by changing `Step` setting to `0.01kHz` and then use `UP/DOWN` buttons to alter `RxOffs` in increments of `0.01kHz`.
    * **IMPORTANT**: Make sure you set this value to 0 if not using an upconverter, when used for the first time. Otherwise it might load some random offset from EEPROM.
-1. `W/N` - bandwidth used by transceiver
-   * WIDE - 25kHz
-   * NARROW - 12.5kHz
 1. `Scramb` - scrambler, distorts the audio so it would be harder to understand for other listeners, if two radios use the same setting they can communicate
 1. `BusyCL` - busy channel lockout, blocks radio from transmitting because signal is being received (with **BUSY** on screen while PTT is pressed)
 1. `Compnd` - compander (compressor/expander), allows signals with a large dynamic range to be transmitted over facilities that have a smaller dynamic range capability, improves audio quality, both radios should use this option
