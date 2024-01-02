@@ -74,6 +74,6 @@ Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilss
 <br> 
 
 # Note 
-* When spectrum analyzer is active, you cannot communicate with Chirp. **???**
+* When spectrum analyzer is active, you cannot communicate with Chirp. 
 
 
