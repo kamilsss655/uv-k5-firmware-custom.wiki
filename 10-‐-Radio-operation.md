@@ -71,11 +71,11 @@ Sending DTMF-tones from keyboard does work.
 
 ### Warning
 
-This modification is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and chipset. The output stage (TX) of the radio is constructed in such a way that only _the range of 145 MHz and 430 MHz_ can function properly.
+* This modification is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and chipset. The output stage (TX) of the radio is constructed in such a way that only _the range of 145 MHz and 430 MHz_ can function properly.
 
-**DO NOT transmit on illegal frequencies. Use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, lawsuits, or other consequences of misuse of this research firmware and assume no blame whatsoever.**
+* **DO NOT transmit on illegal frequencies. Use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, lawsuits, or other consequences of misuse of this research firmware and assume no blame whatsoever.**
 
-**By installing firmware from this repository, you accept full responsibility for any consequences and waive the right to take legal action against the author(s).**
+* **By installing firmware from this repository, you accept full responsibility for any consequences and waive the right to take legal action against the author(s).**
 
 This option does not allow you to transmit in a modulation other than FM (TX), this is a hardware limitation.
 Switching to AM or SSB only changes the AF (RX) audio output mode of an RF IC. It does not switch the entire IC into AM/SSB mode. This is for listening only (RX).
