@@ -63,7 +63,9 @@ When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Function-b
 
 Removed DTMF (egzumer menu 45 - 54). 
 
-DTMF **will not be supported** due to limited space
+DTMF **decoding will not be supported** due to limited space
+
+Sending DTMF-tones from keyboard does work.
 
 ## TX on all bands
 
