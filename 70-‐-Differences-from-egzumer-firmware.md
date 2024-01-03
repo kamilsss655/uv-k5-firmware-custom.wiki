@@ -1,7 +1,7 @@
 ## Added
 
 ### Spectrum-analyzer 
-* Can also be started from **[Memory Channel mode](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#memory-channels-scanning)**.
+* Can also be started from **[Memory Channel mode](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer#additions-extra-functionality)**.
 * Screen differs in **channel mode** and in **frequency mode** 
 * Displays _recognizes received memory channels_ op _top of screen_.
 * Switch active Scanlist with `4` and is presented with letters _`SL I`, `SL II`, or `ALL`_ (left on screen, row 3)
