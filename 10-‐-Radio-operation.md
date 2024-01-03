@@ -72,7 +72,7 @@ Sending DTMF-tones from keyboard does work.
 
 ### Warning
 
-* This modification is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and chipset. The output stage (TX) of the radio is constructed in such a way that only _the range of 145 MHz and 430 MHz_ can function properly.
+* This modification is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and chipset. The output stage (TX) of the radio is constructed in such a way that only _the range of VHF/UHF  frequencies_ can function properly.
 
 * **DO NOT transmit on illegal frequencies. Use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, lawsuits, or other consequences of misuse of this research firmware and assume no blame whatsoever.**
 
