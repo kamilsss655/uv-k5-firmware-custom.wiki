@@ -30,8 +30,6 @@ Editorial checklist, in initialization phase of the wiki.
 
 **80** - ready. Pse check.
 
-    * _Items from release 16 are included_ in Wiki dd 2-1-2024
-
 **90** - **This page** _can be removed when finished editing_ (Edit this page and look top right for _Delete page_)
 
 
