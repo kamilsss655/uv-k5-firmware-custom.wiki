@@ -71,9 +71,15 @@ Sending DTMF-tones from keyboard does work.
 
 ### Warning
 
-**This modification is UNTESTED and is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and its chipset. DO NOT transmit on illegal frequencies. DO use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, litigation, or other consequences of the misuse of this research firmware and do not accept any culpability. By installing any firmware from this repository, you accept full responsibility for any consequences that may arise and waive the right to pursue legal action against the author(s).**
+This modification is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and chipset. The output stage (TX) of the radio is constructed in such a way that only _the range of 145 MHz and 430 MHz_ can function properly.
 
-This option won't give you the ability to transmit in any other modulation than FM, this is a hardware limitation. Switching to AM or SSB only switches AF audio output mode of a RF IC. It doesn't switch the whole IC into AM/SSB mode. This is for listening only. This firmware is also built with additional lock that blocks TX when AM or SSB is on.
+**DO NOT transmit on illegal frequencies. Use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, lawsuits, or other consequences of misuse of this research firmware and assume no blame whatsoever.**
+
+**By installing firmware from this repository, you accept full responsibility for any consequences and waive the right to take legal action against the author(s).**
+
+This option does not allow you to transmit in a modulation other than FM (TX), this is a hardware limitation.
+Switching to AM or SSB only changes the AF (RX) audio output mode of an RF IC. It does not switch the entire IC into AM/SSB mode. This is for listening only (RX).
+This firmware is built with an additional lock that _blocks TX when AM or SSB is enabled_.
 
 As an example against using this for actual communications, consider the following chart for transmission power for a transmission at 27.254MHz:
 
