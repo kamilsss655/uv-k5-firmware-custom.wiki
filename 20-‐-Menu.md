@@ -1,3 +1,5 @@
+<img align="right" width="200" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/c6ad673c-c051-4876-a961-fec5c5c47333">
+
 ## Menu operation
 
 The menu can be accessed with the `M` button (_short press_).
