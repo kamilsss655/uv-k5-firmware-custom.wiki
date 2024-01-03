@@ -1,6 +1,9 @@
 ## Added
 
+<img align="right" width="275" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/1bded9fc-6aa1-4941-a86d-d324b82409e8">
+
 ### Spectrum-analyzer 
+
 * Can also be started from **[Memory Channel mode](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer#additions-extra-functionality)**.
 * Screen differs in **channel mode** and in **frequency mode** 
 * Displays _recognizes received memory channels_ op _top of screen_.
