@@ -7,10 +7,6 @@ Editorial checklist, in initialization phase of the wiki.
 
 **10** - ready. Pse check. 
 
-    * Has 2 ???** at Scan frequency range function
-    * switch to frequency mode **(at least 1 VFO)** 
-    * set upper and lower VFO frequencies to scan range boundaries (_**One must be VFO other can be memory channel**_) ???
-
 **20** - ready. Pse check.  
 
     * _Added some text from README.md at 10_.`RxOffs`. Pse check.
