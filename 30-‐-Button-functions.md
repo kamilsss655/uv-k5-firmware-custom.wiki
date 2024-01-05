@@ -105,5 +105,5 @@ Available functions:
 * SWITCH VFO - change main VFO to upper/lower
 * VFO/MR - change current VFO mode, frequency mode or channel mode
 * SWITCH DEMODUL - switch to the next demodulation mode (FM/AM/USB)
-* `SWITCH BANDWIDTH` - switches current bandwidth
+* SWITCH BANDWIDTH - switches current bandwidth
 * SPECTRUM - runs [spectrum analyzer](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer) in channel- or frequency mode
