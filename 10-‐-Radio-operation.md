@@ -27,8 +27,8 @@ To start a frequency scan switch the VFO to frequency mode. Set the start freque
 * long-press `5`, `ScnRng` label should show up
 * start scan with long-press `* Scan`
 * it will scan between given boundaries
-* short-press `EXIT` stops scanning.  
-* Second `EXIT` or long-press `EXIT`, or `2 A/B`  to exit `ScnRng` mode
+* short-press `EXIT` or `PTT' stops scanning.  
+* Long-press `EXIT`to exit `ScnRng` mode
 
 `ScnRng` function is also supported by spectrum analyzer. If you activated the function just start [spectrum analyzer](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer#spectrum-sweep-screen).
 
