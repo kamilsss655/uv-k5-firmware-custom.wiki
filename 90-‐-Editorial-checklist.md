@@ -10,8 +10,6 @@ Editorial checklist, in initialization phase of the wiki.
 
 **20** - ready. Pse check.  
 
-    * _Added some text from README.md at 10_.`RxOffs`. Pse check.
-
 **30** - ready. Pse check. 
 
     * Has 2 ???  at `5` functionality** 
