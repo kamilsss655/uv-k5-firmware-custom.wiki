@@ -31,7 +31,9 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * `F+` - turns on spectrum analyzer
   * in **channel mode** - activates Spectrum-analyzer of the channels
   * in **frequency mode** - activates Spectrum-analyzer, _starting_ with frequency of the VFO ???
-* long press, activates [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function) ???
+* long press
+  * in **channel mode** - toggles scan lists that the selected channel is assigned to. You will see `I` and `II` symbols changing on the right side of the channel label
+  * in **frequency mode** - activates [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function)
 ### `6 H/M/L`
 * `F+` - toggles power levels for current channel
 * long press - same
