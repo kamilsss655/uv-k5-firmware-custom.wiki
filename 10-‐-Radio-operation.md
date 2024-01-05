@@ -35,7 +35,7 @@ and
 
 than Continue scanning with `* Scan` or 
 
-* Long-press `5` or Long-press `EXIT`, or Long-press `2 A/B` to _exit ScnRng mode_
+* long-press `5` or long-press `EXIT`, or long-press `2 A/B` to _exit ScnRng mode_
 
 Note: `ScnRng` function is also supported by spectrum analyzer. If you activated the function just start [spectrum analyzer](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer#spectrum-sweep-screen).
 
