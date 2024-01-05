@@ -29,11 +29,11 @@ To start a frequency scan switch the VFO to frequency mode. Set the start freque
 * it will scan between given boundaries
 * long-press `EXIT` to _exit ScnRng mode_ 
 
-and 
+  and 
 
 * short-press `EXIT` or `PTT` _Halt scanning_  (to initial- or last received frequency) 
 
-than Continue scanning with `* Scan` or 
+  than Continue scanning with `* Scan` or 
 
 * long-press `5` or long-press `EXIT`, or long-press `2 A/B` to _exit ScnRng mode_
 
