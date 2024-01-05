@@ -12,10 +12,6 @@ Editorial checklist, in initialization phase of the wiki.
 
 **30** - ready. Pse check. 
 
-    * Has 2 ???  at `5` functionality** 
-    * From frequency mode, spectrum starts from that VFO and not centre frequncy ?
-    * Long press behaviour
-
 **40** - ready. Pse check. 
 
     * Has 3 x ???**. 
