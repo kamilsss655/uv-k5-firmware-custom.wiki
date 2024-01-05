@@ -32,7 +32,7 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 <br> 
 
 * Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function-scnrng) 
-* NOTE: in this mode **Blacklist** is limited to **200 **frequencies
+* NOTE: in this mode **Blacklist** is limited to **200** frequencies
 
 ###  Button functions
 * `1` / `7` - increases/decreases frequency step between consecutive bars
