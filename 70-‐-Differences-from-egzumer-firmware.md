@@ -26,6 +26,8 @@
 
 8. `RxOffs` - receiver frequency offset value. Used for external Upconverter.
 
+   * TX is disabled when RX_OFFSET is set to protect the upconverter
+
 <br>
 
 ## Modified 
