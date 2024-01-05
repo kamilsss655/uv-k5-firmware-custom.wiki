@@ -26,18 +26,17 @@ Some mods introduced by me on the spectrum functionality.
 
 Press `F`+ `5` to enter the _spectrum mode_ of the **Spectrum analyzer**. 
 
-The current VFO/Memory frequency will be the _**start frequency**_ of the spectrum sweep          **??? not the centre frequency but start ???**
+The current VFO/Memory frequency will be the _**start frequency**_ of the spectrum sweep
 
 <img width="300" src="https://github.com/egzumer/uv-k5-firmware-custom/assets/148579604/80dfe424-f5d4-432b-9b95-32d116db9bd9">
 <br> 
 
-Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function-scnrng) 
-
-> NOTE: in this mode blacklist is limited to 15 frequencies **??? check value 15/200 ???**
+* Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function-scnrng) 
+* NOTE: in this mode blacklist is limited to 200 frequencies
 
 ###  Button functions
 * `1` / `7` - increases/decreases frequency step between consecutive bars
-* `4` - **???**
+* `4` - 
   * From _VFO-mode_: toggles the number of bars (channels) in the graph. 
   * From _Memory-channel-mode_: toggles scanlist **SL I**, **SL 2**, **All**. 
 * `2` / `8` - increases/decreases frequency step size by which the graph is scrolled with `UP/DOWN` buttons
