@@ -14,8 +14,6 @@ Editorial checklist, in initialization phase of the wiki.
 
 **40** - ready. Pse check. 
 
-* Pse confirm/check value of **200** for **Blacklist** of [Spectrum-sweep-screen](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer#spectrum-sweep-screen)
-
 **50** - ready. Pse check. 
 
 **60** - ready. Pse check. 
