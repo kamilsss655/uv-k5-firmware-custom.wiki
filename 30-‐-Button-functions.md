@@ -55,7 +55,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * `F+` - turns on CTCSS scanner for current frequency
 * long press
   * in channel mode turns on channel scanner
-  * in frequency mode turns on frequency scanner (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function))
+  * in frequency mode turns on frequency scanner (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function-scnrng))
 * When pressed while channel scan is in progress toggles scan lists 1/2/ALL
 
 ### `F # 🗝`
