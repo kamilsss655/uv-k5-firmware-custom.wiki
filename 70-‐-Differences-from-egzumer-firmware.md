@@ -9,7 +9,8 @@
 * Displays _recognizes received memory channels_ op _top of screen_.
 * Switch active Scanlist with `4` and is presented with letters _`SL I`, `SL II`, or `ALL`_ (left on screen, row 3)
 
-> Note: When spectrum analyzer is active, you cannot communicate with Chirp.
+> [!NOTE]
+> When spectrum analyzer is active, you cannot communicate with Chirp.
 
 ### Adjustable VOX-delay to use for Digital communication
 `VOX` is split up in 2 menu-items 
@@ -19,6 +20,7 @@
 1. new `VOXDel` (VOX delay) menu setting allows to set VOX delay in the range of 0-10 (in increments of 128ms)
 0 value is no VOX delay which might be useful for packet radio enthusiasts (APRS etc.)
 
+> [!NOTE]
 > * The original VOX-delay was 1280
 > * The new (default) value is 4 (x128= 4*128= 512ms)
 
@@ -63,7 +65,7 @@ Measured on a UVK5(8) with an SX-600
 1. `D Decd` - enables DTMF decoder
 1. `D List` - list of DTMF constacts
 
-Note:
-   * DTMF will _not be supported_ due to limited space.
-   * Send DTMF-tones from keyboard are supported.
+> [!NOTE]
+>  * DTMF will _not be supported_ due to limited space.
+>  * Send DTMF-tones from keyboard are supported.
 
