@@ -13,7 +13,8 @@ In the `frequency mode` you enter the frequency manually using the keypad. You c
 
 In the `channel mode` you can switch between saved memory channels. Memory channels can be added manually as mentioned before or with a computer software. You can use either Quansheng `Portable Radio CPS` or the recommended open source software called [`Chirp`](https://github.com/egzumer/uvk5-chirp-driver) (_This link is to special version of EGZUMER-driver_). 
 
->**Warning** >Do _**not use Quansheng CPS**_ it overwrites custom settings.
+> [!WARNING]
+> Do _**not use Quansheng CPS**_ it overwrites custom settings.
 
 ## Frequency/Memory scanning
 
