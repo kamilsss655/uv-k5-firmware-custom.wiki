@@ -1,6 +1,6 @@
 On this page is a checklist of new/changed items that have to be edited in the Wiki
 
-## The Wiki is _up to date_ until release **NUNU v.16.4**
+## The Wiki is _up to date_ until release **NUNU v.16.5**
 
 <br>
 
