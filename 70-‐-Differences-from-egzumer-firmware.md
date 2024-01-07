@@ -48,8 +48,25 @@ Measured on a UVK5(8) with an SX-600
 
 ## Removed 
 
-### UNBLOCK ALL 
-* This (Hidden-menu) option is completely removed, to make radio more _safe by default_
+
+### UNBLOCK ALL (TX on all bands)
+* This (Hidden-menu) option is completely removed, to make radio more _**safe by default**_
+
+As an example against using this radio for actual communications, consider the following chart for transmission power for a transmission at 27.254MHz:
+
+![Harmonics-in Spectrum](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/9db7936d-61d1-4c40-a81c-6b5d421fe6a1)
+
+- 27.254MHz -> **228 microwatts**
+- 54 Mhz -> 2.4 milliwatts
+- 81 Mhz -> 230 milliwatts
+- 109 Mhz -> 558 milliwatts
+- 136 Mhz -> 412 milliwatts
+- 163 Mhz -> 122 milliwatts
+- 190 Mhz -> 14.8 milliwatts
+- 218 Mhz -> 2 milliwatts
+- And finally, on 245 Mhz -> 2.6 milliwatts.
+
+CREDITS: https://github.com/Tunas1337/UV-K5-Modded-Firmwares#even-bigger-warning
 
 ### DTMF (menu 45- 54)
 
