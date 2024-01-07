@@ -48,6 +48,9 @@ Measured on a UVK5(8) with an SX-600
 
 ## Removed 
 
+### UNBLOCK ALL 
+* This (Hidden-menu) option is completely removed, to make radio more _safe by default_
+
 ### DTMF (menu 45- 54)
 
 45. `ANI ID` - DTMF communication radio ID
