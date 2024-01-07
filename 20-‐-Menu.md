@@ -32,14 +32,15 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `BusyCL` - busy channel lockout, blocks radio from transmitting because signal is being received (with **BUSY** on screen while PTT is pressed)
 1. `Compnd` - compander (compressor/expander), allows signals with a large dynamic range to be transmitted over facilities that have a smaller dynamic range capability, improves audio quality, both radios should use this option
 1. `Demodu` - demodulator mode, default is FM, AM/USB can be used for listening only
+1. `RxAGC`- setting to configure built in AGC which applies to all the modulations. The SLOW and FAST settings might protect radio from freezes caused by reception of strong signals.
+   * OFF - completely disables AGC, this might be useful for receiving the most faint signals, with maximum set gain the AGC will not clamp down signal, note: this might cause radio freeze if the received signal is too strong and overloads the radio
+   * SLOW - provides wide dynamic range, works really well overall and is the default setting, might be especially useful for HF AM broadcast stations that broadcast music etc.
+   * FAST - lower dynamic range, might be useful for short voice communication, aviation, where understanding every word is crucial etc.
 1. `ScAdd1` - add channel to scan list 1
 1. `ScAdd2` - add channel to scan list 2
 1. `ChSave` - save current setting to a memory channel
 1. `ChDele` - delete memory channel
 1. `ChName` - modify memory channel name
-1. `SList` - selects which channel is used by memory channel scanner
-1. `SList1` - channels assigned to scan list 1
-1. `SList2` - channels assigned to scan list 2
 1. `ScnRev` - scan resume mode
    * CARRIER - resume scan after signal disappears
    * TIMEOUT - resume scan after 5 seconds pause
@@ -51,9 +52,8 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `M Long` - menu button long press function
 1. `KeyLck` - auto keypad lock option
 1. `TxTOut` - max transmission time limit
-1. `BatSav` - battery save option, the rate between active time and sleep time (OFF/1:1/1:2/1:3/1:4)
+1. `BatSav` - battery save option, the rate between active time and sleep time (OFF/50%/67%/75%/80%)
 1. `Mic` - microphone sensitivity (+1.1dB .. +15.1dB)
-1. `MicBar` - microphone bar that appears while transmitting
 1. `ChDisp` - channel display style (Name + Freq or Number)
 1. `POnMsg` - power on message
 1. `BatTxt` - additional battery value on the status bar in % or V(oltage)
@@ -67,7 +67,6 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `RP STE` - repeater squelch tail eliminator
 1. `1 Call` - one key call channel, lets you quickly switch to the channel with `9 Call` button
 1. `D Live` - displays DTMF codes received by radio in the middle of the screen
-1. `AM Fix` - activates autogain AM fix function
 1. `VOXSen` - sets the VOX sensitivity - voice TX-activation sensitivity level (OFF/1 .. 10, 1-min sensitivity, 10-max sensitivity)
 1. `VOXDel` - sets the VOX delay, 0 setting can be useful for the packet radio, APRS, etc. (range of 0-10, each step increments delay by 128ms, 4 is the default setting)
 1. `BatVol` - battery voltage and percentage
@@ -90,7 +89,6 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the
     * (137-174, 400-430)
     * (137-174, 400-438)
     * DISABLE ALL - disables TX on all frequencies
-    * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to activate](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#how-to-unlock-tx-on-all-bands))
 1. `Tx 200` - enables TX on 200MHz
 1. `Tx 350` - enables TX on 350MHz
 1. `Tx 500` - enables TX on 500MHz
