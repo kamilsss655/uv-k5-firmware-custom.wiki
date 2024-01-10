@@ -5,7 +5,7 @@ The functionality is created with software (firmware) that controls hardware com
 
 These are the ideas and insights from this development project and they are shared so that not only we but also you can enjoy the possibilities that arise.
 
-_**Thank you for the positive responses, ideas and participation **_:+1: 
+_**Thank you for the positive responses, ideas and participation **_ 
 
 Not all wishes are feasible or suitable for this project because there is always the limit of 60Kb in which everything must fit.
 There are several firmware projects with different choices and functionality for this radio.
