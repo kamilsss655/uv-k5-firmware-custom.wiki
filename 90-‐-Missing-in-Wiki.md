@@ -14,10 +14,6 @@ That content is then copied below, to be processed in the Wiki.
 
 <br>
 
-#### Changes: [release v.17.4](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
-
-Parts from the release notes that are still being updated in this online manual/Wiki, are mentioned here ...
-
 #### Changes: [release v.18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
 **New Feature**
