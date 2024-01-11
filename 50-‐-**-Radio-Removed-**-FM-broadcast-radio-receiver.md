@@ -1,3 +1,12 @@
+##  Radio Removed
+
+> With [release 18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.18) the _**FM radio is inactive**_ due space limitations
+>
+> The _free space_ will be used for other features. 
+>
+> Perhabs in future the radio will return in stricted functionality.
+>
+
 ## BROADCAST FM
 The radio is capable of receiving broadcast FM from 76 to 108 MHz. For this it uses a separate chip (BK1080). RDS is not supported.
 
