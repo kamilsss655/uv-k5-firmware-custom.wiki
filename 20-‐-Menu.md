@@ -38,7 +38,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * FAST - lower dynamic range, might be useful for short voice communication, aviation, where understanding every word is crucial etc.
 1. `ScAdd1` - add channel to scan list 1
 1. `ScAdd2` - add channel to scan list 2
-1. `ChSave` - save current setting to a memory channel
+1. `ChSave` - save current setting to a memory channel. Finds last empty channel by default.
 1. `ChDele` - delete memory channel
 1. `ChName` - modify memory channel name
 1. `ScnRev` - scan resume mode
