@@ -20,6 +20,20 @@ Parts from the release notes that are still being updated in this online manual/
 
 ![Knipsel](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/da7cb936-3227-485e-9f36-bc83d138b466)
 
+✨✨ Squelch Tail Elimination now works in spectrum ✨✨
+it is always on regardless of the `STE` menu setting
+squelch off delay in spectrum has been changed from 1000ms to 10ms
+
+* `ChSave` menu finds last empty channel by default
+
+
+#### Changes: [release v.18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
+
+**New Feature**
+`F+MENU`activates Messenger (thanks to great work of @joaquimorg)
+
+**Removed**
+_FM radio_ due to space limitations
 
 
 <br>
