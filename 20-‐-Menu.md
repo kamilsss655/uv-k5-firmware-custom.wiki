@@ -63,7 +63,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `BltTRX` - backlight activation on TX or RX
 1. `Beep` - keypad press beep sound
 1. `Roger` - roger beep at the end of transmission (OFF/ROGER/MDC1200)
-1. `STE` - squelch tail eliminator, eliminates noise at the end of a transmission
+1. `STE` - squelch tail eliminator, eliminates noise at the end of a transmission (ON/OF). In Spectrum always ON.
 1. `RP STE` - repeater squelch tail eliminator
 1. `1 Call` - one key call channel, lets you quickly switch to the channel with `9 Call` button
 1. `D Live` - displays DTMF codes received by radio in the middle of the screen
