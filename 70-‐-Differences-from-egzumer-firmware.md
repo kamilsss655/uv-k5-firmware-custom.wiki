@@ -49,6 +49,12 @@ Measured on a UVK5(8) with an SX-600
 ## Removed 
 
 
+###  FM broadcast radio receiver
+
+With [release 18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.18) the _**FM radio is inactive**_ due space limitations. The _free space_ will be used for other features. Perhabs in future the radio will return in stricted functionality.
+
+<br>
+
 ### UNBLOCK ALL (TX on all bands)
 * This (Hidden-menu) option is completely removed, to make radio more _**safe by default**_
 
