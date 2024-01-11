@@ -29,32 +29,3 @@ That content is then copied below, to be processed in the Wiki.
 Parts from the release notes that are still being updated in this online manual/Wiki, are mentioned here ...
 
 * none.
-
-
-<br>
-
-<br>
-
-### Editorial checklist (per page), in initialization phase of the wiki.
-
-**Home** - ready. Pse check. 
-
-**10** - ready. Pse check. 
-
-**20** - ready. Pse check.  
-
-**30** - ready. Pse check. 
-
-**40** - ready. Pse check. 
-
-**50** - ready. Pse check. 
-
-**60** - ready. Pse check. 
-
-**70** - ready. Pse check.
-
-**80** - ready. Pse check.
-
-**90** - **This page** _can be removed when finished editing_ (Edit this page and look top right for _Delete page_)
-
-
