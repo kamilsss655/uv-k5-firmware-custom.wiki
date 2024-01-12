@@ -6,7 +6,7 @@
 * all the tuning procedures are _now handled by the FM chip_ etc.
 * it has been simplified so the only buttons needed to operate are `KEY_UP` and `KEY_DOWN` to tune channels
 * frequency range and channel spacing have been restored to default USA/Europe settings which may result in improved reception in these regions
-* `EXIT` is used to exit the Radio
+* `EXIT` ends the Radio
 
 **known bugs**
   * dual watch is not working while the radio is on, only primary channel interrupts the radio (this was present in previous implementation as well)
