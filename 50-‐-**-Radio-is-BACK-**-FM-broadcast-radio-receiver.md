@@ -11,6 +11,8 @@
   * dual watch is not working while the radio is on, only primary channel interrupts the radio (this was present in previous implementation as well)
   * sometimes radio skips valid frequency, this is due to the fact that now the FM radio chip determines whether the frequency is valid or not, this is not something that can be controlled in firmware now
 
+> **More info will be added when time to do it **;-)
+>
 > The description here below is _not actual and describes the old functionality_
 
 
