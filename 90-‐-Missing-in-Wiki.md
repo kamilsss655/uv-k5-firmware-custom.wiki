@@ -7,7 +7,7 @@ On this page is a checklist of new/changed items that have to be edited in the W
 
 <br>
 
-### The Wiki is _up to date_ until release **NUNU v.18** :+1:
+### The Wiki is _up to date_ until release **NUNU v.19** :+1:
 
 Check the [description per release](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) to see if there is an update that has not yet been processed.
 That content is then copied below, to be processed in the Wiki.
@@ -33,6 +33,8 @@ That content is then copied below, to be processed in the Wiki.
 **known bugs**
   * dual watch is not working while the radio is on, only primary channel interrupts the radio (this was present in previous implementation as well)
   * sometimes radio skips valid frequency, this is due to the fact that now the FM radio chip determines whether the frequency is valid or not, this is not something that can be controlled in firmware now
+
+** **More info will be added when time to do it ;-)** **
 
 <br>
 
