@@ -75,8 +75,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * DUAL RX RESPOND - listens to both frequencies, if signal is received on the secondary frequency it locks to it for a couple of seconds so you can respond to the call (**`DWR`** on screen)
    * CROSS BAND - always transmits on the MAIN/primary and listens on the secondary frequency (**`XB`** on screen)
    * MAIN TX DUAL RX - always transmits on the primary, listens to both (**`DW`** on screen)
-1. `Passwd`- menu setting: (`sql`is now 49)
-   * allows to set POWER ON PASSWORD from the menu
+1. `Passwd`- allows to set POWER ON PASSWORD from the menu
    * enter PIN with digits on the keyboard and press `MENU` to confirm
    * to disable the `Passwd` setting use `KEY_UP` or `KEY_DOWN` and press `MENU` to confirm
   _**after 3 wrong PIN entries the device will perform a factory reset, erasing all the stored channels and settings**_
