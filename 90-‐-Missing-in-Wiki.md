@@ -8,28 +8,6 @@ On this page you can see how up to date the wiki is.
 
 <br>
 
-### The Wiki is _up to date_ until release **NUNU v.19** :+1:
-
-On this page is a checklist of new/changed items that have to be edited in the Wiki
-
-Check the [description per release](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) to see if there is an update that has not yet been processed.
-That content is then copied below, to be processed in the Wiki.
-
-<br>
-
-#### Changes: [release v.19](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
-
-**FM radio is back**
-* it has been completely rewritten to be _**micro size**_. So there's more space for other fun 👍 
-* all the tuning procedures are now handled by the FM chip etc.
-* it has been simplified so the only buttons needed to operate are KEY_UP and KEY_DOWN to tune channels
-* frequency range and channel spacing have been restored to default USA/Europe settings which may result in improved reception in these regions
-
-**known bugs**
-  * dual watch is not working while the radio is on, only primary channel interrupts the radio (this was present in previous implementation as well)
-  * sometimes radio skips valid frequency, this is due to the fact that now the FM radio chip determines whether the frequency is valid or not, this is not something that can be controlled in firmware now
-
-<br>
 
 #### Changes: [release v.19.1](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
