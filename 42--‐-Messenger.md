@@ -1,6 +1,6 @@
 Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_ 
 
-`F+MENU`activates Messenger
+`F+` `MENU`activates Messenger
 
 **Keys**
 
