@@ -30,6 +30,12 @@
 
    * TX is disabled when RX_OFFSET is set to protect the upconverter
 
+<img align="right" width="255" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/55d021c0-c065-495d-80a6-65d591efafd4">
+
+### Messenger
+
+   `F+MENU`activates Messenger (thanks to great work of @joaquimorg)
+
 <br>
 
 ## Modified 
