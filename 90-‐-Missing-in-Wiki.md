@@ -37,7 +37,7 @@ Keys :
 #### Changes: [release v.19](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
 **FM radio is back**
-* it has been completely rewritten to be micro size
+* it has been completely rewritten to be _**micro size**_. So there's more space for other fun 👍 
 * all the tuning procedures are now handled by the FM chip etc.
 * it has been simplified so the only buttons needed to operate are KEY_UP and KEY_DOWN to tune channels
 * frequency range and channel spacing have been restored to default USA/Europe settings which may result in improved reception in these regions
