@@ -38,7 +38,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * FAST - lower dynamic range, might be useful for short voice communication, aviation, where understanding every word is crucial etc.
 1. `ScAdd1` - add channel to scan list 1
 1. `ScAdd2` - add channel to scan list 2
-1. `ChSave` - save current setting to a memory channel. Finds last empty channel by default.
+1. `ChSave` - save current setting to a current memory channel. 
 1. `ChDele` - delete memory channel
 1. `ChName` - modify memory channel name
 1. `ScnRev` - scan resume mode
@@ -75,13 +75,18 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * DUAL RX RESPOND - listens to both frequencies, if signal is received on the secondary frequency it locks to it for a couple of seconds so you can respond to the call (**`DWR`** on screen)
    * CROSS BAND - always transmits on the MAIN/primary and listens on the secondary frequency (**`XB`** on screen)
    * MAIN TX DUAL RX - always transmits on the primary, listens to both (**`DW`** on screen)
-60. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
+1. `Passwd`- menu setting: (`sql`is now 49)
+   * allows to set POWER ON PASSWORD from the menu
+   * enter PIN with digits on the keyboard and press `MENU` to confirm
+   * to disable the `Passwd` setting use `KEY_UP` or `KEY_DOWN` and press `MENU` to confirm
+  _**after 3 wrong PIN entries the device will perform a factory reset, erasing all the stored channels and settings**_
+1. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
 
 ## Hidden menu
 
 Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the radio and than Release All Keys.
 
-61. `F Lock` - sets the TX frequency band plan. 
+50. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
     * FCC HAM (144-148, 420-450)
     * CE HAM (144-146, 430-440)
