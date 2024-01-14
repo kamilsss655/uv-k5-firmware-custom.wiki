@@ -34,7 +34,7 @@
 
 ### Messenger
 
-   `F+MENU`activates [Messenger](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/42--%E2%80%90-Messenger)
+   `F+` `MENU`activates [Messenger](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/42--%E2%80%90-Messenger)
 
 ### POWER ON PASSWORD
  See [Menu-item 48.`Passwd`](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu).
