@@ -58,7 +58,7 @@ Keys :
 It will not damage your calibration data, but it might erase your stored channels and settings.
 
 **Features**
-* new `Passwd` menu setting:
+* new 48.`Passwd`- menu setting: (`sql`is now 49)
   * allows to set POWER ON PASSWORD from the menu
   * enter PIN with digits on the keyboard and press `MENU` to confirm
   * to disable the `Passwd` setting use `KEY_UP` or `KEY_DOWN` and press `MENU` to confirm
