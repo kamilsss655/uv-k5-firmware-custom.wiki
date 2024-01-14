@@ -12,7 +12,7 @@ On this page you can see how up to date the wiki is.
 
 <br>
 
-#### Changes: [release v.xy.z](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
+### Changes: [release v.xy.z](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
 Parts from the release notes that are still being updated in this online manual/Wiki, are mentioned here ...
 
