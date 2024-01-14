@@ -22,7 +22,7 @@ That content is then copied below, to be processed in the Wiki.
 
 Keys :
 
-<img align="right" width="455" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/55d021c0-c065-495d-80a6-65d591efafd4">
+<img align="right" width="355" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/55d021c0-c065-495d-80a6-65d591efafd4">
 
 * "*" - Change keyboard, Upper case, Lower case, Numeric.
 * "0" - Space, except in numeric mode.
