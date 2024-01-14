@@ -50,7 +50,12 @@ Decrease of the LOW value
 
 Measured on a UVK5(8) with an SX-600 
 
-<br>
+
+### FM radio - (minimum functionality)
+
+* completely rewritten to be **Micro Size**
+
+
 
 ## Removed 
 
