@@ -39,7 +39,7 @@ Numbering of menu-items is based on release 19.1
    * 33 `CHDISP` - Channel display style (name + frequency or number). Set this to Name + Freq
    * 32 `POmMsg` - power on message. Set this to **Message**
    * 33 `BatTxt` - Additional battery value. Set this to **Voltage**
-   * 36 `BackkLt` - Backlight duration. Set this to 2 minutes
+   * 36 `BackkLt` - Backlight duration. Set this to **2 minutes**
    * 47 `RXMode` - Set it to **Main TX Dual RX** - always transmits on the primary channel (marked ►), listens to both.
 
 **And as an option in the [hidden menu](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu#hidden-menu)**
