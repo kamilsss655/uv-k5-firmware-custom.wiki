@@ -34,7 +34,7 @@
 
 ### Messenger
 
-   `F+MENU`activates Messenger (thanks to great work of @joaquimorg)
+   `F+MENU`activates [Messenger](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/42--%E2%80%90-Messenger)
 
 <br>
 
