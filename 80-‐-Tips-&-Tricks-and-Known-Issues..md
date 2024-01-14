@@ -5,7 +5,7 @@ The functionality is created with software (firmware) that controls hardware com
 
 These are the ideas and insights from this development project and they are shared so that not only we but also you can enjoy the possibilities that arise.
 
-_**Thank you for the positive responses, ideas and participation **_ 
+_** Thanks you for the positive responses, ideas and participation **_ 
 
 Not all wishes are feasible or suitable for this project because there is always the limit of 60Kb in which everything must fit.
 There are several firmware projects with different choices and functionality for this radio.
@@ -21,12 +21,12 @@ _**We ENJOY and SHARE this hobby**_
 
 ### What if Spectrum Scan Freezes.
 
-This is caused by a strong signal. The only way to fix this is to lower your gain settings in spectrum (while antenna is disconnected).
+This is caused by a strong signal. The only way to fix this is to lower your gain settings in spectrum (_while antenna is disconnected_).
 
-    * Disconnect the antenna and check if the freezing will stop.
-    * Press M twice
-    * Then reduce the LNA$ and/or LNA parameter.
-    * Connect the antenna again and see if the value can be slightly higher.
+   * _Disconnect the antenna_ and check if the freezing will stop.
+   * Press `M` twice
+   * Then reduce the LNA$ and/or LNA parameter.
+   * _Connect the antenna_ again and see if the value can be slightly higher.
 
 ### Menu - Recommended settings 
 
