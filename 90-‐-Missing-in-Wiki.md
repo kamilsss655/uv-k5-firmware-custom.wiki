@@ -6,7 +6,7 @@ _**Disclaimer**_: This is all a hobby. Also maintaining and updating the Wiki.
 
 On this page you can see how up to date the wiki is.
 
-### The Wiki is _up to date_ until release **NUNU v.19.1** :+1:
+### The Wiki is _up to date_ until release **NUNU v.19.2** :+1:
 
 ** **More info will be added when time to do it ;-)** **
 
