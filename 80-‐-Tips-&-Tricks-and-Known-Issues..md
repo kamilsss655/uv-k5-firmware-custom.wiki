@@ -23,37 +23,29 @@ _**We ENJOY and SHARE this hobby**_
 
 This is caused by a strong signal. The only way to fix this is to lower your gain settings in spectrum (while antenna is disconnected).
 
-* Disconnect the antenna and check if the freezing will stop.
-* Press M twice
-* Then reduce the LNA$ and/or LNA parameter.
-* Connect the antenna again and see if the value can be slightly higher.
+    * Disconnect the antenna and check if the freezing will stop.
+    * Press M twice
+    * Then reduce the LNA$ and/or LNA parameter.
+    * Connect the antenna again and see if the value can be slightly higher.
 
 ### Menu - Recommended settings 
 
 Numbering of menu-items is based on release 19.1
 
-*   1 `Step` - step of the frequency. Set this to **12.50** kHz
+   * 1 `Step` - step of the frequency. Set this to **12.50** kHz
+   * 2 `Bandw`- bandwidth. Set this to **12.50** kHz
+   * 14 `Demodu` - demodulator mode. Put it on **FM.**
+   * 30 `Mic` - microphone sensitivity. Set it **+15.1**dB
+   * 33 `CHDISP` - Channel display style (name + frequency or number). Set this to Name + Freq
+   * 32 `POmMsg` - power on message. Set this to **Message**
+   * 33 `BatTxt` - Additional battery value. Set this to **Voltage**
+   * 36 `BackkLt` - Backlight duration. Set this to 2 minutes
+   * 47 `RXMode` - Set it to **Main TX Dual RX** - always transmits on the primary channel (marked ►), listens to both.
 
-*   2 `Bandw`- bandwidth. Set this to **12.50** kHz
+**And as an option in the [hidden menu](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu#hidden-menu)**
 
-*  14 `Demodu` - demodulator mode. Put it on **FM.**
-
-*  30 `Mic` - microphone sensitivity. Set it **+15.1**dB
-
-*  33 `CHDISP` - Channel display style (name + frequency or number). Set this to Name + Freq
-
-*  32 `POmMsg` - power on message. Set this to **Message**
-
-*  33 `BatTxt` - Additional battery value. Set this to **Voltage**
-
-*  36 `BackkLt` - Backlight duration. Set this to 2 minutes
-
-*  47 `RXMode` - Set it to **Main TX Dual RX** - always transmits on the primary channel (marked ►), listens to both.
-
-**And as an option in the hidden menu**
-
-*  56 `BATCAL` - Battery calibration. Measure the battery voltage with a voltmeter (on the metal loops on the back of the radio) and adjust the value in the menu accordingly.
+   *  56 `BATCAL` - Battery calibration. Measure the battery voltage with a voltmeter (on the metal loops on the back of the radio) and adjust the value in the menu accordingly.
 
                 For my radios this value was 1889 to 1950 and 1896 -> 2021.
 
-*  57 `Battyp` - battery type. The UVK5 (8) is 1600 mAh and the UV5R-Plus often 2200 mAh.
+   *  57 `Battyp` - battery type. The UVK5 (8) is 1600 mAh and the UV5R-Plus often 2200 mAh.
