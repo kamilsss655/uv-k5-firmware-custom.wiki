@@ -4,7 +4,7 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
 
 **Keys**
 
-<img align="right" width="355" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/55d021c0-c065-495d-80a6-65d591efafd4">
+<img align="right" width="400" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/55d021c0-c065-495d-80a6-65d591efafd4">
 
 * `*` - Change keyboard, **U**pper case, **L**ower case, **N**umeric.
 * `0` - Space, except in numeric mode.
@@ -18,7 +18,7 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
 
 **Note**
 
-<img align="right" width="355" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/6f64ded9-ddf7-468c-8b28-1902ffed2435">
+<img align="right" width="400" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/6f64ded9-ddf7-468c-8b28-1902ffed2435">
 
 * When the radio is on the correct frequency and a message is received, but messager not active on screen, a `envelope`-sign is on the screen.
 * The receiving radio does a Conformation - TX with Green-LED (not RED)
