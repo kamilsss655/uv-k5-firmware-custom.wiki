@@ -56,7 +56,7 @@ Measured on a UVK5(8) with an SX-600
 
 ### FM radio - (minimum functionality)
 
-* completely rewritten to be **Micro Size**
+* [completely rewritten](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/50-%E2%80%90-**-Radio-is-BACK-**-FM-broadcast-radio-receiver) to be **Micro Size**
 
 
 
