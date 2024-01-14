@@ -30,7 +30,7 @@ This is caused by a strong signal. The only way to fix this is to lower your gai
 
 ### Menu - Recommended settings 
 
-Numbering of menu-items is based on release 19.1
+Numbering of menu-items is based on _release 19.1_
 
    * 1 `Step` - step of the frequency. Set this to **12.50** kHz
    * 2 `Bandw`- bandwidth. Set this to **12.50** kHz
