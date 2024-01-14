@@ -9,7 +9,7 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
 * `*` - Change keyboard, **U**pper case, **L**ower case, **N**umeric.
 * `0` - Space, except in numeric mode.
 * `F` - Backspace
-* `(Long press) F` - Clear all messages
+* Long-press `F` - Clear all messages
 * `UP` - Recalls last sent message
 * `M` - Transmits message in the frequency of active VFO.
 * `Exit` - Close application
