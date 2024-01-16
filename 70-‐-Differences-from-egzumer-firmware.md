@@ -75,7 +75,7 @@ RX-led turns on/Green in Spectrum only when BlMax > 7  to improve user _experien
 
 ###  FM broadcast radio receiver (_original version_)
 
-With [release 18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.18) the _**FM radio is inactive**_ due space limitations. 
+With [release 18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.18) the _**FM broadcast radio is inactive**_ due space limitations. 
 
 The _free space_ will be used for other features. Perhabs in future the radio will return in stricted functionality.
 
