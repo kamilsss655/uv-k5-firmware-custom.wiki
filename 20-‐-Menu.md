@@ -59,7 +59,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
 1. `BatTxt` - additional battery value on the status bar in % or V(oltage)
 1. `BackLt` - backlight duration  (OFF/ON/configured Time)
 1. `BLMin` - minimal backlight brightness, when the screen backlight turns OFF it will go dim to this value
-1. `BLMax` - maximal backlight brightness, when the screen backlight turns ON it will turn bright to this value. (RX-led stays of on RX when BLMax < 10)
+1. `BLMax` - maximal backlight brightness, when the screen backlight turns ON it will turn bright to this value. (In Spectrum RX-led stays of on RX when BLMax < 8)
 1. `BltTRX` - backlight activation on TX or RX
 1. `Beep` - keypad press beep sound
 1. `Roger` - roger beep at the end of transmission (OFF/ROGER/MDC1200)
