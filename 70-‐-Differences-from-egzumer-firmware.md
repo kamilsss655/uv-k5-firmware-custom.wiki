@@ -62,7 +62,7 @@ Decrease of the LOW value
 Measured on a UVK5(8) with an SX-600 
 
 
-### FM radio - (minimum functionality)
+### FM broadcast radio receiver - _minimum functionality_
 
 * [completely rewritten](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/50-%E2%80%90-**-Radio-is-BACK-**-FM-broadcast-radio-receiver) to be **Micro Size**
 
@@ -73,7 +73,7 @@ RX-led turns on/Green in Spectrum only when BlMax > 7  to improve user _experien
 ## Removed 
 
 
-###  FM broadcast radio receiver
+###  FM broadcast radio receiver (_original version_)
 
 With [release 18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.18) the _**FM radio is inactive**_ due space limitations. The _free space_ will be used for other features. Perhabs in future the radio will return in stricted functionality.
 
