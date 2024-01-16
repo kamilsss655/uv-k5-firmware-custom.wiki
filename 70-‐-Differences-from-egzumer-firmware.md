@@ -39,6 +39,14 @@
 ### POWER ON PASSWORD
  See [Menu-item 48.`Passwd`](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu).
 
+### Squelch Tail tone
+* new `SqTone` sets the squelch tail tone used for RX/TX when no DCS/CTCSS is used to make radio compatible with more expensive radios
+   * default value is `55Hz` - compatible with other Quansheng and Baofeng radios
+   * the `CTCSS` scanner can be used to detect the tail tone other radios are using (it might take a while and take multiple transmissions as the tail transmission is very short)
+      * once found set the `SqTone` to found value and enjoy no squelch sound 😄
+* when CTCSS is used `180* phase shift` tail is enabled for RX/TX to be compatible with more expensive radios
+* non-standard `55Hz` CTCSS code added
+
 <br>
 
 ## Modified 
