@@ -18,7 +18,7 @@
 
 
 
-##  The original functionality of Radio is Removed
+##  Removed - The original functionality of Radio 
 
 > With [release 18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.18) the _**FM radio is inactive**_ due space limitations
 >
