@@ -19,6 +19,8 @@ Some mods introduced by me on the spectrum functionality.
 * In _VFO-mode_ long press `5` then press `F+5` to enter _spectrum scan range mode_
 * Button `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan. 
 
+* Green RX LED turns on in spectrum only when BlMax > 7, to improve user experience in low light conditions
+
 <br>
 
 ## Spectrum Sweep screen
