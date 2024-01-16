@@ -1,4 +1,4 @@
-## **FM radio is back**
+## **FM broadcast radio receiver (_limited functionality_)**
 
 > With [release 19](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/tag/v.19)
 
