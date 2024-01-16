@@ -20,7 +20,7 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
 
 <img align="right" width="400" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/6f64ded9-ddf7-468c-8b28-1902ffed2435">
 
-* When the radio is on the correct frequency and a message is received, but messager not active on screen, a `envelope`-sign is on the screen.
+* When the radio is on the correct frequency and a message is received, but messenger not active on screen, you get an audio notification and a `envelope`-sign is on the screen.
 * The receiving radio does a Conformation - TX with Green-LED (not RED)
 * When that conformation is correctly received on the initual radio, an `+`-sign is printed after the transmitted text
 
