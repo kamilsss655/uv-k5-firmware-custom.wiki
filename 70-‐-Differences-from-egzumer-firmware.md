@@ -79,7 +79,7 @@ With [release 18](https://github.com/kamilsss655/uv-k5-firmware-custom/releases/
 
 The _free space_ will be used for other features. Perhabs in future the radio will return in stricted functionality.
 
-See [FM-broadcast-radio-receiver](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/50-%E2%80%90--FM-broadcast-radio-receiver) 
+More info on [FM-broadcast-radio-receiver](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/50-%E2%80%90--FM-broadcast-radio-receiver) 
 
 <br>
 
