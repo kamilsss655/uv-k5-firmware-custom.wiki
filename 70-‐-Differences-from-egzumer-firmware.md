@@ -69,6 +69,7 @@ Measured on a UVK5(8) with an SX-600
 ### BLMax 
 RX-led turns on/Green in Spectrum only when BlMax > 7  to improve user _experience_ in _low light conditions_
 
+<br>
 
 ## Removed 
 
