@@ -67,7 +67,7 @@ Measured on a UVK5(8) with an SX-600
 * [completely rewritten](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/50-%E2%80%90-**-Radio-is-BACK-**-FM-broadcast-radio-receiver) to be **Micro Size**
 
 ### BLMax 
-Green RX-led turns on in Spectrum only when BlMax = 10, to improve user _experience_ in _low light conditions_
+RX-led turns on/Green in Spectrum only when BlMax > 7  to improve user _experience_ in _low light conditions_
 
 
 ## Removed 
