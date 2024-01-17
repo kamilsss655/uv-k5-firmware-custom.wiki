@@ -16,6 +16,10 @@ Some mods introduced by me on the spectrum functionality.
 
 * Green RX LED turns `on` in spectrum only when BlMax > 7, to improve user experience in _low light conditions_
 
+
+> [!NOTE]
+> Tail tone elimination is not active in Spectrum
+
 ### Button functions
 * In _Memory Channel mode_ press F+5 to enter **SUPER FAST** _spectrum channel mode_
 * In _VFO-mode_ long press `5` to enter _scan range mode_ (ScnRng on display)
