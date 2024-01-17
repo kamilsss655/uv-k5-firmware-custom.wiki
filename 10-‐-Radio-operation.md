@@ -38,8 +38,8 @@ To start a frequency scan switch the VFO to frequency mode. Set the start freque
 
 * long-press `5` or long-press `EXIT`, or long-press `2 A/B` to _exit ScnRng mode_
 
-[!NOTE] 
-`ScnRng` function is also supported by spectrum analyzer. If you activated the function just start [spectrum analyzer](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer#spectrum-sweep-screen).
+> [!NOTE] 
+> `ScnRng` function is also supported by spectrum analyzer. If you activated the function just start [spectrum analyzer](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/40-%E2%80%90-Spectrum-analyzer#spectrum-sweep-screen).
 
 ### Memory-channels scanning
 
@@ -66,8 +66,8 @@ There is another option of DCS/CTCSS code scanning. Choose desired frequency or 
 
 The CTCSS can be used to detect the `tail tone` other radios are using. See [Tips & Tricks  Detect tail tone of other-radio](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/80-%E2%80%90-Tips-&-Tricks-and-Known-Issues#detect-the-tail-tone-of-other-radio-with-ctcss-scanner)
 
-[!NOTE] 
-during scanning RX LED will turn on when signal level > 5
+> [!NOTE] 
+> During scanning RX LED will turn on when signal level > 5
 since we don't hear the audio during the scan, this lets us know that there is some channel activity
 
 ## 1750 Hz toneburst for repeater access
