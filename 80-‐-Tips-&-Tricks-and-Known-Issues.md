@@ -35,6 +35,8 @@ This is caused by a strong signal. The only way to fix this is to lower your gai
    * default value is `55Hz` - compatible with other Quansheng and Baofeng radios
 * when CTCSS is used `180* phase shift` tail is enabled for RX/TX to be compatible with more expensive radios
 
+**Note**: _tail tones below 65Hz are not reliably detected by the CTCSS scanner - likely by the design of the chip and to be fair these are not standard CTCSS tones. they work perfectly when used as SqTone or TxCTCSS/RxCTCSS though_
+
 ### Menu - Recommended settings 
 
 Numbering of menu-items is based on _release 19.1_
