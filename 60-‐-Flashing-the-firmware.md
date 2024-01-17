@@ -16,6 +16,10 @@ Make this backup (once) of your radio, with [k5prog-win](https://github.com/OneO
 
 <br> 
 
+**Step 1 and 2 ready ?** _Now you can continue ...._
+
+<br> 
+
 ## Flash the latest firmware release
 
 Flashing firmware is possible with a separate program, but can now be done much more easily from your web browser (Only Chromium based browsers such as Chrome, Edge, Opera).
