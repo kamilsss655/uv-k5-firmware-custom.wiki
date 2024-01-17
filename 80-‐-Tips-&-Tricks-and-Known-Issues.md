@@ -31,7 +31,6 @@ This is caused by a strong signal. The only way to fix this is to lower your gai
 ### Detect the tail tone of other radio with `CTCSS` scanner
    * the `CTCSS` scanner can be used to detect the tail tone other radios are using (it might take a while and take multiple transmissions as the tail transmission is very short)
       * once found set the `SqTone` to found value and enjoy no squelch sound 😄
-
 * `SqTone` sets the squelch tail tone used for RX/TX when no DCS/CTCSS is used to make radio compatible with more expensive radios
    * default value is `55Hz` - compatible with other Quansheng and Baofeng radios
 * when CTCSS is used `180* phase shift` tail is enabled for RX/TX to be compatible with more expensive radios
