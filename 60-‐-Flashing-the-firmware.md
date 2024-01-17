@@ -12,7 +12,7 @@ Make this backup (once) of your radio, with [k5prog-win](https://github.com/OneO
 
 ![Use K5prog-win to make backup](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/aa0f4ca6-7fb8-4ab7-ab6a-869582e2c283)
 
-### Second: Use Chirp and make backup of the(original) channellist
+### Second: Use Chirp ([EGZUMER version](https://github.com/egzumer/uvk5-chirp-driver)) and make backup of the(original) channellist
 
 <br> 
 
