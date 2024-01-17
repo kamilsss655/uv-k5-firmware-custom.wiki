@@ -16,4 +16,4 @@ On this page you can see how up to date the wiki is.
 
 Parts from the release notes that are still being updated in this online manual/Wiki, are mentioned here ...
 
-* none.
+* none
