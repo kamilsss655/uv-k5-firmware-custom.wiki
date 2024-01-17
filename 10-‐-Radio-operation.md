@@ -64,7 +64,7 @@ You can also search only the DCS/CTCSS code for a frequency set on the main VFO.
 
 There is another option of DCS/CTCSS code scanning. Choose desired frequency or a channel. Go to the menu `RxDCS` or `RxCTCS`. Enter the menu option and press `* SCAN` button. A SCAN label will appear. Wait for a radio signal or press the PTT button on the other radio. When code is found the SCAN label will disappear, to save confirm the option with the `MENU` button. It doesn't matter on which of the two menu items you start the scan. Both DCS and CTCSS will always be found, and the menu entry will be changed to the correct one.
 
-The CTCSS can be used to detect the `tail` tone other radios are using. See [Tips & Tricks  Detect tail tone of other-radio](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/80-%E2%80%90-Tips-&-Tricks-and-Known-Issues#detect-the-tail-tone-of-other-radio-with-ctcss-scanner)
+The CTCSS can be used to detect the `tail tone` other radios are using. See [Tips & Tricks  Detect tail tone of other-radio](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/80-%E2%80%90-Tips-&-Tricks-and-Known-Issues#detect-the-tail-tone-of-other-radio-with-ctcss-scanner)
 
 ## 1750 Hz toneburst for repeater access
 
