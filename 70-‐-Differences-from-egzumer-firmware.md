@@ -47,6 +47,9 @@
 * when CTCSS is used `180* phase shift` tail is enabled for RX/TX to be compatible with more expensive radios
 * non-standard `55Hz` CTCSS code added
 
+### Squelch is 20% more sensitive
+Note: Squelch also protects the radio form freezing when strong signal is encountered, so if you run into freezes you didn't experience before likely you need to turn up your squelch ⬆️
+
 <br>
 
 ## Modified 
