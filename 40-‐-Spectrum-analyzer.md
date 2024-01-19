@@ -25,6 +25,9 @@ Some mods introduced by me on the spectrum functionality.
 * In _VFO-mode_ long press `5` to enter _scan range mode_ (ScnRng on display)
 * In _VFO-mode_ long press `5` then press `F+5` to enter _spectrum scan range mode_
 * Button `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan. 
+* `FN2` - activates _spectrum channel mode **normalization function**_, that brings up all of the RSSI readings to the peak value. Resolves the 'valley problem' with channels hiding behind other channels of higher noise floor
+  * _**To use it**_, wait until there are _no active TX peaks_ across the whole spectrum and press `FN2`
+  * _**To turn it off**_ press `FN2` again or use the reset blacklist `UP/DOWN` buttons 
 
 <br>
 
@@ -54,8 +57,8 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 * `*` / `F` - increase/decreases squelch level
 * `0` - toggles modulation type (FM/AM/USB)
 * `Side Button I` - excludes current frequency in the spectrum scan (add to blacklist)
-* `Side Button II` - toggles backlight
-* `UP` and `DOWN` keys in spectrum channel mode now resets the exclude frequencylist (blacklist)
+* `Side Button II` - activates spectrum channel mode normalization function,
+* `UP` and `DOWN` keys in spectrum channel mode now resets the exclude frequencylist (blacklist) and normalization function
 * `Menu` to enter fine tuning mode (see Detail Monitor Screen)
 * `EXIT` - exits to the previous screen/function
 * `PTT` - will copy current modulation, step, frequency, bw and enter VFO mode
