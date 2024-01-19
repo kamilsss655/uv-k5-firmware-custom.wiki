@@ -13,12 +13,9 @@ Some mods introduced by me on the spectrum functionality.
 
 * ENABLE_SPECTRUM_COPY_VFO allowing to exit the spectrum and fine tuning screen with `PTT` and copy current peak frequency, modulation, step, bandwidth to VFO. Also entering spectrum will carry these settings from VFO (full integration). Now to enter fine tuning screen in spectrum press `MENU`. This allows you to save and respond to the frequencies found much faster.
 
-
 * Green RX LED turns `on` in spectrum only when `BlMax` > 7, to improve user experience in _low light conditions_
 
-
-> [!NOTE]
-> Tail tone elimination is not active in Spectrum
+* Squelch Tail Elimination works in spectrum
 
 ### Button functions
 * In _Memory Channel mode_ press `F+5` to enter **SUPER FAST** _spectrum channel mode_
