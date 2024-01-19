@@ -15,7 +15,7 @@ Some mods introduced by me on the spectrum functionality.
 
 * Green RX LED turns `on` in spectrum only when `BlMax` > 7, to improve user experience in _low light conditions_
 
-* Squelch Tail Elimination works in spectrum
+* Squelch Tail tone Elimination works in spectrum
 
 ### Button functions
 * In _Memory Channel mode_ press `F+5` to enter **SUPER FAST** _spectrum channel mode_
