@@ -21,7 +21,7 @@ Some mods introduced by me on the spectrum functionality.
 > Tail tone elimination is not active in Spectrum
 
 ### Button functions
-* In _Memory Channel mode_ press F+5 to enter **SUPER FAST** _spectrum channel mode_
+* In _Memory Channel mode_ press `F+5` to enter **SUPER FAST** _spectrum channel mode_
 * In _VFO-mode_ long press `5` to enter _scan range mode_ (ScnRng on display)
 * In _VFO-mode_ long press `5` then press `F+5` to enter _spectrum scan range mode_
 * Button `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan. 
