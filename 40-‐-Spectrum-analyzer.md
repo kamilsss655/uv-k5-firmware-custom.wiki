@@ -57,7 +57,7 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 * `*` / `F` - increase/decreases squelch level
 * `0` - toggles modulation type (FM/AM/USB)
 * `Side Button I` - excludes current frequency in the spectrum scan (add to blacklist)
-* `Side Button II` - activates spectrum channel mode normalization function (wait until there are _no active TX peaks_ in spectrum)
+* `Side Button II` - activates spectrum channel mode normalization function (don't press until _no active TX peaks_ in spectrum)
 * `UP` and `DOWN` keys in spectrum channel mode now resets _the exclude frequencylist_ (blacklist) and _normalization function_
 * `Menu` to enter fine tuning mode (see Detail Monitor Screen)
 * `EXIT` - exits to the previous screen/function
