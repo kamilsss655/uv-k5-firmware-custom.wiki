@@ -84,7 +84,5 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 <br> 
 
 ## Note 
-* When spectrum analyzer is active, you cannot communicate with Chirp. 
-* In Spectrum the Squelch Tail Eliminator is always ON (menu 40.`STE`)
-
+* When spectrum analyzer is active, you cannot communicate with Chirp
 
