@@ -61,7 +61,7 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 * `UP` and `DOWN` keys in spectrum channel mode now resets _the exclude frequencylist_ (blacklist) and _normalization function_
 * `Menu` to enter fine tuning mode (see Detail Monitor Screen)
 * `EXIT` - exits to the previous screen/function
-* `PTT` - will copy current modulation, step, frequency, bw and enter VFO mode
+* `PTT` - will copy current modulation, step, frequency, bw and enter _VFO mode_
 
 <br> 
 
