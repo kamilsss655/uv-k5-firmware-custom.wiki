@@ -11,7 +11,7 @@ Some mods introduced by me on the spectrum functionality.
 
 * ENABLE_SPECTRUM_SHOW_CHANNEL_NAME shows _channel number_ and _channel name_ of the peak frequency in spectrum
 
-* ENABLE_SPECTRUM_COPY_VFO allowing to exit the spectrum and fine tuning screen with `PTT` button and copy current peak frequency, modulation, step, bandwidth to VFO. Also entering spectrum will carry these settings from VFO (full integration). Now to enter fine tuning screen in spectrum press MENU button. This allows you to save and respond to the frequencies found much faster.
+* ENABLE_SPECTRUM_COPY_VFO allowing to exit the spectrum and fine tuning screen with `PTT` and copy current peak frequency, modulation, step, bandwidth to VFO. Also entering spectrum will carry these settings from VFO (full integration). Now to enter fine tuning screen in spectrum press `MENU`. This allows you to save and respond to the frequencies found much faster.
 
 
 * Green RX LED turns `on` in spectrum only when `BlMax` > 7, to improve user experience in _low light conditions_
@@ -24,7 +24,7 @@ Some mods introduced by me on the spectrum functionality.
 * In _Memory Channel mode_ press `F+5` to enter **SUPER FAST** _spectrum channel mode_
 * In _VFO-mode_ long press `5` to enter _scan range mode_ (ScnRng on display)
 * In _VFO-mode_ long press `5` then press `F+5` to enter _spectrum scan range mode_
-* Button `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan. 
+* `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan. 
 * `FN2` - toggles _spectrum channel mode **normalization function**_, that brings up all of the RSSI readings to the peak value. Resolves the 'valley problem' with channels hiding behind other channels of higher noise floor
   * _**To use it**_, wait until there are _no active TX peaks_ across the whole spectrum and press `FN2`
   * _**To turn it off**_ press `FN2` again or use the reset blacklist `UP/DOWN` buttons 
