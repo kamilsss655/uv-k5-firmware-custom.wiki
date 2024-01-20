@@ -1,4 +1,4 @@
-## What if Spectrum Scan Freezes.
+## What if Spectrum Scan Freezes
 
 This is caused by a strong signal. The only way to fix this is to lower your gain settings in spectrum (_while antenna is disconnected_).
 
@@ -6,6 +6,10 @@ This is caused by a strong signal. The only way to fix this is to lower your gai
    * Press `M` twice
    * Then reduce the LNA$ and/or LNA parameter.
    * _Connect the antenna_ again and see if the value can be slightly higher.
+
+## What if AM reception is distorted/overloaded
+
+   * lower the gain in spectrum. Just like with Spectrum scan freeze?
 
 ## Detect the tail tone of other radio with `CTCSS` scanner
    * the `CTCSS` scanner can be used to detect the tail tone other radios are using (it might take a while and take multiple transmissions as the tail transmission is very short)
