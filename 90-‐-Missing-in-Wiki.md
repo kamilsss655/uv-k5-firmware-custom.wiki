@@ -30,9 +30,6 @@ Parts from the release notes that are still being updated in this online manual/
    * `KEY 2` normalization function toggle
    * `KEY 8` backlight toggle
 
-**Fixes**
-* fixed normalize function toggle to work more reliably (previous release fix)
-
 *********
 
 ### Changes: [release v.19.9 ans v.19.10] Fixes
