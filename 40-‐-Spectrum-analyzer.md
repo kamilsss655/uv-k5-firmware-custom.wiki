@@ -24,7 +24,7 @@ Some mods introduced by me on the spectrum functionality.
    * `BL` - blacklist applied indicator
    * `ATT` - attenuation applied indicator
    * `N(0x)` - normalization function applied indicator
-* screen auto-adjusts after normalization function has been applied
+* Screen auto-adjusts after normalization function has been applied
 
 ### Button functions
 * In _Memory Channel mode_ press `F+5` to enter **SUPER FAST** _spectrum channel mode_
