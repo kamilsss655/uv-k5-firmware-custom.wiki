@@ -32,7 +32,7 @@ Parts from the release notes that are still being updated in this online manual/
 
 *********
 
-### Changes: [release v.19.9 ans v.19.10] Fixes
+### Changes: [release v.19.9 and v.19.10] Fixes. No Wiki update
 
 ### Changes: [release v.xy.z](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
