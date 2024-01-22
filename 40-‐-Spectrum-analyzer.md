@@ -17,10 +17,10 @@ Some mods introduced by me on the spectrum functionality.
 
 * Squelch Tail tone Elimination works in spectrum (if matches settings in menu-`SqTone` )
 
-* ✨ new spectrum channel mode attenuate function ✨
+* Attenuate function
    * sometimes there is a channel that has some interference, opening squelch randomly etc., before we had to either blacklist such channel or move the squelch threshold line higher, with this feature we can just attenuate particular channel
    * in order to use it press `F2` when RX is on, it will apply attenuation to the currently listened channel
-* ✨ new spectrum channel mode indicators (on bottom center of the screen)✨
+* Mode indicators (on bottom center of the screen)
    * `BL` - blacklist applied indicator
    * `ATT` - attenuation applied indicator
    * `N(0x)` - normalization function applied indicator
