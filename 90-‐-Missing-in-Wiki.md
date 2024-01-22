@@ -35,15 +35,7 @@ Parts from the release notes that are still being updated in this online manual/
 
 *********
 
-### Changes: [release v.19.9](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
-
-**Fixes**
-* fix AM audio clipping in spectrum bug introduced in `v.19.4`
-the sticky squelch solution was resetting the AGC during RX, so the audio was overloaded each time the AGC was reset
-* [#76](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/76) - remove beep on startup option
-
-* add slight delay to spectrum RSSI read during active RX to save battery life
-* charging indicator turned off, as it doesn't work anyway
+### Changes: [release v.19.9 ans v.19.10] Fixes
 
 ### Changes: [release v.xy.z](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
