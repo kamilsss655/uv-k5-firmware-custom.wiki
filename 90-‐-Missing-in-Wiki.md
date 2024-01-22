@@ -19,7 +19,7 @@ Parts from the release notes that are still being updated in this online manual/
 * ✨✨ new spectrum channel mode attenuate function ✨✨
    * sometimes there is a channel that has some interference, opening squelch randomly etc., before we had to either blacklist such channel or move the squelch threshold line higher, with this feature we can just attenuate particular channel
    * in order to use it press `F2` when RX is on, it will apply attenuation to the currently listened channel
-* ✨✨ new spectrum channel mode indicators ✨✨
+* ✨✨ new spectrum channel mode indicators (on bottom center of the screen)✨✨
    * `BL` - blacklist applied indicator
    * `ATT` - attenuation applied indicator
    * `N(0x)` - normalization function applied indicator
