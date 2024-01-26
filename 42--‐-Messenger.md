@@ -25,7 +25,9 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
 * When that conformation is correctly received on the initual radio, an `+`-sign is printed after the transmitted text
 
 
-# ✨ new ChaCha20 256 bit encryption for the messenger ✨
+# ✨ NEW Encryption ✨
+
+* ✨✨ new ChaCha20 256 bit encryption for the messenger ✨✨
   * allows sending and receiving encrypted messages
   * new EncKey menu item
    * for more details please see the [encryption](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/44-%E2%80%90-Encryption)
@@ -33,7 +35,6 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
     * TX on LOW power
     * use 25k bandwidth
     * make sure there is at least 1 meter distance between two devices
-
 
 
 
