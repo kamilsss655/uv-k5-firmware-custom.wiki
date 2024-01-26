@@ -24,20 +24,24 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
 * The receiving radio does a Conformation - TX with Green-LED (not RED)
 * When that conformation is correctly received on the initual radio, an `+`-sign is printed after the transmitted text
 
+<br>
+
+<br>
+
+<br>
 
 # ✨ NEW Encryption ✨
 
-* ✨✨ new ChaCha20 256 bit encryption for the messenger ✨✨
-  * allows sending and receiving encrypted messages
-  * new `EncKey` menu item
-   * for more details please see the [encryption](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/44-%E2%80%90-Encryption)
-  * if you are testing with two radios locally make sure:
-    * TX on LOW power
-    * **use 25k bandwidth**
-    * make sure there is at least 1 meter distance between two devices
+* The messenger now uses ChaCha20 256 bit encryption. 
+  * Allows sending and receiving encrypted messages between radio's with the same EncKey, or loaded via Settings with Chirp
+  * The encryption key can be changed with menu item new 49.`EncKey`
+  * Encryption can NOT be switched OFF
+  * This new Messenger is not completely bakward compatible with old version (< rel 20)
+  * The radio `Bandwidth` must be set to 25K
+  * Make sure there is at least 1 meter distance between two devices
 
 
-The encryption technique is explained in a [separate chapter 44](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/44-%E2%80%90-Encryption)
+The encryption technique is explained in details in a [separate chapter Encryption](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/44-%E2%80%90-Encryption)
 
 
 
