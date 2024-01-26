@@ -79,6 +79,7 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * enter PIN with digits on the keyboard and press `MENU` to confirm
    * to disable the `Passwd` setting use `KEY_UP` or `KEY_DOWN` and press `MENU` to confirm
    * after **3 wrong PIN entries** the device will perform _**a factory reset**_, erasing all the stored channels and settings
+1. `EncKey` - presents hashed value of encryption key. Bij pressing `M` new 10 characters password can be entered.
 1. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
 
 ## Hidden menu
