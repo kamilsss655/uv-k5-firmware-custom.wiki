@@ -79,14 +79,14 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * enter PIN with digits on the keyboard and press `MENU` to confirm
    * to disable the `Passwd` setting use `KEY_UP` or `KEY_DOWN` and press `MENU` to confirm
    * after **3 wrong PIN entries** the device will perform _**a factory reset**_, erasing all the stored channels and settings
-1. `EncKey` - presents hashed value of encryption key. Bij pressing `M` new 10 characters password can be entered.
+1. `EncKey` - presents hashed value of encryption key. By pressing `M` a new 10 characters password can be entered.
 1. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
 
 ## Hidden menu
 
 Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the radio and than Release All Keys.
 
-50. `F Lock` - sets the TX frequency band plan. 
+51. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
     * FCC HAM (144-148, 420-450)
     * CE HAM (144-146, 430-440)
