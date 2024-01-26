@@ -24,7 +24,10 @@ Some mods introduced by me on the spectrum functionality.
    * `BL` - blacklist applied indicator
    * `ATT` - attenuation applied indicator
    * `N(0x)` - normalization function applied indicator
-* Screen auto-adjusts after normalization function has been applied
+* Screen auto-adjusts after normalization function has been applied:
+
+<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/48e5ad1e-0f85-49bc-8851-4fc450295839">
+<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/f840f6cb-3f30-4f2b-9466-c682f65a7676">
 
 ### Button functions
 * In _Memory Channel mode_ press `F+5` to enter **SUPER FAST** _spectrum channel mode_
