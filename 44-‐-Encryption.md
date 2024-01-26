@@ -8,7 +8,7 @@ The encryption key used has 256 bits.
 
 It is derived from the 10 characters password (80 bits) set by the user in the `EncKey` menu item and is stored in the EEPROM memory of the device.
 
-The [key derivation function](https://en.wikipedia.org/wiki/Key_derivation_function) provides 256 bit encryption key by combining 4 x 64 bit hash of the same (80 bits) password. Each hash is generated with a different 64 bit salt.
+The [key derivation function](https://en.wikipedia.org/wiki/Key_derivation_function) provides 256 bit encryption key by combining 4 x 64 bit hashes of the same (80 bits) password. Each hash is generated with a different 64 bit salt.
 The encryption key is stored in the RAM memory of the device and is lost once the device is powered down.
 
 So the actual encryption key is never stored permanently in the EEPROM memory, instead it is calculated when needed.
