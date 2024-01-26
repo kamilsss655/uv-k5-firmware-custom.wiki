@@ -13,7 +13,7 @@ The encryption key is stored in the RAM memory of the device and is lost once th
 
 So the actual encryption key is never stored permanently in the EEPROM memory, instead it is calculated when needed.
 
-Of course if the EEPROM password is read, it can be copied to other devices and they these devices will derive it to the same encryption key, which is actually desired as it allows setting up multiple encrypted radios in bulk via CHIRP.
+Of course if the EEPROM password is read, it can be copied to other devices and these devices will derive it to the same encryption key, which is actually desired as it allows setting up multiple encrypted radios in bulk via CHIRP.
 
 The device generates a second short 8 ASCII chars hash from the (80 bits) password, but with different display salt so users can compare these hashes and determine if they are both using the same key. It is not used for an actual encryption.
 
