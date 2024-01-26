@@ -15,6 +15,8 @@ In the `channel mode` you can switch between saved memory channels. Memory chann
 
 > [!WARNING]
 > Do _**not use Quansheng CPS**_ it overwrites custom settings.
+>
+> Do _**not use the (original) Chirp**_ but the above mentioned _special version of EGZUMER-driver_
 
 ## Frequency/Memory scanning
 
