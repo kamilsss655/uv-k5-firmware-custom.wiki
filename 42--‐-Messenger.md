@@ -37,6 +37,9 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
     * make sure there is at least 1 meter distance between two devices
 
 
+The encryption technique is explained in a [separate chapter 44](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/44-%E2%80%90-Encryption)
+
+
 
 
 
