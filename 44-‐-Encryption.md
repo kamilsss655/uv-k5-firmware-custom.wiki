@@ -4,9 +4,16 @@ _(describes functionality from the user perspective, to be edited by Erik once r
 ### Encryption algorithm
 This firmware uses [ChaCha20](https://en.wikipedia.org/wiki/Salsa20#ChaCha20_adoption) as the encryption algorithm (based on the library written by @grigorig [https://github.com/grigorig/chachapoly](https://github.com/grigorig/chachapoly)).
 ### Encryption key
-The encryption key used has 256bits.
+The encryption key used has 256 bits.
 
-It is derived from 
+It is derived from the 10 characters password (80 bits) set by the user in the `EncKey` menu item and is stored in the EEPROM memory of the device.
+
+The [key derivation function](https://en.wikipedia.org/wiki/Key_derivation_function) provides 256 bit encryption key by combining 4 x 64 bit hash of the same (80 bits) password. Each hash is generated with a different 64 bit salt.
+The encryption key is stored in the RAM memory of the device and is lost once the device is powered down.
+
+So the actual encryption key is never stored permanently in the EEPROM memory, instead it is calculated when needed.
+
+The device generates a second short 8 ASCII chars hash from the (80 bits) password, but with different display salt so users can compare these hashes and determine if they are both using the same key. It is not used for an actual encryption.
 
 ### Random number generator
 Random numbers are used to generate a different, random nonce with each invocation of the of the encryption algorithm. This makes each message look different to third parties, even if the message contains the same plaintext content.
@@ -17,7 +24,7 @@ This comes with some security caveats, such as the fact that third parties may g
 * XOR the noise reading from the BK4819 and the RSSI reading from the FM Radio chip (of the currently listening frequency),
 * condition the random sequence so each random byte must be different by 10% from the previous one.
 ### Hash function
-The hash operations are performed using [Fowler–Noll–Vo hash function](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function).
+The hash operations are performed using a 64 bit [Fowler–Noll–Vo hash function](https://en.wikipedia.org/wiki/Fowler%E2%80%93Noll%E2%80%93Vo_hash_function).
 
 ### Packets
 Packet structure:
