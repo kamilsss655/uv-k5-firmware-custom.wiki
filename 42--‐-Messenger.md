@@ -30,9 +30,11 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
 
 <br>
 
+<br>
+
 # ✨ NEW Encryption ✨
 
-* The messenger now uses ChaCha20 256 bit encryption. 
+* The messenger now uses _ChaCha20 256 bit encryption_. 
   * Allows sending and receiving encrypted messages between radio's with the same EncKey, or loaded via Settings with Chirp
   * The encryption key can be changed with menu item new 49.`EncKey`
   * Encryption can NOT be switched OFF
