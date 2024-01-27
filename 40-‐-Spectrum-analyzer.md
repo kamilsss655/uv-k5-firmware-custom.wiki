@@ -40,7 +40,8 @@ Some mods introduced by me on the spectrum functionality.
 * `KEY 6` toggles the bandwidth between **5**, **6.25**, **8.33**, **12.5** and **25** kHz
 * `KEY 8` backlight toggle
 * `KEY *` and `KEY F` adjusts the squelch level which is represented by the dotted line.
-* `FN2` When **RX is on**, pressing `FN2` will apply _attenuation_ to the currently listened channel
+* `FN1` While **RX is on**, pressing `FN1` will put the current channel on the _blacklist_. You'll see a `BL` indicator at the bottom of the screen. 
+* `FN2` While **RX is on**, pressing `FN2` will apply _attenuation_ to the currently listened channel.
 <br>
 
 ## Spectrum Sweep screen
