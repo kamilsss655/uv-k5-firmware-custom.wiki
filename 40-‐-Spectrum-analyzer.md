@@ -32,13 +32,12 @@ Some mods introduced by me on the spectrum functionality.
 * In _Memory Channel mode_ press `F+5` to enter **SUPER FAST** _spectrum channel mode_
 * In _VFO-mode_ long press `5` to enter _scan range mode_ (ScnRng on display)
 * In _VFO-mode_ long press `5` then press `F+5` to enter _spectrum scan range mode_
-* `KEY 2` normalization function toggle
-* `4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan. 
-* `KEY 8` backlight toggle
 * `KEY 2` - toggles _spectrum channel mode **normalization function**_, that brings up all of the RSSI readings to the peak value. Resolves the 'valley problem' with channels hiding behind other channels of higher noise floor
   * _**To use it**_, wait until there are _no active TX peaks_ across the whole spectrum and press `KEY 2`
   * _**To turn it off**_ press `KEY 2` again or use the reset blacklist `UP/DOWN` buttons 
-  * When **RX is on**, pressing `FN2`will apply _attenuation to the currently listened channel_
+* `KEY 4` toggles scanlist **SL I**, **SL 2**, **All**. This can be actually useful to have different scan lists for different modulations, as spectrum channel scan uses single modulation for the whole scan. 
+* `KEY 8` backlight toggle
+* `FN2` When **RX is on**, pressing `FN2` will apply _attenuation to the currently listened channel_
 <br>
 
 ## Spectrum Sweep screen
