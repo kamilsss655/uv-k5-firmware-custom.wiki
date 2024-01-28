@@ -1,4 +1,3 @@
-# Details
 ## Encryption algorithm
 This firmware uses [ChaCha20](https://en.wikipedia.org/wiki/Salsa20#ChaCha20_adoption) as the encryption algorithm (based on the library written by @grigorig [https://github.com/grigorig/chachapoly](https://github.com/grigorig/chachapoly)).
 ## Encryption key
