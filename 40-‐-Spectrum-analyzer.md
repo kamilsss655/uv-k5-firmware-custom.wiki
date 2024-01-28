@@ -86,14 +86,17 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 <img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/4a274ea0-1808-471c-b5a8-225c5805627f" hspace="30" >
 
 ###  Button functions
-`M` - scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP/DOWN`
 
 <img width="450" align="right" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/654df609-922a-4a3c-9f4d-2114ef03373a" hspace="30" >
+
+`M` - scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP/DOWN`
 
   * LNA$ - Low Noise Amplifier $hort
   * LNA - Low Noise Amplifier
   * PGA - Programmable Gain Amplifier
   * MIX - MIXER Gain
+
+<br>
 
 * `EXIT` - exits to the previous screen of the spectrum analyzer
 
