@@ -16,11 +16,13 @@ Some mods introduced by me on the spectrum functionality.
 * Green RX LED turns `on` in spectrum only when `BlMax` > 7, to improve user experience in _low light conditions_
 
 * Squelch Tail tone Elimination works in spectrum (if matches settings in menu-`SqTone` )
+<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/49b7cdb5-fdc0-4a27-b8f6-6816651a4238" align="right" >
 
 * _Attenuate_ function
-   * sometimes there is a channel that has some interference, opening squelch randomly etc., before we had to either blacklist such channel or move the squelch threshold line higher, with this feature we can just attenuate particular channel
-   * in order to use it press `FN2` when RX is on, it will apply attenuation to the currently listened channel. You'll see a `ATT` indicator at the bottom of the screen. 
-* _Mode indicators_ (on bottom center of the screen)
+     * sometimes there is a channel that has some interference, opening squelch randomly etc., before we had to either blacklist such channel or move the squelch threshold line higher, with this feature we can just attenuate particular channel
+     * in order to use it press `FN2` when RX is on, it will apply attenuation to the currently listened channel. You'll see a `ATT` indicator at the bottom of the screen. 
+
+* _Mode indicators_ (on bottom center of the screen and top-left)
    * `BL` - blacklist applied indicator
    * `ATT` - attenuation applied indicator
    * `N(0x)` - normalization function applied indicator
@@ -42,8 +44,6 @@ Some mods introduced by me on the spectrum functionality.
 * `KEY *` and `KEY F` adjusts the squelch level which is represented by the dotted line.
 * `FN1` While **RX is on**, pressing `FN1` will put the current channel on the _BlackList_. You'll see a `BL` indicator at the bottom of the screen. 
 * `FN2` While **RX is on**, pressing `FN2` will apply _Attenuation_ to the currently listened channel. You'll see a `ATT` indicator at the bottom of the screen. 
-
-<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/49b7cdb5-fdc0-4a27-b8f6-6816651a4238" hspace="30" >
 
 <br>
 
