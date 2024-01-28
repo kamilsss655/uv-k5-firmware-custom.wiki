@@ -26,7 +26,7 @@ Some mods introduced by me on the spectrum functionality.
    * `N(0x)` - normalization function applied indicator
 * Screen auto-adjusts after normalization function has been applied:
 <img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/48e5ad1e-0f85-49bc-8851-4fc450295839" hspace="30" >
-<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/f840f6cb-3f30-4f2b-9466-c682f65a7676">
+<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/f840f6cb-3f30-4f2b-9466-c682f65a7676" hspace="30" >
 
 ### Button functions
 * In _Memory Channel mode_ press `F+5` to enter **SUPER FAST** _spectrum channel mode_
@@ -40,8 +40,11 @@ Some mods introduced by me on the spectrum functionality.
 * `KEY 6` toggles the bandwidth between **5**, **6.25**, **8.33**, **12.5** and **25** kHz
 * `KEY 8` backlight toggle
 * `KEY *` and `KEY F` adjusts the squelch level which is represented by the dotted line.
-* `FN1` While **RX is on**, pressing `FN1` will put the current channel on the _blacklist_. You'll see a `BL` indicator at the bottom of the screen. 
-* `FN2` While **RX is on**, pressing `FN2` will apply _attenuation_ to the currently listened channel.
+* `FN1` While **RX is on**, pressing `FN1` will put the current channel on the _BlackList_. You'll see a `BL` indicator at the bottom of the screen. 
+* `FN2` While **RX is on**, pressing `FN2` will apply _Attenuation_ to the currently listened channel. You'll see a `ATT` indicator at the bottom of the screen. 
+
+<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/49b7cdb5-fdc0-4a27-b8f6-6816651a4238" hspace="30" >
+
 <br>
 
 ## Spectrum Sweep screen
@@ -51,7 +54,7 @@ Press `F`+ `5` to enter the _spectrum mode_ of the **Spectrum analyzer**.
 
 The current VFO/Memory frequency will be the _**start frequency**_ of the spectrum sweep
 
-<img width="300" src="https://github.com/egzumer/uv-k5-firmware-custom/assets/148579604/80dfe424-f5d4-432b-9b95-32d116db9bd9">
+<img width="300" src="https://github.com/egzumer/uv-k5-firmware-custom/assets/148579604/80dfe424-f5d4-432b-9b95-32d116db9bd9" hspace="30" >
 <br> 
 
 * Spectrum analyzer can also be used with [ScnRng mode](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function-scnrng) 
@@ -80,7 +83,7 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 
 ## Detail Monitor screen
 
-<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/99c85a3d-bfee-4998-a3ea-f2e4dc59a391">
+<img width="300" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/99c85a3d-bfee-4998-a3ea-f2e4dc59a391" hspace="30" >
 
 ###  Button functions
 * `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP/DOWN`
