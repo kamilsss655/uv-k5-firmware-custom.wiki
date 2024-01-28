@@ -27,7 +27,7 @@ Some mods introduced by me on the spectrum functionality.
    * `ATT` - attenuation applied indicator
    * `N(0x)` - normalization function applied indicator
 
-* Screen auto-adjusts after normalization function has been applied. `N(0x)` on screen
+* Screen auto-adjusts after _normalization function_ has been applied. `N(0x)` on screen
 <img width="625" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/76f3cf46-8ff5-4754-884a-6abe2443c74a" hspace="30" >
 
 ### Button functions
