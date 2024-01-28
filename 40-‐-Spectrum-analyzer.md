@@ -19,7 +19,7 @@ Some mods introduced by me on the spectrum functionality.
 
 * _Attenuate_ function
    * sometimes there is a channel that has some interference, opening squelch randomly etc., before we had to either blacklist such channel or move the squelch threshold line higher, with this feature we can just attenuate particular channel
-   * in order to use it press `FN2` when RX is on, it will apply attenuation to the currently listened channel
+   * in order to use it press `FN2` when RX is on, it will apply attenuation to the currently listened channel. You'll see a `ATT` indicator at the bottom of the screen. 
 * _Mode indicators_ (on bottom center of the screen)
    * `BL` - blacklist applied indicator
    * `ATT` - attenuation applied indicator
