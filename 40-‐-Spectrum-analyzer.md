@@ -87,7 +87,7 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 
 <br>
 
-<img width="600" align="right" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/654df609-922a-4a3c-9f4d-2114ef03373a" hspace="30" >
+<img width="500" align="right" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/654df609-922a-4a3c-9f4d-2114ef03373a" hspace="30" >
 
 ###  Button functions
 * `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP/DOWN`
