@@ -38,8 +38,8 @@ DONE: `RP STE` menu item removed (undocumented functionality that didn't work an
 
 **Fixes:**
 * fixed messenger to work reliably with all the channel bandwidths
-deviations for all the channel bandwidths have been calibrated
-   * So no need to set 25Khz
+   * deviations for all the channel bandwidths have been calibrated
+   * So no need to set 25Khz / can be removed
 * 🎉 fix [#106](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/106) by a new developer **@T1MOXA** who found the bug and submitted the first contributor pull request for this project 🎉
 
 <br>
