@@ -34,7 +34,7 @@ DONE: `RP STE` menu item removed (undocumented functionality that didn't work an
 **Changes**
 * spectrum attenuate function doesn't work when there are more than 128x samples, so it cannot be activated in such case to prevent errors
    * When a spectrum scan has more than 128x samples, the spectrum _attenuate_ function cannot be activated
-* spectrum frequency change step adjustment with `KEY 2` and `KEY 8` _has been removed_ and **is now always auto-adjusted** to _half a spectrum bandwidth_, and its **display have been replaced** with status indicators for _**blacklist **_and _**attenuate functions**_
+* spectrum frequency **_change step adjustment_** with `KEY 2` and `KEY 8` _has been removed_ and **is now always auto-adjusted** to _half a spectrum bandwidth_, and its **display have been replaced** with status indicators for _**blacklist **_and _**attenuate functions**_
 
 **Fixes:**
 * fixed messenger to work reliably with all the channel bandwidths
