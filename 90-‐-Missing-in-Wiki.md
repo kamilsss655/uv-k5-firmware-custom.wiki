@@ -28,8 +28,8 @@ DONE: `RP STE` menu item removed (undocumented functionality that didn't work an
    * `KEY FN2` attenuate
    * `KEY 2` normalize
    * `KEY` 8 toggle backlight
-*attenuate usage has been simplified so now it can be applied anytime to current peak bar
-*spectrum attenuate, blacklist, normalize modifiers reset if we switch spectrum modes
+* attenuate usage has been simplified so now it can be applied anytime to current peak bar
+* spectrum attenuate, blacklist, normalize modifiers reset if we switch spectrum modes
 
 **Changes**
 * spectrum attenuate function doesn't work when there are more than 128x samples, so it cannot be activated in such case to prevent errors
