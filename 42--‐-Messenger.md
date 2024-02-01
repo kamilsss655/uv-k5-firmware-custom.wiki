@@ -39,9 +39,7 @@ Thanks to great work of @joaquimorg, we now have the _**new Messenger Feature**_
   * The encryption key can be changed with menu item new 49.`EncKey`
   * Encryption can NOT be switched OFF
   * This new Messenger is not completely backwards compatible with (receiving from) old version (< rel 20)
-  * The radio `Bandwidth` must be set to 25K
   * Make sure there is at least 1 meter distance between two devices
-
 
 The encryption technique is explained in details in a [separate chapter Encryption](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/44-%E2%80%90-Encryption)
 
