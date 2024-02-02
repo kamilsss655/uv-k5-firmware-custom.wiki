@@ -18,7 +18,7 @@ DONE:
 
 ### Changes: [release v.20.1](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
-_Almost DONE _on test-page 91.
+_Almost DONE_ on test-page 91. (copy of original page 40)
 When completed, this content will be placed on page 40
 
 <br>
