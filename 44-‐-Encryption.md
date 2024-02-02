@@ -29,6 +29,7 @@ The hash operations are performed using a 64 bit [Fowler–Noll–Vo hash functi
 Packet structure:
 | Size | Name | Description |
 | --- | --- | --- |
+| uint8_t[4] | sync word | Sync word for this FW `0x30 0x72 0x57 0x6C` |
 | uint8_t | header | Packet header |
 | uint8_t[30] | payload | Packet payload (can be encrypted) |
 | unsigned char[13] | nonce | Packet nonce used for encryption |
