@@ -12,13 +12,14 @@ On this page you can see how up to date the wiki is.
 
 <br>
 
-### Changes: [release v.20.2](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
+### Changes: [release v.20.2 and 20.2.1](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
 DONE: 
 
 ### Changes: [release v.20.1](https://github.com/kamilsss655/uv-k5-firmware-custom/releases) 
 
-DONE on test-page 91.
+_Almost DONE _on test-page 91.
+When completed, this content will be placed on page 40
 
 <br>
 
