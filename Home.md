@@ -4,7 +4,10 @@
 
 **to `Kamil's manual for NUNU-firmware` for UV-K5 series.**
 
-* This _manual_ is located at [github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki)
+* This _online manual_ is located at [github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki)
+
+* The content _follows firmware changes_ and is therefore sometimes not completely up to date or complete.
+You can _check the status_ of the Wiki on this page [Missing in Wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/90-%E2%80%90-Missing-in-Wiki)
 
 * The _firmware_ can be downloaded at [releases](https://github.com/kamilsss655/uv-k5-firmware-custom/releases)
 
