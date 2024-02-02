@@ -50,7 +50,7 @@ Some mods introduced by me on the spectrum functionality.
   * _**To use it**_, wait until there are _no active TX peaks_ across the whole spectrum and press `2`
   * _**To turn it off**_ press `2` again or use the reset blacklist `UP/DOWN` buttons 
 * `3` / `9` _**vertical scale**_; adjusts the scaling of the spectrums (y-axis) between -130 and 10 dB (default is 50 dB). The value is displayed in the top left part of the screen.
-* `4` toggles **scanlist** SL I, SL 2, All. This can be actually useful to have different scanlists for different modulations, as spectrum channel scan uses single modulation for the whole scan.
+* `4` toggles **_scanlist_** SL I, SL 2, All. This can be actually useful to have different scanlists for different modulations, as spectrum channel scan uses single modulation for the whole scan.
 * `6` toggles the _**bandwidth**_ between 5, 6.25, 8.33, 12.5 and 25 kHz
 * `8` _**backlight**_ toggle
 * `*` and `F` adjusts the **_squelch level_** which is represented by the dotted line.
@@ -79,7 +79,7 @@ The current VFO/Memory frequency will be the _**start frequency**_ of the spectr
 * `2` - _normalization function_ (don't press until _no active TX peaks_ in spectrum)
 * `4` - 
   * From _VFO-mode_: toggles the number of bars (channels) in the graph. 
-  * From _Memory-channel-mode_: toggles **scanlist** SL I, SL 2, All. 
+  * From _Memory-channel-mode_: toggles **_scanlist_** SL I, SL 2, All. 
 * `5` - shows a _frequency input box_ for lower sweep frequency (value in **MHz**, `*` - decimal point)
 * `3` / `9` _**vertical scale**_; adjusts the scaling of the spectrums (y-axis) between -130 and 10 dB (default is 50 dB). The value is displayed in the top left part of the screen.
 * `6` - toggles receiver **_bandwidth_**
