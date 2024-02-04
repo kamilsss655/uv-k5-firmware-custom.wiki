@@ -78,11 +78,11 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * enter PIN with digits on the keyboard and press `MENU` to confirm
    * to disable the `Passwd` setting use `KEY_UP` or `KEY_DOWN` and press `MENU` to confirm
    * after **3 wrong PIN entries** the device will perform _**a factory reset**_, erasing all the stored channels and settings
-1. `EncKey` - presents hashed value of encryption key. By pressing `M` a new 10 characters password can be entered.
-1. `MsgEnc` - determines whether outgoing messages will be encrypted
-1. `MsgRx` - determines whether fsk modem will listen for new messages
-1. `MsgAck` - determines whether the radio will automatically respond to messages with ACK
-1. `MsgMod` - messenger modulation
+1. `EncKey` - presents hashed value of _encryption key_. By pressing `M` a new 10 characters password can be entered.
+1. `MsgEnc` - determines whether outgoing _messages will be encrypted_
+1. `MsgRx` - determines whether fsk modem will _listen for new messages_
+1. `MsgAck` - determines whether the radio will _automatically respond_ to messages with ACK
+1. `MsgMod` - messenger _modulation_
    * FSK 450 - for bad conditions
    * FSK 700 - for medium conditions
    * AFSK 1.2K - for good conditions
