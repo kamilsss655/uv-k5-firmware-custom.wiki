@@ -24,17 +24,22 @@ This is caused by a strong signal. The only way to fix this is to lower your gai
 
 ## Menu - Recommended settings 
 
-Numbering of menu-items is based on _release 19.1_
+Numbering of menu-items is based on _release 20.5_
 
    * 1 `Step` - step of the frequency. Set this to **12.50** kHz
    * 2 `Bandw`- bandwidth. Set this to **12.50** kHz
-   * 14 `Demodu` - demodulator mode. Put it on **FM.**
+   * 14 `Demodu` - demodulator mode. Put it on **FM**
+   * 22 `F1Shrt` - side button 1 short press function. Put it on **MONITOR**
+   * 23 `F1Long` - side button 1 long press function. Put it on **LONG SPECTRUM**
+   * 24 `F2Shrt` - side button 2 short press function. Put it on **SPECTRUM**
+   * 25 `F2Long` - side button 2 long press function. Put it on **SPECTRUM**
+   * 26 `M Long` - menu button long press function. Put it on **SWITCH VFO**
    * 30 `Mic` - microphone sensitivity. Set it **+15.1**dB
-   * 33 `CHDISP` - Channel display style (name + frequency or number). Set this to Name + Freq
+   * 31 `CHDISP` - Channel display style (name + frequency or number). Set this to Name + Freq
    * 32 `POmMsg` - power on message. Set this to **Message**
    * 33 `BatTxt` - Additional battery value. Set this to **Voltage**
-   * 36 `BackkLt` - Backlight duration. Set this to **2 minutes**
-   * 47 `RXMode` - Set it to **Main TX Dual RX** - always transmits on the primary channel (marked ►), listens to both.
+   * 34 `BackkLt` - Backlight duration. Set this to **2 minutes**
+   * 46 `RXMode` - Set it to **Main TX Dual RX** - always transmits on the primary channel (marked ►), listens to both.
 
 **And as an option in the [hidden menu](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu#hidden-menu)**
 
