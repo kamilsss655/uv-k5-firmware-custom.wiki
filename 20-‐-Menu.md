@@ -79,13 +79,20 @@ The number in front of the menu-item-description is an **_menu item number_** th
    * to disable the `Passwd` setting use `KEY_UP` or `KEY_DOWN` and press `MENU` to confirm
    * after **3 wrong PIN entries** the device will perform _**a factory reset**_, erasing all the stored channels and settings
 1. `EncKey` - presents hashed value of encryption key. By pressing `M` a new 10 characters password can be entered.
+1. `MsgEnc` - determines whether outgoing messages will be encrypted
+1. `MsgRx` - determines whether fsk modem will listen for new messages
+1. `MsgAck` - determines whether the radio will automatically respond to messages with ACK
+1. `MsgMod` - messenger modulation
+   * FSK 450 - for bad conditions
+   * FSK 700 - for medium conditions
+   * AFSK 1.2K - for good conditions
 1. `Sql` - squelch sensitivity level (0=OFF/1 .. 9)
 
 ## Hidden menu
 
 Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1` while turning on the radio and than Release All Keys.
 
-50. `F Lock` - sets the TX frequency band plan. 
+54. `F Lock` - sets the TX frequency band plan. 
     * DEFAULT+ (137-174, 400-470) - allows TX on default bands, plus options `Tx 200`, `Tx 350`, `Tx 500`
     * FCC HAM (144-148, 420-450)
     * CE HAM (144-146, 430-440)
