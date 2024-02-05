@@ -9,7 +9,7 @@ On this page you can see how up to date the wiki is.
 
 <br>
 
-# The Wiki is _up to date_ until release **[NUNU v.20.5](https://github.com/kamilsss655/uv-k5-firmware-custom/releases)** :+1:
+# The Wiki is _up to date_ until release **[NUNU v.20.5](https://github.com/kamilsss655/uv-k5-firmware-custom/releases)**
 
 More info will be added when time to do it ;-)
 
