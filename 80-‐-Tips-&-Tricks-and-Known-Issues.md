@@ -43,8 +43,8 @@ Numbering of menu-items is based on _release 20.5_
 
 **And as an option in the [hidden menu](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu#hidden-menu)**
 
-   *  56 `BATCAL` - Battery calibration. Measure the battery voltage with a voltmeter (on the metal loops on the back of the radio) and adjust the value in the menu accordingly.
+   * 60 `BATCAL` - Battery calibration. Measure the battery voltage with a voltmeter (on the metal loops on the back of the radio) and adjust the value in the menu accordingly.
 
                 For my radios this value was 1889 to 1950 and 1896 -> 2021.
 
-   *  57 `Battyp` - battery type. The UVK5 (8) is 1600 mAh and the UV5R-Plus often 2200 mAh.
+   * 61 `Battyp` - battery type. The UVK5 (8) is 1600 mAh and the UV5R-Plus often 2200 mAh.
