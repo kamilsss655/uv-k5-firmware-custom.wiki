@@ -15,6 +15,7 @@ You can _check the status_ of the Wiki on this page [updates on the Manual](http
 
 * For _more technical information_ go to [README.md](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md)
 
+## Sponsor this project
 > [!TIP]
 > Sponsor this project via [patreon.com/kamilsss655](https://patreon.com/kamilsss655)
 
