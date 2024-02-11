@@ -57,7 +57,7 @@ Header structure:
 | Size (in bits) | Name | Description |
 | --- | --- | --- |
 | 5 | type | Header type |
-| 3 | hop | Hop count |
+| 3 | hop | Hop count (max 7 hops) |
 
 Header types:
 | Value | Name | Description |
