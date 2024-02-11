@@ -19,19 +19,24 @@ todo
 ## Packet structure
 
 Packet structure:
-| Size | Name | Description |
+| Size (in bytes) | Name | Description |
 | --- | --- | --- |
-| uint8_t[4] | sync word | Sync word for this FW `0x30 0x72 0x57 0x6C` |
-| uint8_t | header | Packet header |
-| uint8_t[30] | payload | Packet payload (can be encrypted) |
-| unsigned char[13] | nonce | Packet nonce used for encryption |
+| 4 | sync word | Sync word for this FW `0x30 0x72 0x57 0x6C` |
+| 1 | header | Packet header |
+| 30 | payload | Packet payload (can be encrypted) |
+| 13 | nonce | Packet nonce used for encryption |
+| 8 | crc | Error detecting code (based on the display hash function) |
+
+Header structure:
+| Size (in bits) | Name | Description |
+| --- | --- | --- |
+| 5 | type | Header type |
+| 3 | hop | Hop count |
 
 Header types:
 | Value | Name | Description |
 | --- | --- | --- |
-| 100 | MESSAGE_PACKET | Unencrypted message |
-| 101 | ENCRYPTED_MESSAGE_PACKET | Encrypted message |
-| 102 | ACK_PACKET | ACK message |
-| 103 | INVALID_PACKET | Invalid packet, headers greater and equal to this one as treated as invalid packets |
-
-To achieve reverse compatibility with other firmwares headers below `100` are treated as `MESSAGE_PACKET`.
+| 0 | MESSAGE_PACKET | Unencrypted message |
+| 1 | ENCRYPTED_MESSAGE_PACKET | Encrypted message |
+| 2 | ACK_PACKET | ACK message |
+| 3 | INVALID_PACKET | Invalid packet, headers greater and equal to this one as treated as invalid packets |
