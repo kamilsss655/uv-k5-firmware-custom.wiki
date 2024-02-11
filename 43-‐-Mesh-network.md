@@ -8,9 +8,19 @@ This way of communications can also be described as [flooding](https://en.wikipe
 
 The protocol is based on the [Meshtastic principles](https://meshtastic.org/docs/overview/mesh-algo).
 
+## Videos
+
 For a quick explanation of Meshtastic please check out video below:
 
 [![Meshtastic algorithm](https://img.youtube.com/vi/7v6UbC5blJU/0.jpg)](https://www.youtube.com/watch?v=7v6UbC5blJU)
+
+Video of the early beta NUNU Protocol enabling message hopping:
+
+https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/5392ce36-9308-4a54-a92c-a82474b4b0d5
+
+Video of the NUNU Protocol with 4 radios:
+
+https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/078dca54-b9aa-4930-bf19-0529c1c1791b
 
 ## Functionalities
 
