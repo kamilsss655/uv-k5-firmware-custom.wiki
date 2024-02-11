@@ -24,7 +24,23 @@ https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/078dca54-b9a
 
 ## Functionalities
 
-todo
+NUNU Protocol implements:
+* [Carrier-Sense Multiple Access with Collision Avoidance](https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_avoidance)
+  * the radio will not TX if the line is busy to avoid collisions
+  * if the line is busy the radio will wait with TX for the random amount of time, until the line is free
+  * of course there might be a case when 2 radios TX at the same time because they didn't hear each other (also known as the [hidden node problem](https://en.wikipedia.org/wiki/Hidden_node_problem)).
+* [CRC codes](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) to determine if packet has been corrupted in transit
+  * all messages with incorrect CRC codes are ignored
+  * this vital part of the protocol as it prevents hopping incorrect packets through the mesh network
+* Give and take approach
+  * Users can only request that their messages be hopped if they contribute to the network by hopping messages for others
+  * controlled via the `MsgAck` menu option
+* Encryption is supported
+  * The nodes that receive encrypted packets without having the right encryption key will not understand them, but will still hop them forward
+  * This enables communities to share the mesh network and still have ability to have both public and private conversations
+* Hopping state which once entered
+  * drops all incoming packets
+  * prevents user sending new messages
 
 ## Packet structure
 
