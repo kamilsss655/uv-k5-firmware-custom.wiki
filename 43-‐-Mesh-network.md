@@ -14,7 +14,7 @@ For a quick explanation of Meshtastic please check out video below:
 
 [![Meshtastic algorithm](https://img.youtube.com/vi/7v6UbC5blJU/0.jpg)](https://www.youtube.com/watch?v=7v6UbC5blJU)
 
-Video of the early beta NUNU Protocol enabling message hopping:
+Video of the NUNU Protocol showing message hopping with 3 radios:
 
 https://github.com/kamilsss655/uv-k5-firmware-custom/assets/8842065/5392ce36-9308-4a54-a92c-a82474b4b0d5
 
