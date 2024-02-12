@@ -1,6 +1,6 @@
 ## NUNU Protocol
 
-This firmware incorporates message hopping mesh network functionality called the **"NUNU Protocol"**.
+This firmware since `v.21.0` incorporates message hopping mesh network functionality called the **"NUNU Protocol"**.
 
 Which allows to extend the range of infrastructure-less communications via intermediate stations (nodes).
 
