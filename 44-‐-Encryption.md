@@ -12,6 +12,8 @@ So the actual encryption key is never stored permanently in the EEPROM memory, i
 
 Of course if the EEPROM password is read, it can be copied to other devices and these devices will derive it to the same encryption key, which is actually desired as it allows setting up multiple encrypted radios in bulk via CHIRP.
 
+Users can further improve security and prevent the EEPROM password to be read via serial connection, by setting `Passwd` option in the menu. This way serial connection is prevented until correct password is entered on boot.
+
 The device generates a second short 8 ASCII chars hash from the (80 bits) password, but with different display salt so users can compare these hashes and determine if they are both using the same key. It is not used for an actual encryption.
 
 ## Random number generator
