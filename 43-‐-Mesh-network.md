@@ -31,7 +31,7 @@ NUNU Protocol implements:
   * of course there might be a case when 2 radios TX at the same time because they didn't hear each other (also known as the [hidden node problem](https://en.wikipedia.org/wiki/Hidden_node_problem)).
 * [CRC codes](https://en.wikipedia.org/wiki/Cyclic_redundancy_check) to determine if packet has been corrupted in transit
   * all messages with incorrect CRC codes are ignored
-  * this vital part of the protocol as it prevents hopping incorrect packets through the mesh network
+  * this is a vital part of the protocol as it prevents hopping incorrect packets through the mesh network
 * Give and take approach
   * Users can only request that their messages be hopped if they contribute to the network by hopping messages for others
   * controlled via the `MsgAck` menu option
