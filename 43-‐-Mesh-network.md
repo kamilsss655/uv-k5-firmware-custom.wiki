@@ -64,5 +64,4 @@ Header types:
 | --- | --- | --- |
 | 0 | MESSAGE_PACKET | Unencrypted message |
 | 1 | ENCRYPTED_MESSAGE_PACKET | Encrypted message |
-| 2 | ACK_PACKET | ACK message |
-| 3 | INVALID_PACKET | Invalid packet, headers greater and equal to this one as treated as invalid packets |
+| 2 | INVALID_PACKET | Invalid packet, headers greater and equal to this one as treated as invalid packets |
