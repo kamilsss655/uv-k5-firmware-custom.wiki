@@ -17,7 +17,7 @@ You can _check the status_ of the Wiki on this page [updates on the Manual](http
 
 ## Sponsor this project
 > [!TIP]
-> Sponsor this project via [patreon.com/kamilsss655](https://patreon.com/kamilsss655)
+> Sponsor this project via [patreon.com/kamilsss655](https://patreon.com/kamilsss655) or [ko-fi.com/kamilsss655](https://ko-fi.com/kamilsss655)
 
 ## Chapters
 
