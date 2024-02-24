@@ -1,0 +1,48 @@
+> [!NOTE] 
+>Kamilsss655 has improved on the Spectrum Analyzer with: Faster scan, Memory scan, Vfo scan, blacklist, signal attenuator and best of all “spectrum copy to vfo”. You tune the freq in the analyzer and the copy it into the vfo intact do that you can use it or save it to a channel.
+>
+> _**Now a special Encrypted Messegner and this feature is expanding.**_
+
+<img align="right" width="350" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/944e3ea9-6c67-40f6-a599-c28af8c5c525">
+
+<br> 
+
+<br>
+
+**Sponsors** have access to _Pre-releases_ whose changes are detailed here in this chapter
+
+So you as a user can determine if the added things are worth subscribing also.
+
+[How2Sponser](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki#sponsor-this-project)
+
+<br> 
+
+
+* The most important different items are included here as
+   * 20 ‐ Menu
+   * 30 ‐ Button functions
+..
+
+
+
+With release 21 and its update 21.1 
+
+release v.21.1 
+- `MsgID` menu option
+- 20 messages stored in 10 pages
+- User interface changes to messenger
+- Reverted squelch on delay (caused random squelch opening)
+- Fix: `Passwd` factory reset didn't wipe `EncKey`
+- VOX disabled by default (removed: 43 VOXSen and 44 VOXDelay)
+- Long-Press-7 `VOX` now gives _**ScanRng**_ (and not F-NOAA)
+
+
+>
+
+
+
+These 2 lines in section **42** - # ✨ NEW Encryption ✨
+  * The encryption key can be changed with menu item new 46.`EncKey`
+  * Encryption can NOT be switched ON/OFF with menu item new 47.`MsgEnc`
+
+
