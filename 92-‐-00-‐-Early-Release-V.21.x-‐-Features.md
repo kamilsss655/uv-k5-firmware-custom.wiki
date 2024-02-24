@@ -1,7 +1,7 @@
 > [!NOTE] 
 >Kamilsss655 has improved on the Spectrum Analyzer with: Faster scan, Memory scan, Vfo scan, blacklist, signal attenuator and best of all “spectrum copy to vfo”. You tune the freq in the analyzer and the copy it into the vfo intact do that you can use it or save it to a channel.
 >
-> _**Now a special Encrypted Messegner and this feature is expanding.**_
+> _**Now a special Encrypted Messenger and this feature is expanding.**_
 
 <img align="right" width="350" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/944e3ea9-6c67-40f6-a599-c28af8c5c525">
 
