@@ -6,7 +6,7 @@ The menu can be accessed with the `M` button (_short press_).
 
 Once in the main menu, the menu items will be displayed on the left-hand side of the screen. The currently selected menu item will be highlighted and current value for that menu item will be shown on the right. Also, at the bottom left side a number of the menu item will be shown, ranging from 01 to the highest number.
 
-To find the menu item to access, the `UP/DOWN` arrow keys may be used, or the _**menu item number**_ (see lists below) may be entered on the numeric keypad. For instance, to access the VOX settings a number 48 can be entered on the keypad.
+To find the menu item to access, the `UP/DOWN` arrow keys may be used, or the _**menu item number**_ (see lists below) may be entered on the numeric keypad. For instance, to access the `Demodu` - **demodulator mode**  a number 14 can be entered on the keypad.
 
 Once the desired menu item is highlighted, pressing the `M`enu key will enter into that menu item.
 
