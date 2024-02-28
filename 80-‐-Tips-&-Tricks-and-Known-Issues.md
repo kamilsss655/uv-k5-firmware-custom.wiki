@@ -52,10 +52,6 @@ Numbering of menu-items is based on _release 20.5_
 <br>
 
 # Suggest to use an external antenna
-> [!NOTE]
-> Almost all TX problems are going to be down to RF energy from the radio clobbering your PC, your programming cable or any related hardware. The majority are issues with the programming cable, it gets hammered by RFi and either starts sending garbage data to and from the radio or cuts out altogether leaving the software in a state where it is no longer controlling it which both cause all sorts of random events.
-> Info on [Wikipedia about radio-frequency interference (RFI)](https://en.wikipedia.org/wiki/Electromagnetic_interference)
-
 
 ## Use and SMA-female to BNC-female connector/adapter
 
