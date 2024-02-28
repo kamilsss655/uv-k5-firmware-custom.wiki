@@ -11,12 +11,9 @@
 
 **Sponsors** have access to _Pre-releases_ whose changes are detailed here in this chapter
 
-So you as a user can determine if the added things are worth subscribing also.
-
-[How2Sponser](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki#sponsor-this-project)
+So you as a user can determine if the added things are worth subscribing also here ... [How2Sponser](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki#sponsor-this-project)
 
 <br> 
-
 
 * The most important different items are included here as
    * 20 ‐ Menu
