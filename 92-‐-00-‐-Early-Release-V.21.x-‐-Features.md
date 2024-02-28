@@ -37,7 +37,7 @@ release v.21.1
 
 These 2 lines in section **42** - # ✨ NEW Encryption ✨
 
-the items are renumered
+* these  items are renumered
   * The encryption key can be changed with menu item new 46.`EncKey`
   * Encryption can NOT be switched ON/OFF with menu item new 47.`MsgEnc`
 
