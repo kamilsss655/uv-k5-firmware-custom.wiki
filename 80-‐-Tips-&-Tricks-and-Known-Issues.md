@@ -48,3 +48,31 @@ Numbering of menu-items is based on _release 20.5_
                 For my radios this value was 1889 to 1950 and 1896 -> 2021.
 
    * 61 `Battyp` - battery type. The UVK5 (8) is 1600 mAh and the UV5R-Plus often 2200 mAh.
+
+<br>
+
+# Suggest to use an external antenna
+> [!NOTE]
+> Almost all TX problems are going to be down to RF energy from the radio clobbering your PC, your programming cable or any related hardware. The majority are issues with the programming cable, it gets hammered by RFi and either starts sending garbage data to and from the radio or cuts out altogether leaving the software in a state where it is no longer controlling it which both cause all sorts of random events.
+> Info on [Wikipedia about radio-frequency interference (RFI)](https://en.wikipedia.org/wiki/Electromagnetic_interference)
+
+
+## Use and SMA-female to BNC-female connector/adapter
+
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8a73976a-241d-4355-9037-a92f157fc32b" hspace="40" >
+
+* so you can easily connect the external antenna cable to the radio
+
+<br>
+
+* extra option is to extend that to PL256 with is adapter
+
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/6af4e626-8f83-48a7-82e3-5b30c2bfc3d3" hspace="40" >
+
+## Converter cable
+An other suggestion is this converter cable
+
+<img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/4d7ea84c-5786-4493-9816-7d5b8248bd87" hspace="40" >
+
+<br>
+
