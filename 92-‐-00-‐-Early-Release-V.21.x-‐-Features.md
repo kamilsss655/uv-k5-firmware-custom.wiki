@@ -33,12 +33,10 @@ release v.21.1
 - VOX disabled by default (removed: 43 VOXSen and 44 VOXDelay)
 - Long-Press-7 `VOX` now gives _**ScanRng**_ (and not F-NOAA)
 
-
->
-
-
+<br> 
 
 These 2 lines in section **42** - # ✨ NEW Encryption ✨
+the item are renumered
   * The encryption key can be changed with menu item new 46.`EncKey`
   * Encryption can NOT be switched ON/OFF with menu item new 47.`MsgEnc`
 
