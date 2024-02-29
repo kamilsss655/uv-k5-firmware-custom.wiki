@@ -16,6 +16,7 @@ So you as a user can determine if the added things are worth subscribing also he
 <br> 
 
 * The most important different items are included here as
+   * [Mesh network](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/43-%E2%80%90-Mesh-network)
    * 20 ‐ Menu
    * 30 ‐ Button functions
 ..
