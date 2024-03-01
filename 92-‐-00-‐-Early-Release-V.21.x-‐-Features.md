@@ -23,16 +23,14 @@ So you as a user can determine if the added things are worth subscribing also he
 
 
 
-With release 21 and its update 21.1 
-
-release v.21.1 
-- `MsgID` menu option
-- 20 messages stored in 10 pages
-- User interface changes to messenger
-- Reverted squelch on delay (caused random squelch opening)
-- Fix: `Passwd` factory reset didn't wipe `EncKey`
-- VOX disabled by default (removed: 43 VOXSen and 44 VOXDelay)
-- Long-Press-7 `VOX` now gives _**ScanRng**_ (and not F-NOAA)
+* Features with release v.21.1 
+   - `MsgID` menu option
+   - 20 messages stored in 10 pages
+   - User interface changes to messenger
+   - Reverted squelch on delay (caused random squelch opening)
+   - Fix: `Passwd` factory reset didn't wipe `EncKey`
+   - VOX disabled by default (removed: 43 VOXSen and 44 VOXDelay)
+   - Long-Press-7 `VOX` now gives _**ScanRng**_ (and not F-NOAA)
 
 <br> 
 
