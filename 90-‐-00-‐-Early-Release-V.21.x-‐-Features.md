@@ -9,7 +9,7 @@
 
 <br>
 
-**Sponsors** have access to _Pre-releases_ whose changes are detailed here in this chapter
+**Sponsors** have access to _early releases_ whose changes are detailed here in this chapter
 
 So you as a user can determine if the added things are worth subscribing also here ... [How2Sponser](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki#sponsor-this-project)
 
