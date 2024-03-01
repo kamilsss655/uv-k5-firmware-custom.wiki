@@ -19,9 +19,6 @@ So you as a user can determine if the added things are worth subscribing also he
    * [Mesh network](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/43-%E2%80%90-Mesh-network)
    * 20 ‐ Menu
    * 30 ‐ Button functions
-..
-
-
 
 * Features with release v.21.1 
    - `MsgID` menu option
