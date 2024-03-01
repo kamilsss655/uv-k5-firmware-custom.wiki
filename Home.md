@@ -16,7 +16,7 @@ You can _check the status_ of the Wiki on this page [updates on the Manual](http
 * For _more technical information_ go to [README.md](https://github.com/kamilsss655/uv-k5-firmware-custom/blob/main/README.md)
 
 ## Sponsor this project
-<img align="right" width="350" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/944e3ea9-6c67-40f6-a599-c28af8c5c525">
+[<img align="right" width="350" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/944e3ea9-6c67-40f6-a599-c28af8c5c525">](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/90-%E2%80%90-00-%E2%80%90-Early-Release-V.21.x-%E2%80%90-Features)
 
 <br> 
 
