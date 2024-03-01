@@ -1,3 +1,15 @@
+<img align="right" width="350" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/944e3ea9-6c67-40f6-a599-c28af8c5c525">
+
+<br> 
+
+<br>
+
+**Sponsors** have access to _Pre-releases_ whose changes are detailed here in this chapter
+
+So you as a user can determine if the added things are worth subscribing also here ... [How2Sponser](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki#sponsor-this-project)
+
+<br> 
+
 <img align="right" width="200" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/c6ad673c-c051-4876-a961-fec5c5c47333">
 
 ## Menu operation
