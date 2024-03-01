@@ -23,7 +23,7 @@ You can _check the status_ of the Wiki on this page [updates on the Manual](http
 > [!TIP]
 > Sponsor this project via [patreon.com/kamilsss655](https://patreon.com/kamilsss655) or [ko-fi.com/kamilsss655](https://ko-fi.com/kamilsss655)
 >
-> Read more [here ](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/90-%E2%80%90-00-%E2%80%90-Early-Release-V.21.x-%E2%80%90-Features) on how to benefit from pre-release.
+> Read more [here ](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/90-%E2%80%90-00-%E2%80%90-Early-Release-V.21.x-%E2%80%90-Features) on how to benefit from early-release.
 
 ## Chapters
 
