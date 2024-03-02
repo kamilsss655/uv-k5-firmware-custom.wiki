@@ -2,6 +2,10 @@
 
 This firmware since `v.21.0` incorporates message hopping mesh network functionality called the **"NUNU Protocol"**.
 
+> [!TIP]
+> You can download early beta NUNU Protocol release [here](https://www.patreon.com/posts/public-early-98088972).
+
+
 Which allows to extend the range of infrastructure-less communications via intermediate stations (nodes).
 
 This way of communications can also be described as [flooding](https://en.wikipedia.org/wiki/Flooding_(computer_networking)).
