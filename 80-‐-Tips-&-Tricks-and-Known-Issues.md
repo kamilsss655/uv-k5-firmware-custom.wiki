@@ -1,4 +1,4 @@
-## What if Spectrum Scan Freezes
+# What if Spectrum Scan Freezes
 
 This is caused by a strong signal. The only way to fix this is to lower your gain settings in spectrum (_while antenna is disconnected_).
 
@@ -7,11 +7,11 @@ This is caused by a strong signal. The only way to fix this is to lower your gai
    * Then reduce the LNA$ and/or LNA parameter.
    * _Connect the antenna_ again and see if the value can be slightly higher.
 
-## What if AM reception is distorted/overloaded
+# What if AM reception is distorted/overloaded
 
    * lower the gain in spectrum. Just like with Spectrum scan freeze?
 
-## Detect the tail tone of other radio with `CTCSS` scanner
+# Detect the tail tone of other radio with `CTCSS` scanner
    * the `CTCSS` scanner can be used to detect the tail tone other radios are using (it might take a while and take multiple transmissions as the tail transmission is very short)
       * once found set the `SqTone` to found value and enjoy no squelch sound 😄
 * `SqTone` sets the squelch tail tone used for RX/TX when no DCS/CTCSS is used to make radio compatible with more expensive radios
@@ -22,7 +22,7 @@ This is caused by a strong signal. The only way to fix this is to lower your gai
 > _Tail tones below 65Hz are not reliably detected by the CTCSS scanner - likely by the design of the chip and to be fair these are not standard CTCSS tones. they work perfectly when used as SqTone or TxCTCSS/RxCTCSS though_
 >
 
-## Menu - Recommended settings 
+# Menu - Recommended settings 
 
 Numbering of menu-items is based on _release 20.5_
 
