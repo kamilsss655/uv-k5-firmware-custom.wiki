@@ -1,3 +1,10 @@
+* Press the programming cable _firmly_ into the radio
+
+This is an example where this is NOT the case
+
+<img width="350" src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/8a9d88b5-75e6-4f42-a41f-21702383c981" hspace="40" >
+
+
 ## Make an eeprom-backup (once)
 
 Just to be sure.
