@@ -29,6 +29,11 @@ So you as a user can determine if the added things are worth subscribing also he
    - VOX disabled by default (removed: 43 VOXSen and 44 VOXDelay)
    - Long-Press-7 `VOX` now gives _**ScanRng**_ (and not F-NOAA)
 
+* Features with release v.21.4
+  * NUNU messenger can be interfaced by [ESPRi project](https://github.com/kamilsss655/ESPRI/wiki)
+    * received messages show up in web UI notifications
+    * sending messages can be done via API (no front-end atm): `curl -d '{"content":"test message"}' http://192.168.4.1/api/uvk5_message`
+
 <br> 
 
 These 2 lines in section **42** - # ✨ NEW Encryption ✨
