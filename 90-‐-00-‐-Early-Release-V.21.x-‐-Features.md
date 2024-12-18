@@ -42,4 +42,5 @@ These 2 lines in section **42** - # ✨ NEW Encryption ✨
   * The encryption key can be changed with menu item new 46.`EncKey`
   * Encryption can NOT be switched ON/OFF with menu item new 47.`MsgEnc`
 
-
+* Features with release v.21.5
+  * Fixed [BUG] Passwd wrong password entry not being reset ([Issue 212](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/212)) 
