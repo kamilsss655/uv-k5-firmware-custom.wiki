@@ -29,6 +29,16 @@ So you as a user can determine if the added things are worth subscribing also he
    - VOX disabled by default (removed: 43 VOXSen and 44 VOXDelay)
    - Long-Press-7 `VOX` now gives _**ScanRng**_ (and not F-NOAA)
 
+<br> 
+
+> [!IMPORTANT]
+> Since firmware version 21.4 the **baudrate** within the NUNU-firmware is changed to **115200**. Therefore you cannot use default CPS or Chirp. 
+> To be able to communicate to UVK5 with NUNU-firmware the already dedicated Chip .py-driver is changed to a special 115200. 
+> Select that .py-file as argument, which is not mentioned in the READ.ME.
+> See [READ.ME](https://github.com/kamilsss655/uvk5-chirp-driver/tree/main?tab=readme-ov-file#how-to-use) and be aware to CHANGE THE ARGUMENT TO THE FILE **uvk5_egzumer_115200_baud.py**
+
+<br> 
+
 * Features with release v.21.4
   * NUNU messenger can be interfaced by [ESPRi project](https://github.com/kamilsss655/ESPRI/wiki)
     * received messages show up in web UI notifications
@@ -43,11 +53,3 @@ So you as a user can determine if the added things are worth subscribing also he
 * Features with release v.21.5
   * Fixed [BUG] Passwd wrong password entry not being reset ([Issue 212](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/212)).
   * Other minor stability improvements.
-
-<br> 
-
-> [!IMPORTANT]
-> Since firmware version 21.4 the **baudrate** within the NUNU-firmware is changed to **115200**. Therefore you cannot use default CPS or Chirp. 
-> To be able to communicate to UVK5 with NUNU-firmware the already dedicated Chip .py-driver is changed to a special 115200. 
-> Select that .py-file as argument, which is not mentioned in the READ.ME.
-> See [READ.ME](https://github.com/kamilsss655/uvk5-chirp-driver/tree/main?tab=readme-ov-file#how-to-use) and be aware to CHANGE THE ARGUMENT TO THE FILE **uvk5_egzumer_115200_baud.py**
