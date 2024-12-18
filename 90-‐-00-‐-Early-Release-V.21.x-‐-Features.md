@@ -45,7 +45,7 @@ These 2 lines in section **42** - # ✨ NEW Encryption ✨
   * Fixed [BUG] Passwd wrong password entry not being reset ([Issue 212](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/212)) 
 
 > [!NOTE] 
-> Since NUNU Early Release firmware version 21.4 the **baudrate** within the NUNU-firmware is changed to **115200**. Therefore you cannot use default CPS or Chirp.
+> Since firmware version 21.4 the **baudrate** within the NUNU-firmware is changed to **115200**. Therefore you cannot use default CPS or Chirp.
 > To be able to communicate to UVK5 with NUNU-firmware the already dedicated Chip .py-driver is changed to a special 115200. 
 > Select that .py-file as argument, which is not mentioned in the READ.ME.
 > See [READ.ME](https://github.com/kamilsss655/uvk5-chirp-driver/tree/main?tab=readme-ov-file#how-to-use) and be aware to CHANGE THE ARGUMENT TO THE FILE **uvk5_egzumer_115200_baud.py**
