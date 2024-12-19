@@ -52,7 +52,7 @@ So you as a user can determine if the added things are worth subscribing also he
 
 > These 2 lines in section **42** - # ✨ NEW Encryption ✨
 >
-> * these  items are renumered
+> * These  items are renumbered
 >   * The encryption key can be changed with menu item new 46.`EncKey`
 >   * Encryption can NOT be switched ON/OFF with menu item new 47.`MsgEnc`
 
