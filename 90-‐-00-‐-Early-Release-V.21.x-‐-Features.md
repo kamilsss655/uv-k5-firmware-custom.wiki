@@ -33,7 +33,7 @@ So you as a user can determine if the added things are worth subscribing also he
 
 # Baudrate increased
 > [!IMPORTANT]
-> Since firmware version 21.4 the **baudrate** within the NUNU-firmware is changed to from 38400 to **115200**. Therefore you cannot use default CPS or Chirp. 
+> To support the [ESPRi project](https://github.com/kamilsss655/ESPRI/wiki) with release version 21.4 the **baudrate** within the NUNU-firmware is changed to from 38400 to **115200**. Therefore you cannot use default CPS or Chirp. 
 > To be able to communicate to UVK5 with NUNU-firmware the already dedicated Chip .py-driver is changed to a special version with 'BAUD_RATE = 115200'. 
 > 
 > Select the file [uvk5_egzumer_115200_baud.py](https://github.com/kamilsss655/uvk5-chirp-driver/blob/main/uvk5_egzumer_115200_baud.py) as argument, which is not mentioned in the READ.ME.
