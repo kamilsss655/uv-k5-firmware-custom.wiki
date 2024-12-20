@@ -20,7 +20,7 @@ So you as a user can determine if the added things are worth subscribing also he
    * 20 ‐ Menu
    * 30 ‐ Button functions
 
-* Features with release v.21.1 
+* Features with release **v.21.1** 
    - `MsgID` menu option
    - 20 messages stored in 10 pages
    - User interface changes to messenger
@@ -45,7 +45,7 @@ So you as a user can determine if the added things are worth subscribing also he
 
 <br> 
 
-* Features with release v.21.4
+* Features with release **v.21.4**
   * NUNU messenger can be interfaced by [ESPRi project](https://github.com/kamilsss655/ESPRI/wiki)
     * received messages show up in web UI notifications
     * sending messages can be done via API (no front-end atm): `curl -d '{"content":"test message"}' http://192.168.4.1/api/uvk5_message`
@@ -58,6 +58,6 @@ So you as a user can determine if the added things are worth subscribing also he
 
 <br> 
 
-* Features with release v.21.5
+* Features with release **v.21.5**
   * Fixed [BUG] Passwd wrong password entry not being reset ([Issue 212](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/212)).
   * Other minor stability improvements.
