@@ -39,7 +39,7 @@ So you as a user can determine if the added things are worth subscribing also he
 > To be able to communicate to UVK5 with NUNU-firmware the already dedicated Chip .py-driver is changed to a special version with 'BAUD_RATE = 115200'. 
 > 
 > Select the file [uvk5_egzumer_115200_baud.py](https://github.com/kamilsss655/uvk5-chirp-driver/blob/main/uvk5_egzumer_115200_baud.py) as argument, which is not mentioned in the READ.ME. 
-> See [READ.ME](https://github.com/kamilsss655/uvk5-chirp-driver/tree/main?tab=readme-ov-file#how-to-use) and be aware to CHANGE THE ARGUMENT TO THE FILE **uvk5_egzumer_115200_baud.py**
+> See [READ.ME](https://github.com/kamilsss655/uvk5-chirp-driver/tree/main?tab=readme-ov-file#how-to-use) and be aware to CHANGE THE ARGUMENT TO THE FILE **uvk5_egzumer_115200_baud.py**.
 >
 > P.s. The increased baudrate has no impact on flashing the radio.
 
