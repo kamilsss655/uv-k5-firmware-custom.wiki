@@ -47,14 +47,14 @@ So you as a user can determine if the added things are worth subscribing also he
 
 * Features with release **v.21.4**
   * NUNU messenger can be interfaced by [ESPRi project](https://github.com/kamilsss655/ESPRI/wiki)
-    * received messages show up in web UI notifications
-    * sending messages can be done via API (no front-end atm): `curl -d '{"content":"test message"}' http://192.168.4.1/api/uvk5_message`
+    * received messages show up in web UI notifications.
+    * sending messages can be done via API (no front-end atm): `curl -d '{"content":"test message"}' http://192.168.4.1/api/uvk5_message`.
 
 > These 2 lines in section **42** - # ✨ NEW Encryption ✨
 >
 > * These  items are renumbered
->   * The encryption key can be changed with menu item new 46.`EncKey`
->   * Encryption can NOT be switched ON/OFF with menu item new 47.`MsgEnc`
+>   * The encryption key can be changed with menu item new 46 `EncKey`.
+>   * Encryption can NOT be switched ON/OFF with menu item new 47 `MsgEnc`.
 
 <br> 
 
