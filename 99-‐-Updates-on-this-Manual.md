@@ -25,12 +25,12 @@ Parts from the release notes that are still being updated in this online manual/
 
 # Improvement proposals
 
-If you have an idea, [create an Issue with label [Documentation]](https://github.com/kamilsss655/uv-k5-firmware-custom/issues)
+If you have an idea, [create an Issue with label [Documentation]](https://github.com/kamilsss655/uv-k5-firmware-custom/issues).
 
 
 **************************************************
 
-* New text can be placed here below in draft as _proposal_ and for _testing layout_
+* New text can be placed here below in draft as _proposal_ and for _testing layout_.
 
    * Empty ...... that means I am DONE !
 ![ready](https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/565f4c16-2635-4a01-947f-f519b10397b7)
