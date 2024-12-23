@@ -67,6 +67,6 @@ So you as a user can determine if the added things are worth subscribing also he
 * Features with release **v.21.6**
   * Improved lock feature ([issue 216](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/216)).
   * Fixed AUTO lock feature.
-  * Fixed auto lock issue in FM radio and messenger ([issue 73](: https://github.com/kamilsss655/uv-k5-firmware-custom/issues/73)).
+  * Fixed auto lock issue in FM radio and messenger ([issue 73](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/73)).
     * Additionally user can now press and hold F/keylock button while in messenger and FM radio mode to toggle the lock function in these applications :)
   * "Roger" type roger volume has been greatly reduced.
