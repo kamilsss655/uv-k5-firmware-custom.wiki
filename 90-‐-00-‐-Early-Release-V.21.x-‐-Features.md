@@ -74,7 +74,7 @@ So you as a user can determine if the added things are worth subscribing also he
 <br> 
 
 * Features with release **v.21.7**
-  * Dynamic unique roger tones based on Msg ID menu option
+  * Dynamic unique roger tones based on MsgID (menu 50)
 
    Now Roger menu option has:
     * OFF - roger off
