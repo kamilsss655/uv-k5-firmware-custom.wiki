@@ -70,3 +70,13 @@ So you as a user can determine if the added things are worth subscribing also he
   * Fixed auto lock issue in FM radio and messenger ([issue 73](https://github.com/kamilsss655/uv-k5-firmware-custom/issues/73)).
     * Additionally user can now press and hold F/keylock button while in messenger and FM radio mode to toggle the lock function in these applications :)
   * "Roger" type roger volume has been greatly reduced.
+
+<br> 
+
+* Features with release **v.21.7**
+  * Dynamic unique roger tones based on Msg ID menu option
+
+   Now Roger menu option has:
+    * OFF - roger off
+    * CLASSIC - static roger tone - doesn't change along with MsgID.
+    * MSG ID - dynamically generated unique roger tone based on Msg ID menu option setting, this essentially gives 255 unique roger tones.
