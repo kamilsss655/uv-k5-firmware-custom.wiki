@@ -74,9 +74,9 @@ So you as a user can determine if the added things are worth subscribing also he
 <br> 
 
 * Features with release **v.21.7**
-  * Dynamic unique roger tones based on MsgID (menu 50)
+  * Dynamic unique roger tones based on MsgID 
 
-   Now Roger menu option has:
+   Now Roger menu 39. option has:
     * OFF - roger off
     * CLASSIC - static roger tone - doesn't change along with MsgID.
-    * MSG ID - dynamically generated unique roger tone based on Msg ID menu option setting, this essentially gives 255 unique roger tones.
+    * MSG ID - dynamically generated unique roger tone based on Msg ID (menu 50) option setting, this essentially gives 255 unique roger tones.
