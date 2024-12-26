@@ -1,6 +1,6 @@
 ## Welcome 
 
-<img align="right" width="255" src="https://github.com/user-attachments/assets/47d6d4e9-722a-44b7-9ce8-2a5e4fcdef4e">
+<img align="right" width="255" src="https://github.com/user-attachments/assets/650008aa-e34c-43b8-a315-c1399e00210d">
 
 **to `Kamil's manual for NUNU-firmware` for UV-K5 series.**
 
@@ -27,7 +27,7 @@ You can _check the status_ of the Wiki on this page [updates on the Manual](http
 
 ## Chapters
 
-<img align="right" width="255"  src="https://github.com/kamilsss655/uv-k5-firmware-custom/assets/148579604/7c929c51-c386-4e33-8332-94ed92e87742">
+<img align="right" width="255"  src="https://github.com/user-attachments/assets/47d6d4e9-722a-44b7-9ce8-2a5e4fcdef4e">
 
 * [Radio operation](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation)
 * [Menu](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/20-%E2%80%90-Menu)
