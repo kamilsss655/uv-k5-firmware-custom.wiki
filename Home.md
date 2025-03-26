@@ -2,7 +2,7 @@
 
 <img align="right" width="255" src="https://github.com/user-attachments/assets/650008aa-e34c-43b8-a315-c1399e00210d">
 
-**to `Kamil's manual for NUNU-firmware` for UV-K5 series.**
+**to `Kamil's and ErikS's manual for NUNU-firmware` for UV-K5 series.**
 
 * This _online manual_ is located at [github.com/kamilsss655/uv-k5-firmware-custom/wiki](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki)
 
