@@ -53,7 +53,7 @@ Numbering of menu-items is based on _release 20.5_
 
 # Suggest to use an external antenna
 
-## Use and SMA-female to BNC-female connector/adapter
+## Use an SMA-female to BNC-female connector/adapter
 
 <img width="300" src="https://github.com/nicsure/QuanshengDock/assets/148579604/8a73976a-241d-4355-9037-a92f157fc32b" hspace="40" >
 
