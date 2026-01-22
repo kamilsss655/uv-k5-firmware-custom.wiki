@@ -75,8 +75,18 @@ So you as a user can determine if the added things are worth subscribing also he
 
 * Features with release **v.21.7**
   * Dynamic unique roger tones based on MsgID 
-
-   Now Roger (menu 39) option has:
+  * Roger (menu 39) option now has:
     * OFF - roger off
     * CLASSIC - static roger tone - doesn't change along with MsgID.
     * MSG ID - dynamically generated unique roger tone based on Msg ID (menu 50) option setting, this essentially gives 255 unique roger tones.
+
+<br> 
+
+* Features with release **v.21.8**
+  * New reliable **Uart data modem** implementation!
+  * Included web app to demonstrate example usage of the new serial protocol
+    * The Uart_messanger.html does _**NOT**_ work with _Firefox_ browser, but requires _Chrome_ browser.
+    * The web application code is an example and serves as documentation of the serial protocol used, allowing other applications to be developed using this protocol.
+  * Legacy, unreliable "SMS:" command has been removed.
+
+<img width="700" alt="UART Messenger" src="https://github.com/user-attachments/assets/eaacf18c-553f-487b-a625-ba1e7faecbf4" hspace="65" >
