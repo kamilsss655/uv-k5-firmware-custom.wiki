@@ -84,7 +84,7 @@ So you as a user can determine if the added things are worth subscribing also he
 
 * Features with release **v.21.8**
   * New reliable **Uart data modem** implementation!
-  * Included web app to demonstrate example usage of the new serial protocol
+  * Included "uart_messanger", a web app to demonstrate example usage of the new serial protocol
     * The Uart_messanger.html does _**NOT**_ work with _Firefox_ browser, but requires _Chrome_ browser.
     * The web application code is an example and serves as documentation of the serial protocol used, allowing other applications to be developed using this protocol.
   * Legacy, unreliable "SMS:" command has been removed.
