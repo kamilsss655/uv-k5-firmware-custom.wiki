@@ -82,6 +82,8 @@ So you as a user can determine if the added things are worth subscribing also he
 
 <br> 
 
+# Now at Release version 21.8
+
 * Features with release **v.21.8**
   * New reliable **Uart data modem** implementation!
   * Included "uart_messenger", a web app to demonstrate example usage of the new serial protocol
