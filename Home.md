@@ -46,6 +46,7 @@ The Wiki can be translated into other languages using Google translate. Two lang
 * [POLSKIE TŁUMACZENIE / Polish translation](https://github-com.translate.goog/kamilsss655/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=pl&_x_tr_hl=pl&_x_tr_pto=wapp)
 * [Nederlandse vertaling / Dutch translation](https://github-com.translate.goog/kamilsss655/uv-k5-firmware-custom/wiki?_x_tr_sl=en&_x_tr_tl=nl&_x_tr_hl=nl&_x_tr_pto=wapp)
 
+You can also just press this translate button => [**Translate 🌐**](https://translate.google.com/translate?sl=auto&u=https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/)
 
 ## Disclaimer
 
